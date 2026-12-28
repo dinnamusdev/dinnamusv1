@@ -1,0 +1,15 @@
+Estoque Multi-Loja
+
+	Modulo de Cadastro
+		Loja
+		(Inclusão do cadastro de filial)
+
+	Modulo de Estoque
+		Movimentaçao de Estoque - Transacionalidade
+		(Inclusão do campo filial)
+
+		Cadastro de Produto
+		Inclusão do recurso Estoque Filial (ABA Grade)
+
+
+	Atualizar DinCadastro.exe,DinEstoque.exe

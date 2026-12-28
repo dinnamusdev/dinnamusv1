@@ -1,0 +1,3 @@
+74$$11$$select
+CodigoNFEProduto, item,CodigoProduto, ncm,EAN, Nome, cest,EXTtIPI, CFOP, UnComercial, QtdComercial, ValorUnitComercial, Total, UnTributaval, QtdTributaval,ValorUnitTributario,desconto,seguro,frete,outrasdesp
+from nfe_prod where CodigoNFE=:CodigoNFE$$det$$$$$$2015-08-13 17:00:58

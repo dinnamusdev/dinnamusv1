@@ -1,0 +1,73 @@
+COTACAO
+Codigo 195  Vendedor 1 JANDIRA
+ CLIENTE CONSUMIDOR
+ Data  29/09/2007 21:34:15
+ -----------------------------------------
+Descricao   QT  Preco    Total
+-----------------------------------------
+MACHÃO CACHARREL AD (G)
+100007       2  10,00    20,00
+---------------------------------------------
+   Total de                  2
+   Itensos                   1
+---Distintos--------------------------------
+Itens Devolvidos
+-------------------------------------------
+MACHÃO CACHARREL AD (G)
+100007        10,00   0,00
+-------------------------------------------
+   Tot Itens Dev      10,00
+   Total Bruto         20,00
+   Desconto             0,00
+   Total               10,00
+   Liquido
+-------------------------------------------
+ ORCAMENTO VALIDO POR 7 DIAS
+ DOCUMENTO SEM VALOR FISCAL
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

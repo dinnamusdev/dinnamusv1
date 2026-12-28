@@ -1,0 +1,16 @@
+frmBI = 286, 288, 841, 902, C, 264, 264, 825, 880, C
+frmBI_Campos = 242, 242, 1109, 858, C, 176, 176, 705, 811, C
+BI = 110, 110, 770, 726, C
+submain = 308, 308, 869, 924, C
+codificacao = 154, 154, 715, 770, C
+FuncoesCrystal = 242, 242, 902, 858, C
+APIs = 264, 264, 924, 880, C
+funcoesbi = 242, 242, 902, 858, C
+CSHFileOp = 0, 0, 0, 0, C
+frmBI_ProgressoTarefas = 220, 220, 1112, 855, C, 154, 154, 738, 789, C
+ConfRegionais = 0, 0, 476, 486, C
+Form1 = 66, 87, 437, 573, C, 44, 58, 415, 544, C
+frmFiltrar = 154, 203, 930, 689, C, 44, 58, 910, 544, C
+frmFiltrarListarTabela = 52, 280, 828, 766, C, 22, 29, 798, 515, C
+frmTemplateSalvos = 132, 174, 908, 660, C, 110, 145, 586, 631, C
+frmSalvarTemplate = 110, 145, 496, 631, C, 88, 116, 474, 602, C

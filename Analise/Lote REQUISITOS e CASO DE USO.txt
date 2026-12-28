@@ -1,0 +1,26 @@
+ESTOQUE POR LOTE
+
+Requisitos/Casos de Uso
+
+Req.1
+	Deve permitir o cadastro do lote com os seguintes dados 
+
+	Identificação do Lote
+	Nome
+	Data de Fabricação
+	Data de Vencimento
+	Fabricante
+
+Req 2	
+	Na Entrada de Nota Fiscal ,caso seja solicitado, o aplicativo precisa identificar o lote ao qual pertence a mercadoria
+	
+
+Req 3   Na Venda , caso seja solicitado, o aplicativo podera identificar o lote ao qual pertence a mercadoria.
+
+	Req.3.1 - O aplicativo ira organizar os lote pela data do vencimento ( PEPS )
+
+Req 4
+	O aplicativo deve possuir metodos de informar ao usuario uma relação de mercadorias ordenadas por data 
+	de vencimento ( PEPS ) 	 
+		    	
+

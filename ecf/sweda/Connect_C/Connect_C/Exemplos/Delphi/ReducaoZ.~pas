@@ -1,0 +1,46 @@
+unit ReducaoZ;
+
+interface
+
+uses
+  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, Forms,
+  Dialogs, ComCtrls, Buttons, StdCtrls, Mask;
+
+type
+  TFormReducaoZ = class(TForm)
+    Label1: TLabel;
+    Label2: TLabel;
+    DateTimePicker1: TDateTimePicker;
+    DateTimePicker2: TDateTimePicker;
+    BitBtn1: TBitBtn;
+    procedure FormShow(Sender: TObject);
+    procedure BitBtn1Click(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  FormReducaoZ: TFormReducaoZ;
+
+implementation
+
+uses principal;
+
+{$R *.dfm}
+
+procedure TFormReducaoZ.FormShow(Sender: TObject);
+begin
+        MaskEdit1.Text:=FormatDateTime('dd/mm/yy', Date);
+        MaskEdit2.Text:=FormatDateTime('hh:MM:ss', Time);
+
+end;
+
+procedure TFormReducaoZ.BitBtn1Click(Sender: TObject);
+begin
+        FormPrincipal.cData:=  FormatDateTime('dd/mm/yy', DateTimePicker1.Date);
+        FormPrincipal.cHora:=  FormatDateTime('hh:MM:ss',DateTimePicker2.Time);
+end;
+
+end.

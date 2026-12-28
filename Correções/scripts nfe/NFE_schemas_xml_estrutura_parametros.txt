@@ -1,0 +1,20 @@
+1;2;A00;versao;;C;1.02;
+7;2;A00;xmlns;;C;http://www.portalfiscal.inf.br/nfe;
+9;3;A00;versao;;C;1.02;
+11;3;A00;xmlns;;C;http://www.portalfiscal.inf.br/nfe;
+12;4;A00;versao;;C;1.02;
+13;4;A00;xmlns;;C;http://www.portalfiscal.inf.br/nfe;
+15;1;A00;xmlns;;C;http://www.portalfiscal.inf.br/nfe;2011-03-02 09:35:09.000
+16;1;H01;nItem;ITEM;C;;2011-03-02 14:26:02.000
+17;1;A01;Id;chavedeacesso;C;;2011-03-21 15:30:06.000
+18;1;A01;versao;versaodolayout;C;;2011-03-02 15:08:56.000
+19;5;ZZ01;xmlns;;C;http://www.w3.org/2000/09/xmldsig#;2011-03-22 17:13:18.000
+21;5;ZZ03;Algorithm;;C;http://www.w3.org/TR/2001/REC-xml-c14n-20010315;2011-03-22 17:13:23.000
+22;5;ZZ05;Algorithm;;C;http://www.w3.org/2000/09/xmldsig#rsa-sha1;2011-03-22 17:13:27.000
+23;5;ZZ07;URI;;C;#NFe35080599999090910270550010000000015180051273;2011-03-22 17:13:30.000
+24;5;ZZ11;Algorithm;;C;http://www.w3.org/2000/09/xmldsig#enveloped-signature;2011-03-22 17:13:38.000
+25;5;ZZ12;Algorithm;;C;http://www.w3.org/TR/2001/REC-xml-c14n-20010315;2011-03-22 17:13:43.000
+26;5;ZZ15;Algorithm;;C;http://www.w3.org/2000/09/xmldsig#sha1;2011-03-22 17:13:47.000
+34;7;CP01;xmlns;;C;http://www.portalfiscal.inf.br/nfe;2011-06-13 19:20:58.000
+35;7;CP01;versao;;C;2.00;2011-06-13 19:21:33.000
+36;7;CP03;Id;Id;C;;2011-06-13 19:21:28.000

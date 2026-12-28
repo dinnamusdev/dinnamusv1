@@ -1,0 +1,183 @@
+02/01/2013 00:08:08 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 00:08:29 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+02/01/2013 00:10:23 INFO: Servidor POP iniciado com sucesso
+02/01/2013 00:10:26 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 00:18:02 INFO: Servidor POP iniciado com sucesso
+02/01/2013 00:18:05 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 00:19:03 INFO: Servidor POP iniciado com sucesso
+02/01/2013 00:19:06 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 00:25:51 INFO: Servidor POP iniciado com sucesso
+02/01/2013 00:25:53 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 00:26:37 INFO: Servidor POP iniciado com sucesso
+02/01/2013 00:26:40 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 00:27:58 INFO: Servidor POP iniciado com sucesso
+02/01/2013 00:28:01 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 00:28:51 INFO: Servidor POP iniciado com sucesso
+02/01/2013 00:28:54 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 00:29:18 INFO: Servidor POP iniciado com sucesso
+02/01/2013 00:29:51 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+02/01/2013 00:31:53 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+02/01/2013 00:44:40 INFO: Servidor POP iniciado com sucesso
+02/01/2013 00:44:56 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 01:05:02 INFO: Servidor POP iniciado com sucesso
+02/01/2013 01:05:06 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 01:13:47 INFO: Servidor POP iniciado com sucesso
+02/01/2013 01:13:50 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 02:34:09 INFO: Servidor POP iniciado com sucesso
+02/01/2013 02:34:13 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 08:51:29 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 08:51:29 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+02/01/2013 08:52:00 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 08:52:10 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+02/01/2013 08:52:17 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 08:52:17 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+02/01/2013 08:53:33 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 08:53:33 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+02/01/2013 10:49:02 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 10:49:02 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+02/01/2013 11:02:42 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 11:02:42 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+02/01/2013 11:04:22 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 11:04:22 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+02/01/2013 11:06:05 INFO: Servidor POP iniciado com sucesso
+02/01/2013 11:06:09 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 11:06:54 INFO: Servidor POP iniciado com sucesso
+02/01/2013 11:06:58 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 11:08:05 INFO: Servidor POP iniciado com sucesso
+02/01/2013 11:08:09 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 11:20:42 INFO: Servidor POP iniciado com sucesso
+02/01/2013 11:20:48 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 11:24:57 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 11:25:01 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 11:25:01 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 11:25:28 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 11:25:32 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 11:25:32 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 11:26:49 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 11:27:44 INFO: Servidor SMTP iniciado com sucesso
+02/01/2013 11:27:59 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 11:29:27 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+02/01/2013 11:29:29 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+02/01/2013 11:29:50 INFO: Servidor POP iniciado com sucesso
+02/01/2013 11:29:52 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+02/01/2013 11:35:14 INFO: Servidor POP iniciado com sucesso
+02/01/2013 11:35:16 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+02/01/2013 13:15:53 INFO: Servidor POP iniciado com sucesso
+02/01/2013 13:15:56 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+01/02/13 09:36 - INFO: INICIANDO TRANSMISSOR....
+01/02/13 09:36 - INFO: INICIANDO O SERVIDOR (POP)
+01/02/13 09:36 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+01/02/13 09:36 - INFO: INICIANDO TAREFA DE RECEPÃ‡AO AUTOMATICA(POP)
+01/02/13 09:36 - INFO:  -->TAREFA DE RECEPÃ‡ÃƒO AUTOMATICA(POP) INICIADA COM SUCESSO
+01/02/13 09:36 - INFO: INICIANDO O SERVIDOR (SMTP)
+01/02/13 09:36 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+01/02/13 09:36 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+01/02/13 09:36 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+01/02/13 09:36 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+01/02/13 09:36 - INFO: Enviando Arquivo Id :[35] 
+01/02/13 09:36 - INFO: Arquivo Id :[35] enviado com sucesso 
+01/02/13 09:47 - INFO: Enviando Arquivo Id :[36] 
+01/02/13 09:47 - INFO: Arquivo Id :[36] enviado com sucesso 
+01/02/13 10:07 - INFO: Enviando Arquivo Id :[37] 
+01/02/13 10:07 - INFO: Arquivo Id :[37] enviado com sucesso 
+01/02/13 10:08 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+01/02/13 10:10 - INFO: INICIANDO TRANSMISSOR....
+01/02/13 10:10 - INFO: INICIANDO O SERVIDOR (POP)
+01/02/13 10:10 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+01/02/13 10:10 - INFO: INICIANDO TAREFA DE RECEPÃ‡AO AUTOMATICA(POP)
+01/02/13 10:10 - INFO:  -->TAREFA DE RECEPÃ‡ÃƒO AUTOMATICA(POP) INICIADA COM SUCESSO
+01/02/13 10:10 - INFO: INICIANDO O SERVIDOR (SMTP)
+01/02/13 10:10 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+01/02/13 10:10 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+01/02/13 10:10 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+01/02/13 10:10 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+01/02/13 10:11 - INFO: Enviando Arquivo Id :[38] 
+01/02/13 10:11 - INFO: Arquivo Id :[38] enviado com sucesso 
+01/02/13 10:17 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+01/02/13 10:37 - INFO: INICIANDO TRANSMISSOR....
+01/02/13 10:37 - INFO: INICIANDO O SERVIDOR (POP)
+01/02/13 10:37 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+01/02/13 10:37 - INFO: INICIANDO TAREFA DE RECEPÃ‡AO AUTOMATICA(POP)
+01/02/13 10:37 - INFO:  -->TAREFA DE RECEPÃ‡ÃƒO AUTOMATICA(POP) INICIADA COM SUCESSO
+01/02/13 10:37 - INFO: INICIANDO O SERVIDOR (SMTP)
+01/02/13 10:37 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+01/02/13 10:37 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+01/02/13 10:37 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+01/02/13 10:37 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+01/02/13 10:37 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+01/02/13 10:38 - INFO: INICIANDO TRANSMISSOR....
+01/02/13 10:38 - INFO: INICIANDO O SERVIDOR (POP)
+01/02/13 10:38 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+01/02/13 10:38 - INFO: INICIANDO TAREFA DE RECEPÃ‡AO AUTOMATICA(POP)
+01/02/13 10:38 - INFO:  -->TAREFA DE RECEPÃ‡ÃƒO AUTOMATICA(POP) INICIADA COM SUCESSO
+01/02/13 10:38 - INFO: INICIANDO O SERVIDOR (SMTP)
+01/02/13 10:38 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+01/02/13 10:38 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+01/02/13 10:38 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+01/02/13 10:38 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+01/02/13 10:39 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+01/02/13 10:39 - INFO: INICIANDO TRANSMISSOR....
+01/02/13 10:39 - INFO: INICIANDO O SERVIDOR (POP)
+01/02/13 10:39 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+01/02/13 10:39 - INFO: INICIANDO TAREFA DE RECEPÃ‡AO AUTOMATICA(POP)
+01/02/13 10:39 - INFO:  -->TAREFA DE RECEPÃ‡ÃƒO AUTOMATICA(POP) INICIADA COM SUCESSO
+01/02/13 10:39 - INFO: INICIANDO O SERVIDOR (SMTP)
+01/02/13 10:39 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+01/02/13 10:39 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+01/02/13 10:39 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+01/02/13 10:39 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+01/02/13 11:17 - ERRO: Sem conexÃ£o com o servidorUma tentativa de conexÃ£o falhou porque o componente conectado nÃ£o respondeu
+corretamente apÃ³s um perÃ­odo de tempo ou a conexÃ£o estabelecida falhou
+porque o host conectado nÃ£o respondeu 74.125.137.204:25
+01/02/13 11:17 - INFO: INICIANDO O SERVIDOR (SMTP)
+01/02/13 11:18 - ERRO: Uma tentativa de conexÃ£o falhou porque o componente conectado nÃ£o respondeu
+corretamente apÃ³s um perÃ­odo de tempo ou a conexÃ£o estabelecida falhou
+porque o host conectado nÃ£o respondeu 74.125.137.204:25
+01/02/13 11:18 - INFO: INICIANDO O SERVIDOR (POP)
+01/02/13 11:18 - ERRO: Server not found
+01/02/13 11:18 - ERROR: TRANSMISSOR PARADO
+01/02/13 11:18 - INFO: INICIANDO O SERVIDOR (SMTP)
+01/02/13 11:19 - ERRO: Uma tentativa de conexÃ£o falhou porque o componente conectado nÃ£o respondeu
+corretamente apÃ³s um perÃ­odo de tempo ou a conexÃ£o estabelecida falhou
+porque o host conectado nÃ£o respondeu 74.125.137.204:25
+01/02/13 11:19 - ERROR: TRANSMISSOR PARADO
+01/02/13 11:19 - INFO: INICIANDO O SERVIDOR (POP)
+01/02/13 11:19 - ERRO: Server not found
+01/02/13 11:19 - ERROR: TRANSMISSOR PARADO
+01/02/13 11:19 - INFO: INICIANDO O SERVIDOR (SMTP)
+01/02/13 11:20 - ERRO: Uma tentativa de conexÃ£o falhou porque o componente conectado nÃ£o respondeu
+corretamente apÃ³s um perÃ­odo de tempo ou a conexÃ£o estabelecida falhou
+porque o host conectado nÃ£o respondeu 74.125.137.204:25
+01/02/13 11:20 - ERROR: TRANSMISSOR PARADO
+01/02/13 11:20 - INFO: INICIANDO O SERVIDOR (POP)
+01/02/13 11:20 - ERRO: Server not found
+01/02/13 11:20 - ERROR: TRANSMISSOR PARADO
+01/02/13 11:20 - INFO: INICIANDO O SERVIDOR (SMTP)
+01/02/13 11:21 - ERRO: Este host nÃ£o Ã© conhecido
+01/02/13 11:21 - ERROR: TRANSMISSOR PARADO
+01/02/13 11:21 - INFO: INICIANDO O SERVIDOR (POP)
+01/02/13 11:21 - ERRO: Server not found
+01/02/13 11:21 - ERROR: TRANSMISSOR PARADO
+01/02/13 11:21 - INFO: INICIANDO O SERVIDOR (SMTP)
+01/02/13 11:21 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+01/02/13 11:21 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+01/02/13 11:21 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+01/02/13 11:21 - INFO: INICIANDO O SERVIDOR (POP)
+01/02/13 11:21 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+01/02/13 11:21 - INFO: INICIANDO TAREFA DE RECEPÃ‡AO AUTOMATICA(POP)
+01/02/13 11:21 - INFO:  -->TAREFA DE RECEPÃ‡ÃƒO AUTOMATICA(POP) INICIADA COM SUCESSO
+01/02/13 12:59 - ERRO: Sem conexÃ£o com o servidorUma tentativa de conexÃ£o falhou porque o componente conectado nÃ£o respondeu
+corretamente apÃ³s um perÃ­odo de tempo ou a conexÃ£o estabelecida falhou
+porque o host conectado nÃ£o respondeu 74.125.137.204:25
+01/02/13 12:59 - INFO: INICIANDO O SERVIDOR (SMTP)
+01/02/13 13:00 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+01/02/13 13:00 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+01/02/13 13:00 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+01/02/13 15:14 - ERRO: Sem conexÃ£o com o servidorUma tentativa de conexÃ£o falhou porque o componente conectado nÃ£o respondeu
+corretamente apÃ³s um perÃ­odo de tempo ou a conexÃ£o estabelecida falhou
+porque o host conectado nÃ£o respondeu 74.125.137.204:25
+01/02/13 15:14 - INFO: INICIANDO O SERVIDOR (SMTP)
+01/02/13 15:14 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+01/02/13 15:14 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+01/02/13 15:14 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+01/02/13 16:35 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR

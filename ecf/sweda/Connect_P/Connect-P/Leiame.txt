@@ -1,0 +1,44 @@
+
+  Interface Sweda Connect/P 
+
+  Todos os direitos reservados.	
+  Agosto, 2005
+
+--------------------------------------------------------------------------- 
+
+Conteúdo:
+
+      Arquivo	  	Descrição
+      ConnectP.lib	Arquivo .LIB (Microsoft)
+      ConnectP.DLL	Arquivo .DLL (Microsoft)
+      ConnectP.h	Declaração de tipos e protótipos em linguagem C/C++
+      SWTECF.LIB	Arquivo .LIB (Borland)
+      SWTECF.DLL	Arquivo .DLL (Borland)
+      ConnectP.pas    	Declaração de tipos e protótipos em linguagem Pascal
+      SWMFD.DLL    	DLL para geração do arquivo SINTEGRA
+
+--------------------------------------------------------------------------- 
+
+Delphi
+
+        Deverá ser incluido ao projeto de sua aplicação o arquivo: 
+        Connect.pas 
+	Na instalação do aplicativo copiar o arquivo SWTECF.DLL 
+        para o diretório da aplicação ou do sistema.
+
+
+C Builder
+
+        Deverão ser incluidos ao projeto de sua aplicação os arquivos: 
+        SWECF.LIB e Connect.h  
+	Na instalação do aplicativo copiar o arquivo SWTECF.DLL 
+        para o diretório da aplicação ou do sistema.
+
+
+Visual C
+
+        Deverão ser incluidos ao projeto de sua aplicação os arquivos: 
+        ConnectP.LIB e ConnectP.h  
+	Na instalação do aplicativo copiar os arquivos SWTECF.DLL 
+        e ConnectP.DLL para o diretório da aplicação ou do sistema.
+ 	

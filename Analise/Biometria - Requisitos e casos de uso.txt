@@ -1,0 +1,17 @@
+REQUISITOS DA INTEGRACAO - BIOMETRIA
+
+
+
+1o. Requisito
+	Registrar as Digitais do Cliente 
+	1.1  Parametrizar o numero de digitais capturadas no ato do registro
+
+2o. Requisito	 
+	Identificar o cliente pela biometria nos modulos de orcamento no ato da venda
+
+3o. Requisito
+	Permitir ao cliente uma interface de consulta aos dados financeiros
+
+4o. Requisito
+	Identificar os usuarios via biometria no ato do login
+

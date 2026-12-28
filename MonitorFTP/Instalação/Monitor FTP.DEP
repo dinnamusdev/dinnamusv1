@@ -1,0 +1,27 @@
+[Version]
+Version=1.0.0.11
+
+[Monitor FTP.exe <0009>]
+Dest=$(AppPath)
+Date=09/01/2007
+Time=15:29
+Version=1.0.0.11
+CABFilename=Monitor FTP.CAB
+CABINFFile=Monitor FTP.INF
+Uses1=msvbvm60.dll
+Uses2=oleaut32.dll
+Uses3=olepro32.dll
+Uses4=asycfilt.dll
+Uses5=stdole2.tlb
+Uses6=COMCAT.DLL
+Uses7=ftp.dll
+Uses8=msado15.dll
+Uses9=MSCOMCTL.OCX
+Uses10=MSCOMCT2.OCX
+Uses11=MSDATGRD.OCX
+
+[ftp.dll <0009>]
+Dest=$(WinSysPath)
+Date=07/01/2007
+Time=23:58
+Version=1.0.0.0

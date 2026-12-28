@@ -1,0 +1,42 @@
+
+Controle de Transferencia nº193
+----------------------------------------------
+
+DATA: 20/11/2015
+De: PATCA AEROPORTO
+Para: MATRIZ - PRODUÇÃO
+
+----------------------------------------------
+Responsável:                                                                                                     
+Motorista:                                                                                                     
+Carro:                                                   
+
+----------------------------------------------
+ITENS DA TRANSFERÊNCIA:
+
+PRODUTO                             QUANTIDADE
+430  AC.FEM.EST.ZOO P                       1
+
+NÚMERO DE ITENS: 1
+TOTAL DE PRODUTOS: 1
+
+----------------------------------------------
+
+
+
+
+
+
+
+    --------------------------------------    
+       Responsável:                                                                                                     
+
+
+                     Automação DinnamuS 1.0
+
+
+
+
+
+
+

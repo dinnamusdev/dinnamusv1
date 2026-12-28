@@ -1,0 +1,113 @@
+18/10/11 13:04:24 - Iniciando processo de envio
+18/10/11 13:04:24 - Processando Tabela LOJAS
+18/10/11 13:04:24 - 3 - Registro[s]
+18/10/11 13:04:24 - OK
+
+18/10/11 13:04:24 - Processando Tabela FILIAL
+18/10/11 13:04:24 - 3 - Registro[s]
+18/10/11 13:04:24 - OK
+
+18/10/11 13:04:24 - Processando Tabela GRUPO
+18/10/11 13:04:24 - 17 - Registro[s]
+18/10/11 13:04:24 - OK
+
+18/10/11 13:04:24 - Processando Tabela SUBGRUPO
+18/10/11 13:04:24 - 54 - Registro[s]
+18/10/11 13:04:24 - OK
+
+18/10/11 13:04:24 - Processando Tabela GRADE
+18/10/11 13:04:24 - 1 - Registro[s]
+18/10/11 13:04:24 - OK
+
+18/10/11 13:04:24 - Processando Tabela itenstabgrade
+18/10/11 13:04:24 - 4 - Registro[s]
+18/10/11 13:04:24 - OK
+
+18/10/11 13:04:24 - Processando Tabela FORNECEDORES
+18/10/11 13:04:24 - 3 - Registro[s]
+18/10/11 13:04:24 - OK
+
+18/10/11 13:04:24 - Processando Tabela FABRICANTE
+18/10/11 13:04:24 - 53 - Registro[s]
+18/10/11 13:04:24 - OK
+
+18/10/11 13:04:24 - Processando Tabela TABELADEPRECO
+18/10/11 13:04:24 - 3 - Registro[s]
+18/10/11 13:04:24 - OK
+
+18/10/11 13:04:24 - Processando Tabela CADPRODUTO
+18/10/11 13:04:26 - 12844 - Registro[s]
+18/10/11 13:04:28 - OK
+
+18/10/11 13:04:28 - Processando Tabela ITENSGRADEPRODUTO
+18/10/11 13:04:28 - 12143 - Registro[s]
+18/10/11 13:04:29 - OK
+
+18/10/11 13:04:29 - Processando Tabela ESTOQUEFILIAL
+18/10/11 13:04:30 - 36393 - Registro[s]
+18/10/11 13:04:31 - OK
+
+18/10/11 13:04:31 - Processando Tabela ITENSTABELAPRECO
+18/10/11 13:04:31 - 15859 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela forneceproduto
+18/10/11 13:04:32 - 13 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela CLIENTES
+18/10/11 13:04:32 - 3 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela STATUS
+18/10/11 13:04:32 - 0 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela CLIENTES_FOTO
+18/10/11 13:04:32 - 0 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela OcorrenciasDosClientes
+18/10/11 13:04:32 - 0 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela CLIENTES_CARTAO_RESGATE
+18/10/11 13:04:32 - 0 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela PROFISSAOCLIENTE
+18/10/11 13:04:32 - 0 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela ALIQUOTAS
+18/10/11 13:04:32 - 6 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela CondicoesdeVenda
+18/10/11 13:04:32 - 7 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela usuario
+18/10/11 13:04:32 - 9 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela AcessoUsuario
+18/10/11 13:04:32 - 1416 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela CAIXAS
+18/10/11 13:04:32 - 3 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela TiposdePagamentos
+18/10/11 13:04:32 - 13 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Processando Tabela TabparcPagto
+18/10/11 13:04:32 - 3 - Registro[s]
+18/10/11 13:04:32 - OK
+
+18/10/11 13:04:32 - Compactando arquivo...
+18/10/11 13:04:32 - Gerando arquivo lista
+18/10/11 13:04:32 - Arquivo lista gerado com sucesso
+18/10/11 13:04:39 - Arquivo SINCDINNAMUS_181011130424.ZIP gerado com sucesso

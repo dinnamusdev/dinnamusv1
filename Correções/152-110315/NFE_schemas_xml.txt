@@ -1,0 +1,1 @@
+10$$leiauteNFe_v3.10$$1.0$$UTF-8$$1$$2011-03-21 15:38:09$$select * from NFE_IDe where CodigoNFE=:CodigoNFE$$codigo$$3.10

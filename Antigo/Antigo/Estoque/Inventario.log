@@ -1,0 +1,14 @@
+Line 31: Class MSDataGridLib.DataGrid of control DataGrid1 was not a loaded control class.
+Line 205: Class MSMask.MaskEdBox of control MaskEdBox1 was not a loaded control class.
+Line 279: Class MSDataGridLib.DataGrid of control DBGRID5 was not a loaded control class.
+Line 368: Class MSDataGridLib.DataGrid of control gradedeprodutos was not a loaded control class.
+Line 751: Class MSAdodcLib.Adodc of control dadosinv was not a loaded control class.
+Line 798: Class MSAdodcLib.Adodc of control itensinvent was not a loaded control class.
+Line 845: Class MSAdodcLib.Adodc of control resultado was not a loaded control class.
+Line 892: Class MSAdodcLib.Adodc of control grade was not a loaded control class.
+Line 939: Class MSAdodcLib.Adodc of control produtos was not a loaded control class.
+Line 1006: Class MSDataGridLib.DataGrid of control DataGrid2 was not a loaded control class.
+Line 1155: Class MSMask.MaskEdBox of control MaskEdBox2 was not a loaded control class.
+Line 1168: Class Crystal.CrystalReport of control relinv was not a loaded control class.
+Line 1202: Class MSAdodcLib.Adodc of control MovEstoque was not a loaded control class.
+Line 1249: Class MSAdodcLib.Adodc of control ItensMovEstoque was not a loaded control class.

@@ -1,0 +1,1758 @@
+[Root]
+Most Recent Package=DinnamuS-Server
+
+
+[Package|Instalação do Orcamento|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=c:\saeg\Instalação
+
+[Package|Instalação do Orcamento|Configure DAO ISAMs]
+Applicable=Yes
+Xbase=Yes
+Jet 2.x=Yes
+
+[Package|Instalação do Orcamento|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Instalação do Orcamento|Files Found]
+
+[Package|Instalação do Orcamento|Files Released]
+CRPE32.DLL=
+GDI.DLL=
+User.DLL=
+GCE.DEF=
+gScanDLL.DLL=
+IJL10.DLL=
+GSUBTMR3.DLL=
+GTILEBMP3.DLL=
+MSGHOO32.OCX=
+OC30.DLL=
+U2FXLS.DLL=
+U2FWORDW.DLL=
+U2FWKS.DLL=
+U2FTEXT.DLL=
+U2FSEPV.DLL=
+U2FRTF.DLL=
+U2FREC.DLL=
+U2FHTML.DLL=
+U2FDIF.DLL=
+U2FCR.DLL=
+U2DMAPI.DLL=
+CRXLAT32.DLL=
+Extens16.dll=
+BemaFi32.dll=
+
+[Package|Instalação do Orcamento|Missing Dependency Information]
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=
+C:\WINDOWS\SYSTEM\BemaFI32.dll=
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=
+C:\Saeg\EXTENS32.DLL=
+\\Matriz\c\saeg\EXTENS32.DLL=
+\\Matriz\c\saeg\BemaFI32.dll=
+C:\saeg\BemaFI32.dll=
+
+[Package|Instalação do Orcamento|Out-of-Date Dependency Information]
+C:\WINDOWS\SYSTEM\COMCT332.OCX=
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=
+C:\WINDOWS\SYSTEM\Richtx32.ocx=
+C:\WINDOWS\SYSTEM\CRYSTL32.OCX=
+C:\WINDOWS\SYSTEM\DBGRID32.OCX=
+C:\WINDOWS\SYSTEM\comdlg32.ocx=
+C:\WINNT\system32\comdlg32.ocx=
+C:\WINNT\system32\mscomctl.ocx=
+
+[Package|Instalação do Orcamento|Files Added]
+
+[Package|Instalação do Orcamento|Files Removed]
+c:\windows\system\crpe32.dll=
+c:\windows\system\crystl32.ocx=
+
+[Package|Instalação do Orcamento|Files In Project]
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\Dao2535.tlb=Yes
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\DAO350.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\WINDOWS\SYSTEM\msvbvm60.dll=Yes
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=Yes
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=Yes
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=Yes
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=Yes
+C:\WINDOWS\SYSTEM\MSJET35.DLL=Yes
+C:\WINDOWS\SYSTEM\MSJTER35.DLL=Yes
+C:\WINDOWS\SYSTEM\MSJINT35.DLL=Yes
+C:\WINDOWS\SYSTEM\vbajet32.dll=Yes
+C:\WINDOWS\SYSTEM\expsrv.dll=Yes
+C:\WINDOWS\SYSTEM\MSRD2X35.DLL=Yes
+C:\WINDOWS\SYSTEM\MSREPL35.DLL=Yes
+C:\WINDOWS\SYSTEM\VB5DB.DLL=Yes
+C:\WINDOWS\SYSTEM\MSADODC.OCX=Yes
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=Yes
+C:\WINDOWS\SYSTEM\MSBIND.DLL=Yes
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=Yes
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=Yes
+C:\WINDOWS\SYSTEM\TABCTL32.OCX=Yes
+C:\WINDOWS\SYSTEM\RICHTX32.OCX=Yes
+C:\WINDOWS\SYSTEM\mscomctl.ocx=Yes
+C:\WINDOWS\SYSTEM\Crystl32.OCX=No
+C:\WINDOWS\SYSTEM\crpe32.dll=No
+C:\WINDOWS\SYSTEM\MSDATGRD.OCX=Yes
+C:\WINDOWS\SYSTEM\MSDATLST.OCX=Yes
+C:\WINDOWS\SYSTEM\comdlg32.ocx=Yes
+C:\WINDOWS\SYSTEM\MSXBSE35.DLL=Yes
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=Yes
+C:\WINDOWS\SYSTEM\MCI32.OCX=Yes
+C:\saeg\BemaFI32.dll=Yes
+C:\saeg\EXTENS32.DLL=Yes
+C:\saeg\DBGRID32.OCX=Yes
+C:\saeg\Cotação.exe=Yes
+
+[Package|Instalação do Orcamento|Configure Registry Files]
+Applicable=No
+
+[Package|Instalação do Orcamento|Configure Remote Servers]
+Applicable=No
+
+[Package|Instalação do Orcamento|Install Locations]
+C:\Saeg\SAEg.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\Dao2535.tlb=$(MSDAOPath)
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\SYSTEM\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msjter35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\Msjint35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VBAJET32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\EXPSRV.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrd2x35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\BemaFI32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Richtx32.ocx=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\COMCT232.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\PICCLP32.OCX=$(WinSysPath)
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCT332.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSBIND.DLL=$(WinSysPath)
+C:\Arquivos de programas\Arquivos comuns\designer\MSDERUN.DLL=$(CommonFiles)\designer
+C:\WINDOWS\SYSTEM\CRYSTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\msxbse35.dll=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Saeg\Orçamento.exe=$(AppPath)
+C:\Saeg\EXTENS32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\CRPE32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\PG32.DLL=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\CO2C40EN.DLL=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT20.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\P2BBND.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2BDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2CTDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2IRDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SODBC.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2DDISK.DLL=$(WinPath)\Crystal
+C:\saeg\SFI.exe=$(AppPath)
+C:\saeg\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSDATLST.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\comdlg32.ocx=$(WinSysPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJTER35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJINT35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\MSRD2X35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINNT\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINNT\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINNT\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINNT\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINNT\system32\DBLIST32.OCX=$(WinSysPath)
+C:\WINNT\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\RICHTX32.OCX=$(WinSysPath)
+C:\WINNT\system32\mscomctl.ocx=$(WinSysPath)
+C:\WINNT\system32\Crystl32.OCX=$(WinSysPath)
+C:\WINNT\system32\crpe32.dll=$(WinSysPath)
+C:\WINNT\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINNT\system32\MSDATLST.OCX=$(WinSysPath)
+C:\WINNT\system32\comdlg32.ocx=$(WinSysPath)
+C:\WINNT\system32\MSXBSE35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+\\Matriz\c\saeg\SFI.exe=$(AppPath)
+\\Matriz\c\saeg\BemaFI32.dll=$(WinSysPath)
+\\Matriz\c\saeg\EXTENS32.DLL=$(WinSysPath)
+\\Matriz\c\saeg\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MCI32.OCX=$(WinSysPath)
+C:\saeg\BemaFI32.dll=$(WinSysPath)
+C:\saeg\Cotação.exe=$(AppPath)
+
+[Package|Instalação do Orcamento|Configure Shared Files]
+Applicable=Yes
+C:\Saeg\SAEg.exe=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Saeg\Orçamento.exe=Yes
+C:\saeg\SFI.exe=No
+\\Matriz\c\saeg\SFI.exe=Yes
+C:\saeg\Cotação.exe=Yes
+
+[Package|Instalação do Orcamento|Distribution]
+Type=multi
+Size=1.44 MB
+Title=Orcamento Sae
+
+[Package|Instalação do Orcamento|IconGroups]
+Group0=Orcamento Sae
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Instalação do Orcamento|Orcamento Sae]
+Icon1=SAEg.exe
+Title1=Orcamento Sae
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Instalação do Orcamento|Package]
+PackageFolder=c:\saeg\Instalação
+ProjectFolder=C:\saeg
+ServerSideCab=
+File1=c:\saeg\Instalação\setup.exe
+File2=c:\saeg\Instalação\Setup.Lst
+File3=c:\saeg\Instalação\Cotaçã1.CAB
+File4=c:\saeg\Instalação\Cotaçã2.CAB
+File5=c:\saeg\Instalação\Cotaçã3.CAB
+File6=c:\saeg\Instalação\Cotaçã4.CAB
+Handler1=PDWizard.FloppyDplySubWiz
+Handler2=PDWizard.FolderDplySubWiz
+Handler3=PDWizard.WebPostDplySubWiz
+
+[Package|Instalação da Cotação|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=c:\saeg\Instalação
+
+[Package|Instalação da Cotação|Configure DAO ISAMs]
+Applicable=Yes
+Xbase=Yes
+Jet 2.x=Yes
+
+[Package|Instalação da Cotação|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Instalação da Cotação|Files Found]
+
+[Package|Instalação da Cotação|Files Released]
+CRPE32.DLL=
+GDI.DLL=
+User.DLL=
+GCE.DEF=
+gScanDLL.DLL=
+IJL10.DLL=
+GSUBTMR3.DLL=
+GTILEBMP3.DLL=
+MSGHOO32.OCX=
+OC30.DLL=
+U2FXLS.DLL=
+U2FWORDW.DLL=
+U2FWKS.DLL=
+U2FTEXT.DLL=
+U2FSEPV.DLL=
+U2FRTF.DLL=
+U2FREC.DLL=
+U2FHTML.DLL=
+U2FDIF.DLL=
+U2FCR.DLL=
+U2DMAPI.DLL=
+CRXLAT32.DLL=
+Extens16.dll=
+BemaFi32.dll=
+
+[Package|Instalação da Cotação|Missing Dependency Information]
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=
+C:\WINDOWS\SYSTEM\BemaFI32.dll=
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=
+C:\Saeg\EXTENS32.DLL=
+\\Matriz\c\saeg\EXTENS32.DLL=
+\\Matriz\c\saeg\BemaFI32.dll=
+C:\saeg\BemaFI32.dll=
+
+[Package|Instalação da Cotação|Out-of-Date Dependency Information]
+C:\WINDOWS\SYSTEM\COMCT332.OCX=
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=
+C:\WINDOWS\SYSTEM\Richtx32.ocx=
+C:\WINDOWS\SYSTEM\CRYSTL32.OCX=
+C:\WINDOWS\SYSTEM\DBGRID32.OCX=
+C:\WINDOWS\SYSTEM\comdlg32.ocx=
+C:\WINNT\system32\comdlg32.ocx=
+C:\WINNT\system32\mscomctl.ocx=
+
+[Package|Instalação da Cotação|Files Added]
+
+[Package|Instalação da Cotação|Files Removed]
+c:\windows\system\crpe32.dll=
+c:\windows\system\crystl32.ocx=
+
+[Package|Instalação da Cotação|Files In Project]
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\Dao2535.tlb=Yes
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\DAO350.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\WINDOWS\SYSTEM\msvbvm60.dll=Yes
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=Yes
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=Yes
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=Yes
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=Yes
+C:\WINDOWS\SYSTEM\MSJET35.DLL=Yes
+C:\WINDOWS\SYSTEM\MSJTER35.DLL=Yes
+C:\WINDOWS\SYSTEM\MSJINT35.DLL=Yes
+C:\WINDOWS\SYSTEM\vbajet32.dll=Yes
+C:\WINDOWS\SYSTEM\expsrv.dll=Yes
+C:\WINDOWS\SYSTEM\MSRD2X35.DLL=Yes
+C:\WINDOWS\SYSTEM\MSREPL35.DLL=Yes
+C:\WINDOWS\SYSTEM\VB5DB.DLL=Yes
+C:\WINDOWS\SYSTEM\MSADODC.OCX=Yes
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=Yes
+C:\WINDOWS\SYSTEM\MSBIND.DLL=Yes
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=Yes
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=Yes
+C:\WINDOWS\SYSTEM\TABCTL32.OCX=Yes
+C:\WINDOWS\SYSTEM\RICHTX32.OCX=Yes
+C:\WINDOWS\SYSTEM\mscomctl.ocx=Yes
+C:\WINDOWS\SYSTEM\Crystl32.OCX=No
+C:\WINDOWS\SYSTEM\crpe32.dll=No
+C:\WINDOWS\SYSTEM\MSDATGRD.OCX=Yes
+C:\WINDOWS\SYSTEM\MSDATLST.OCX=Yes
+C:\WINDOWS\SYSTEM\comdlg32.ocx=Yes
+C:\WINDOWS\SYSTEM\MSXBSE35.DLL=Yes
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=Yes
+C:\WINDOWS\SYSTEM\MCI32.OCX=Yes
+C:\saeg\BemaFI32.dll=Yes
+C:\saeg\EXTENS32.DLL=Yes
+C:\saeg\DBGRID32.OCX=Yes
+C:\saeg\Cotação.exe=Yes
+
+[Package|Instalação da Cotação|Configure Registry Files]
+Applicable=No
+
+[Package|Instalação da Cotação|Configure Remote Servers]
+Applicable=No
+
+[Package|Instalação da Cotação|Install Locations]
+C:\Saeg\SAEg.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\Dao2535.tlb=$(MSDAOPath)
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\SYSTEM\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msjter35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\Msjint35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VBAJET32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\EXPSRV.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrd2x35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\BemaFI32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Richtx32.ocx=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\COMCT232.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\PICCLP32.OCX=$(WinSysPath)
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCT332.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSBIND.DLL=$(WinSysPath)
+C:\Arquivos de programas\Arquivos comuns\designer\MSDERUN.DLL=$(CommonFiles)\designer
+C:\WINDOWS\SYSTEM\CRYSTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\msxbse35.dll=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Saeg\Orçamento.exe=$(AppPath)
+C:\Saeg\EXTENS32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\CRPE32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\PG32.DLL=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\CO2C40EN.DLL=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT20.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\P2BBND.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2BDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2CTDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2IRDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SODBC.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2DDISK.DLL=$(WinPath)\Crystal
+C:\saeg\SFI.exe=$(AppPath)
+C:\saeg\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSDATLST.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\comdlg32.ocx=$(WinSysPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJTER35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJINT35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\MSRD2X35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINNT\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINNT\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINNT\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINNT\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINNT\system32\DBLIST32.OCX=$(WinSysPath)
+C:\WINNT\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\RICHTX32.OCX=$(WinSysPath)
+C:\WINNT\system32\mscomctl.ocx=$(WinSysPath)
+C:\WINNT\system32\Crystl32.OCX=$(WinSysPath)
+C:\WINNT\system32\crpe32.dll=$(WinSysPath)
+C:\WINNT\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINNT\system32\MSDATLST.OCX=$(WinSysPath)
+C:\WINNT\system32\comdlg32.ocx=$(WinSysPath)
+C:\WINNT\system32\MSXBSE35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+\\Matriz\c\saeg\SFI.exe=$(AppPath)
+\\Matriz\c\saeg\BemaFI32.dll=$(WinSysPath)
+\\Matriz\c\saeg\EXTENS32.DLL=$(WinSysPath)
+\\Matriz\c\saeg\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MCI32.OCX=$(WinSysPath)
+C:\saeg\BemaFI32.dll=$(WinSysPath)
+C:\saeg\Cotação.exe=$(AppPath)
+
+[Package|Instalação da Cotação|Configure Shared Files]
+Applicable=Yes
+C:\Saeg\SAEg.exe=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Saeg\Orçamento.exe=Yes
+C:\saeg\SFI.exe=No
+\\Matriz\c\saeg\SFI.exe=Yes
+C:\saeg\Cotação.exe=Yes
+
+[Package|Instalação da Cotação|Distribution]
+Type=multi
+Size=1.44 MB
+Title=Instalação da Cotação
+
+[Package|Instalação da Cotação|Package]
+PackageFolder=c:\saeg\Instalação
+ProjectFolder=C:\saeg
+ServerSideCab=
+File1=c:\saeg\Instalação\setup.exe
+File2=c:\saeg\Instalação\Setup.Lst
+File3=c:\saeg\Instalação\Cotaçã1.CAB
+File4=c:\saeg\Instalação\Cotaçã2.CAB
+File5=c:\saeg\Instalação\Cotaçã3.CAB
+File6=c:\saeg\Instalação\Cotaçã4.CAB
+Handler1=PDWizard.FloppyDplySubWiz
+Handler2=PDWizard.FolderDplySubWiz
+Handler3=PDWizard.WebPostDplySubWiz
+
+[Package|Instalação da Cotação|IconGroups]
+Group0=Orcamento Sae
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Instalação da Cotação|Orcamento Sae]
+Icon1=Cotação.exe
+Title1=Cotação
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Instalação do Administrador|IconGroups]
+Group0=Orcamento Sae
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Instalação do Administrador|Orcamento Sae]
+Icon1=Administrador.exe
+Title1=Administrador
+StartIn1=$(AppPath)
+Key1=Icon3
+
+
+[Package|Instalação do Administrador|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=c:\Instalação do Dinnamus
+
+[Package|Instalação do Administrador|Configure DAO ISAMs]
+Applicable=Yes
+Xbase=Yes
+Jet 2.x=Yes
+Lotus=No
+Text=No
+Paradox=No
+Excel=No
+
+[Package|Instalação do Administrador|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Instalação do Administrador|Files Found]
+
+[Package|Instalação do Administrador|Files Released]
+CRPE32.DLL=
+GDI.DLL=
+User.DLL=
+GCE.DEF=
+gScanDLL.DLL=
+IJL10.DLL=
+GSUBTMR3.DLL=
+GTILEBMP3.DLL=
+MSGHOO32.OCX=
+OC30.DLL=
+U2FXLS.DLL=
+U2FWORDW.DLL=
+U2FWKS.DLL=
+U2FTEXT.DLL=
+U2FSEPV.DLL=
+U2FRTF.DLL=
+U2FREC.DLL=
+U2FHTML.DLL=
+U2FDIF.DLL=
+U2FCR.DLL=
+U2DMAPI.DLL=
+CRXLAT32.DLL=
+Extens16.dll=
+BemaFi32.dll=
+PG32CONV.DLL=
+SSCSDK80.DLL=
+Extens32.dll=
+USER=
+
+[Package|Instalação do Administrador|Missing Dependency Information]
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=
+C:\WINDOWS\SYSTEM\BemaFI32.dll=
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=
+C:\Saeg\EXTENS32.DLL=
+\\Matriz\c\saeg\EXTENS32.DLL=
+\\Matriz\c\saeg\BemaFI32.dll=
+C:\saeg\BemaFI32.dll=
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxdrt.dll=
+C:\WINDOWS\SYSTEM\OC30.DLL=
+C:\WINDOWS\SYSTEM\VertMenu.ocx=
+C:\WINDOWS\SYSTEM\DAXCTLE.OCX=
+C:\WINDOWS\SYSTEM\FlatBtn2.ocx=
+
+[Package|Instalação do Administrador|Out-of-Date Dependency Information]
+C:\WINDOWS\SYSTEM\COMCT332.OCX=
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=
+C:\WINDOWS\SYSTEM\Richtx32.ocx=
+C:\WINDOWS\SYSTEM\CRYSTL32.OCX=
+C:\WINDOWS\SYSTEM\DBGRID32.OCX=
+C:\WINDOWS\SYSTEM\comdlg32.ocx=
+C:\WINNT\system32\comdlg32.ocx=
+C:\WINNT\system32\mscomctl.ocx=
+C:\WINDOWS\SYSTEM\MSBIND.DLL=
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=
+C:\WINDOWS\SYSTEM\msflxgrd.ocx=
+
+[Package|Instalação do Administrador|Files Added]
+
+[Package|Instalação do Administrador|Files Removed]
+c:\windows\system\crpe32.dll=
+c:\windows\system\crystl32.ocx=
+c:\arquivos de programas\seagate software\viewers\activexviewer\crviewer.dll=
+
+[Package|Instalação do Administrador|Files In Project]
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\Dao2535.tlb=Yes
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\DAO350.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\WINDOWS\SYSTEM\msvbvm60.dll=Yes
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=Yes
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=Yes
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=Yes
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=Yes
+C:\WINDOWS\SYSTEM\MSJET35.DLL=Yes
+C:\WINDOWS\SYSTEM\MSJTER35.DLL=Yes
+C:\WINDOWS\SYSTEM\MSJINT35.DLL=Yes
+C:\WINDOWS\SYSTEM\vbajet32.dll=Yes
+C:\WINDOWS\SYSTEM\expsrv.dll=Yes
+C:\WINDOWS\SYSTEM\MSRD2X35.DLL=Yes
+C:\WINDOWS\SYSTEM\MSREPL35.DLL=Yes
+C:\WINDOWS\SYSTEM\VB5DB.DLL=Yes
+C:\WINDOWS\SYSTEM\MSADODC.OCX=Yes
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=Yes
+C:\WINDOWS\SYSTEM\MSBIND.DLL=Yes
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=Yes
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=Yes
+C:\WINDOWS\SYSTEM\TABCTL32.OCX=Yes
+C:\WINDOWS\SYSTEM\RICHTX32.OCX=Yes
+C:\WINDOWS\SYSTEM\mscomctl.ocx=Yes
+C:\WINDOWS\SYSTEM\Crystl32.OCX=No
+C:\WINDOWS\SYSTEM\crpe32.dll=No
+C:\WINDOWS\SYSTEM\MSDATGRD.OCX=Yes
+C:\WINDOWS\SYSTEM\MSDATLST.OCX=Yes
+C:\WINDOWS\SYSTEM\comdlg32.ocx=Yes
+C:\WINDOWS\SYSTEM\MSXBSE35.DLL=Yes
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=Yes
+C:\WINDOWS\SYSTEM\MCI32.OCX=Yes
+C:\Dinnamus\viagem_261102\Administrador.exe=Yes
+C:\WINDOWS\SYSTEM\BemaFI32.dll=Yes
+C:\WINDOWS\SYSTEM\OC30.DLL=Yes
+C:\WINDOWS\SYSTEM\DBGRID32.OCX=Yes
+C:\WINDOWS\SYSTEM\PICCLP32.OCX=Yes
+C:\WINDOWS\SYSTEM\MSHFLXGD.OCX=Yes
+C:\WINDOWS\SYSTEM\COMCT232.OCX=Yes
+C:\WINDOWS\SYSTEM\MSCOMCT2.OCX=Yes
+C:\WINDOWS\SYSTEM\COMCT332.OCX=Yes
+C:\Arquivos de programas\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=No
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxdrt.dll=Yes
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxddrt.dll=Yes
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=Yes
+C:\WINDOWS\SYSTEM\Crpaig80.dll=Yes
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=Yes
+C:\WINDOWS\SYSTEM\MFC42.DLL=Yes
+C:\WINDOWS\SYSTEM\P2smon.dll=Yes
+C:\WINDOWS\SYSTEM\FlatBtn2.ocx=Yes
+C:\WINDOWS\SYSTEM\DAXCTLE.OCX=Yes
+C:\WINDOWS\SYSTEM\msflxgrd.ocx=Yes
+C:\WINDOWS\SYSTEM\VertMenu.ocx=Yes
+
+[Package|Instalação do Administrador|Configure Registry Files]
+Applicable=No
+
+[Package|Instalação do Administrador|Configure Remote Servers]
+Applicable=No
+
+[Package|Instalação do Administrador|Install Locations]
+C:\Saeg\SAEg.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\Dao2535.tlb=$(MSDAOPath)
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\SYSTEM\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msjter35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\Msjint35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VBAJET32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\EXPSRV.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrd2x35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\BemaFI32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Richtx32.ocx=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\COMCT232.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\PICCLP32.OCX=$(WinSysPath)
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCT332.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSBIND.DLL=$(WinSysPath)
+C:\Arquivos de programas\Arquivos comuns\designer\MSDERUN.DLL=$(CommonFiles)\designer
+C:\WINDOWS\SYSTEM\CRYSTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\msxbse35.dll=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Saeg\Orçamento.exe=$(AppPath)
+C:\Saeg\EXTENS32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\CRPE32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\PG32.DLL=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\CO2C40EN.DLL=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT20.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\P2BBND.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2BDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2CTDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2IRDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SODBC.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2DDISK.DLL=$(WinPath)\Crystal
+C:\saeg\SFI.exe=$(AppPath)
+C:\saeg\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSDATLST.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\comdlg32.ocx=$(WinSysPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJTER35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJINT35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\MSRD2X35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINNT\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINNT\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINNT\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINNT\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINNT\system32\DBLIST32.OCX=$(WinSysPath)
+C:\WINNT\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\RICHTX32.OCX=$(WinSysPath)
+C:\WINNT\system32\mscomctl.ocx=$(WinSysPath)
+C:\WINNT\system32\Crystl32.OCX=$(WinSysPath)
+C:\WINNT\system32\crpe32.dll=$(WinSysPath)
+C:\WINNT\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINNT\system32\MSDATLST.OCX=$(WinSysPath)
+C:\WINNT\system32\comdlg32.ocx=$(WinSysPath)
+C:\WINNT\system32\MSXBSE35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+\\Matriz\c\saeg\SFI.exe=$(AppPath)
+\\Matriz\c\saeg\BemaFI32.dll=$(WinSysPath)
+\\Matriz\c\saeg\EXTENS32.DLL=$(WinSysPath)
+\\Matriz\c\saeg\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MCI32.OCX=$(WinSysPath)
+C:\saeg\BemaFI32.dll=$(WinSysPath)
+C:\saeg\Cotação.exe=$(AppPath)
+C:\saeg\Administrador.exe=$(AppPath)
+C:\Dinnamus\viagem_261102\Administrador.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\OC30.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSHFLXGD.OCX=$(WinSysPath)
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxdrt.dll=$(WinSysPath)
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxddrt.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Crpaig80.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MFC42.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2smon.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\FlatBtn2.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DAXCTLE.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\msflxgrd.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\VertMenu.ocx=$(WinSysPath)
+
+[Package|Instalação do Administrador|Configure Shared Files]
+Applicable=Yes
+C:\Saeg\SAEg.exe=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Saeg\Orçamento.exe=Yes
+C:\saeg\SFI.exe=No
+\\Matriz\c\saeg\SFI.exe=Yes
+C:\saeg\Cotação.exe=Yes
+C:\saeg\Administrador.exe=No
+C:\Dinnamus\viagem_261102\Administrador.exe=Yes
+
+[Package|Instalação do Administrador|Distribution]
+Type=single
+Size=1.44 MB
+Title=Instalação do Administrador
+
+[Package|Instalação do Administrador|Package]
+PackageFolder=c:\Instalação do Dinnamus
+ProjectFolder=C:\Dinnamus\viagem_261102
+ServerSideCab=
+File1=c:\Instalação do Dinnamus\setup.exe
+File2=c:\Instalação do Dinnamus\Setup.Lst
+File3=c:\Instalação do Dinnamus\Administrador.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Soluções DinnamuS|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=c:\Instalação do Dinnamus
+
+[Package|Soluções DinnamuS|Configure DAO ISAMs]
+Applicable=Yes
+Xbase=Yes
+Jet 2.x=Yes
+Lotus=No
+Text=No
+Paradox=No
+Excel=No
+
+[Package|Soluções DinnamuS|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Soluções DinnamuS|Files Found]
+
+[Package|Soluções DinnamuS|Files Released]
+CRPE32.DLL=
+GDI.DLL=
+User.DLL=
+GCE.DEF=
+gScanDLL.DLL=
+IJL10.DLL=
+GSUBTMR3.DLL=
+GTILEBMP3.DLL=
+MSGHOO32.OCX=
+OC30.DLL=
+U2FXLS.DLL=
+U2FWORDW.DLL=
+U2FWKS.DLL=
+U2FTEXT.DLL=
+U2FSEPV.DLL=
+U2FRTF.DLL=
+U2FREC.DLL=
+U2FHTML.DLL=
+U2FDIF.DLL=
+U2FCR.DLL=
+U2DMAPI.DLL=
+CRXLAT32.DLL=
+Extens16.dll=
+BemaFi32.dll=
+PG32CONV.DLL=
+SSCSDK80.DLL=
+Extens32.dll=
+USER=
+ExpSrv.dll=
+
+[Package|Soluções DinnamuS|Missing Dependency Information]
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=
+C:\WINDOWS\SYSTEM\BemaFI32.dll=
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=
+C:\Saeg\EXTENS32.DLL=
+\\Matriz\c\saeg\EXTENS32.DLL=
+\\Matriz\c\saeg\BemaFI32.dll=
+C:\saeg\BemaFI32.dll=
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxdrt.dll=
+C:\WINDOWS\SYSTEM\OC30.DLL=
+C:\WINDOWS\SYSTEM\VertMenu.ocx=
+C:\WINDOWS\SYSTEM\DAXCTLE.OCX=
+C:\WINDOWS\SYSTEM\FlatBtn2.ocx=
+C:\WINDOWS\SYSTEM\BarCode.ocx=
+
+[Package|Soluções DinnamuS|Out-of-Date Dependency Information]
+C:\WINDOWS\SYSTEM\COMCT332.OCX=
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=
+C:\WINDOWS\SYSTEM\Richtx32.ocx=
+C:\WINDOWS\SYSTEM\CRYSTL32.OCX=
+C:\WINDOWS\SYSTEM\DBGRID32.OCX=
+C:\WINDOWS\SYSTEM\comdlg32.ocx=
+C:\WINNT\system32\comdlg32.ocx=
+C:\WINNT\system32\mscomctl.ocx=
+C:\WINDOWS\SYSTEM\MSBIND.DLL=
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=
+C:\WINDOWS\SYSTEM\msflxgrd.ocx=
+
+[Package|Soluções DinnamuS|Files Added]
+C:\Dinnamus\viagem_261102\abcClienteQuantidade.rpt=
+C:\Dinnamus\viagem_261102\abcClienteValores.rpt=
+C:\Dinnamus\viagem_261102\abcFornecedoresQuantidade.rpt=
+C:\Dinnamus\viagem_261102\abcFornecedoresValores.rpt=
+C:\Dinnamus\viagem_261102\abcGrupoQuantidade.rpt=
+C:\Dinnamus\viagem_261102\abcProdutoQuantidade.rpt=
+C:\Dinnamus\viagem_261102\abcProdutoValores.rpt=
+C:\Dinnamus\viagem_261102\abcVendedorValor.rpt=
+C:\Dinnamus\viagem_261102\AnaliticoDeVendas.rpt=
+C:\Dinnamus\viagem_261102\aniversario.rpt=
+C:\Dinnamus\viagem_261102\apaga2.rpt=
+C:\Dinnamus\viagem_261102\apaga3.rpt=
+C:\Dinnamus\viagem_261102\apaga4.rpt=
+C:\Dinnamus\viagem_261102\apagar.rpt=
+C:\Dinnamus\viagem_261102\areceber.rpt=
+C:\Dinnamus\viagem_261102\areceber2.rpt=
+C:\Dinnamus\viagem_261102\areceber3.rpt=
+C:\Dinnamus\viagem_261102\AvisoRegistroSPC.rpt=
+C:\Dinnamus\viagem_261102\buletas.rpt=
+C:\Dinnamus\viagem_261102\Caixa.rpt=
+C:\Dinnamus\viagem_261102\carne.rpt=
+C:\Dinnamus\viagem_261102\carneD.rpt=
+C:\Dinnamus\viagem_261102\cartacobranca1.rpt=
+C:\Dinnamus\viagem_261102\cheque01.rpt=
+C:\Dinnamus\viagem_261102\cheque01e.rpt=
+C:\Dinnamus\viagem_261102\cheque03.rpt=
+C:\Dinnamus\viagem_261102\cheque02.rpt=
+C:\Dinnamus\viagem_261102\cheque04.rpt=
+C:\Dinnamus\viagem_261102\contacorrente.rpt=
+C:\Dinnamus\viagem_261102\etiq.rpt=
+C:\Dinnamus\viagem_261102\ETIQ2.rpt=
+C:\Dinnamus\viagem_261102\etiqueta01.rpt=
+C:\Dinnamus\viagem_261102\gradestotais.rpt=
+C:\Dinnamus\viagem_261102\inventario.rpt=
+C:\Dinnamus\viagem_261102\ListaProdutos.rpt=
+C:\Dinnamus\viagem_261102\MovEstoque.rpt=
+C:\Dinnamus\viagem_261102\Orcamento.rpt=
+C:\Dinnamus\viagem_261102\Orcamento2.rpt=
+C:\Dinnamus\viagem_261102\OrdemDeServico.rpt=
+C:\Dinnamus\viagem_261102\progcartao.rpt=
+C:\Dinnamus\viagem_261102\ProtocoloAvisoCobranca.rpt=
+C:\Dinnamus\viagem_261102\ProtocoloAvisoRegistroSPC.rpt=
+C:\Dinnamus\viagem_261102\ProtocoloRegistroSPC.rpt=
+C:\Dinnamus\viagem_261102\recibo.rpt=
+C:\Dinnamus\viagem_261102\recibo2.rpt=
+C:\Dinnamus\viagem_261102\RelatorioDePedidos.rpt=
+C:\Dinnamus\viagem_261102\RelComissao.rpt=
+C:\Dinnamus\viagem_261102\relcli.rpt=
+C:\Dinnamus\viagem_261102\RelConveio.rpt=
+C:\Dinnamus\viagem_261102\relOrc2.rpt=
+C:\Dinnamus\viagem_261102\relOrcamentos.rpt=
+C:\Dinnamus\viagem_261102\relOrcRes.rpt=
+C:\Dinnamus\viagem_261102\relOrcRes2.rpt=
+C:\Dinnamus\viagem_261102\relvenda.rpt=
+C:\Dinnamus\viagem_261102\RESUMO DOS SERVICOS.rpt=
+C:\Dinnamus\viagem_261102\saldoestoque.rpt=
+C:\Dinnamus\viagem_261102\TabeladePreço.rpt=
+C:\Dinnamus\viagem_261102\venccartao.rpt=
+C:\Dinnamus\viagem_261102\visaodup.rpt=
+C:\Dinnamus\viagem_261102\bloqueado.ico=
+C:\Dinnamus\viagem_261102\liberado.ico=
+C:\Dinnamus\viagem_261102\MAIL01A.ICO=
+C:\Dinnamus\viagem_261102\pasta.ico=
+C:\Dinnamus\viagem_261102\Dinnamus_DadosInstalacao.Din=
+
+[Package|Soluções DinnamuS|Files Removed]
+c:\windows\system\crpe32.dll=
+c:\windows\system\crystl32.ocx=
+c:\arquivos de programas\seagate software\viewers\activexviewer\crviewer.dll=
+
+[Package|Soluções DinnamuS|Files In Project]
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\Dao2535.tlb=Yes
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\DAO350.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\WINDOWS\SYSTEM\msvbvm60.dll=Yes
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=Yes
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=Yes
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=Yes
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=Yes
+C:\WINDOWS\SYSTEM\MSJET35.DLL=Yes
+C:\WINDOWS\SYSTEM\MSJTER35.DLL=Yes
+C:\WINDOWS\SYSTEM\MSJINT35.DLL=Yes
+C:\WINDOWS\SYSTEM\vbajet32.dll=Yes
+C:\WINDOWS\SYSTEM\MSRD2X35.DLL=Yes
+C:\WINDOWS\SYSTEM\MSREPL35.DLL=Yes
+C:\WINDOWS\SYSTEM\VB5DB.DLL=Yes
+C:\WINDOWS\SYSTEM\MSADODC.OCX=Yes
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=Yes
+C:\WINDOWS\SYSTEM\MSBIND.DLL=Yes
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=Yes
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=Yes
+C:\WINDOWS\SYSTEM\TABCTL32.OCX=Yes
+C:\WINDOWS\SYSTEM\RICHTX32.OCX=Yes
+C:\WINDOWS\SYSTEM\mscomctl.ocx=Yes
+C:\WINDOWS\SYSTEM\Crystl32.OCX=No
+C:\WINDOWS\SYSTEM\crpe32.dll=No
+C:\WINDOWS\SYSTEM\MSDATGRD.OCX=Yes
+C:\WINDOWS\SYSTEM\MSDATLST.OCX=Yes
+C:\WINDOWS\SYSTEM\comdlg32.ocx=Yes
+C:\WINDOWS\SYSTEM\MSXBSE35.DLL=Yes
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=Yes
+C:\WINDOWS\SYSTEM\MCI32.OCX=Yes
+C:\WINDOWS\SYSTEM\BemaFI32.dll=Yes
+C:\WINDOWS\SYSTEM\DBGRID32.OCX=Yes
+C:\WINDOWS\SYSTEM\PICCLP32.OCX=Yes
+C:\WINDOWS\SYSTEM\MSHFLXGD.OCX=Yes
+C:\WINDOWS\SYSTEM\COMCT232.OCX=Yes
+C:\WINDOWS\SYSTEM\MSCOMCT2.OCX=Yes
+C:\WINDOWS\SYSTEM\COMCT332.OCX=Yes
+C:\Arquivos de programas\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=No
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxdrt.dll=Yes
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxddrt.dll=Yes
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=Yes
+C:\WINDOWS\SYSTEM\Crpaig80.dll=Yes
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=Yes
+C:\WINDOWS\SYSTEM\MFC42.DLL=Yes
+C:\WINDOWS\SYSTEM\P2smon.dll=Yes
+C:\WINDOWS\SYSTEM\FlatBtn2.ocx=Yes
+C:\WINDOWS\SYSTEM\DAXCTLE.OCX=Yes
+C:\WINDOWS\SYSTEM\msflxgrd.ocx=Yes
+C:\WINDOWS\SYSTEM\VertMenu.ocx=Yes
+C:\Dinnamus\viagem_261102\Administrador.exe=Yes
+C:\WINDOWS\SYSTEM\expsrv.dll=Yes
+C:\WINDOWS\SYSTEM\BarCode.ocx=Yes
+C:\Dinnamus\viagem_261102\abcClienteQuantidade.rpt=Yes
+C:\Dinnamus\viagem_261102\abcClienteValores.rpt=Yes
+C:\Dinnamus\viagem_261102\abcFornecedoresQuantidade.rpt=Yes
+C:\Dinnamus\viagem_261102\abcFornecedoresValores.rpt=Yes
+C:\Dinnamus\viagem_261102\abcGrupoQuantidade.rpt=Yes
+C:\Dinnamus\viagem_261102\abcProdutoQuantidade.rpt=Yes
+C:\Dinnamus\viagem_261102\abcProdutoValores.rpt=Yes
+C:\Dinnamus\viagem_261102\abcVendedorValor.rpt=Yes
+C:\Dinnamus\viagem_261102\AnaliticoDeVendas.rpt=Yes
+C:\Dinnamus\viagem_261102\aniversario.rpt=Yes
+C:\Dinnamus\viagem_261102\apaga2.rpt=Yes
+C:\Dinnamus\viagem_261102\apaga3.rpt=Yes
+C:\Dinnamus\viagem_261102\apaga4.rpt=Yes
+C:\Dinnamus\viagem_261102\apagar.rpt=Yes
+C:\Dinnamus\viagem_261102\areceber.rpt=Yes
+C:\Dinnamus\viagem_261102\areceber2.rpt=Yes
+C:\Dinnamus\viagem_261102\areceber3.rpt=Yes
+C:\Dinnamus\viagem_261102\AvisoRegistroSPC.rpt=Yes
+C:\Dinnamus\viagem_261102\buletas.rpt=Yes
+C:\Dinnamus\viagem_261102\Caixa.rpt=Yes
+C:\Dinnamus\viagem_261102\carne.rpt=Yes
+C:\Dinnamus\viagem_261102\carneD.rpt=Yes
+C:\Dinnamus\viagem_261102\cartacobranca1.rpt=Yes
+C:\Dinnamus\viagem_261102\cheque01.rpt=Yes
+C:\Dinnamus\viagem_261102\cheque01e.rpt=Yes
+C:\Dinnamus\viagem_261102\cheque03.rpt=Yes
+C:\Dinnamus\viagem_261102\cheque02.rpt=Yes
+C:\Dinnamus\viagem_261102\cheque04.rpt=Yes
+C:\Dinnamus\viagem_261102\contacorrente.rpt=Yes
+C:\Dinnamus\viagem_261102\etiq.rpt=Yes
+C:\Dinnamus\viagem_261102\ETIQ2.rpt=Yes
+C:\Dinnamus\viagem_261102\etiqueta01.rpt=Yes
+C:\Dinnamus\viagem_261102\gradestotais.rpt=Yes
+C:\Dinnamus\viagem_261102\inventario.rpt=Yes
+C:\Dinnamus\viagem_261102\ListaProdutos.rpt=Yes
+C:\Dinnamus\viagem_261102\MovEstoque.rpt=Yes
+C:\Dinnamus\viagem_261102\Orcamento.rpt=Yes
+C:\Dinnamus\viagem_261102\Orcamento2.rpt=Yes
+C:\Dinnamus\viagem_261102\OrdemDeServico.rpt=Yes
+C:\Dinnamus\viagem_261102\progcartao.rpt=Yes
+C:\Dinnamus\viagem_261102\ProtocoloAvisoCobranca.rpt=Yes
+C:\Dinnamus\viagem_261102\ProtocoloAvisoRegistroSPC.rpt=Yes
+C:\Dinnamus\viagem_261102\ProtocoloRegistroSPC.rpt=Yes
+C:\Dinnamus\viagem_261102\recibo.rpt=Yes
+C:\Dinnamus\viagem_261102\recibo2.rpt=Yes
+C:\Dinnamus\viagem_261102\RelatorioDePedidos.rpt=Yes
+C:\Dinnamus\viagem_261102\RelComissao.rpt=Yes
+C:\Dinnamus\viagem_261102\relcli.rpt=Yes
+C:\Dinnamus\viagem_261102\RelConveio.rpt=Yes
+C:\Dinnamus\viagem_261102\relOrc2.rpt=Yes
+C:\Dinnamus\viagem_261102\relOrcamentos.rpt=Yes
+C:\Dinnamus\viagem_261102\relOrcRes.rpt=Yes
+C:\Dinnamus\viagem_261102\relOrcRes2.rpt=Yes
+C:\Dinnamus\viagem_261102\relvenda.rpt=Yes
+C:\Dinnamus\viagem_261102\RESUMO DOS SERVICOS.rpt=Yes
+C:\Dinnamus\viagem_261102\saldoestoque.rpt=Yes
+C:\Dinnamus\viagem_261102\TabeladePreço.rpt=Yes
+C:\Dinnamus\viagem_261102\venccartao.rpt=Yes
+C:\Dinnamus\viagem_261102\visaodup.rpt=Yes
+C:\Dinnamus\viagem_261102\bloqueado.ico=Yes
+C:\Dinnamus\viagem_261102\liberado.ico=Yes
+C:\Dinnamus\viagem_261102\MAIL01A.ICO=Yes
+C:\Dinnamus\viagem_261102\pasta.ico=Yes
+C:\Dinnamus\viagem_261102\Dinnamus_DadosInstalacao.Din=Yes
+
+[Package|Soluções DinnamuS|Configure Registry Files]
+Applicable=No
+
+[Package|Soluções DinnamuS|Configure Remote Servers]
+Applicable=No
+
+[Package|Soluções DinnamuS|Install Locations]
+C:\Saeg\SAEg.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\Dao2535.tlb=$(MSDAOPath)
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\SYSTEM\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msjter35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\Msjint35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VBAJET32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\EXPSRV.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrd2x35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\BemaFI32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Richtx32.ocx=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\COMCT232.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\PICCLP32.OCX=$(WinSysPath)
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCT332.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSBIND.DLL=$(WinSysPath)
+C:\Arquivos de programas\Arquivos comuns\designer\MSDERUN.DLL=$(CommonFiles)\designer
+C:\WINDOWS\SYSTEM\CRYSTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\msxbse35.dll=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Saeg\Orçamento.exe=$(AppPath)
+C:\Saeg\EXTENS32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\CRPE32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\PG32.DLL=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\CO2C40EN.DLL=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT20.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\P2BBND.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2BDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2CTDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2IRDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SODBC.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2DDISK.DLL=$(WinPath)\Crystal
+C:\saeg\SFI.exe=$(AppPath)
+C:\saeg\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSDATLST.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\comdlg32.ocx=$(WinSysPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJTER35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJINT35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\MSRD2X35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINNT\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINNT\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINNT\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINNT\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINNT\system32\DBLIST32.OCX=$(WinSysPath)
+C:\WINNT\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\RICHTX32.OCX=$(WinSysPath)
+C:\WINNT\system32\mscomctl.ocx=$(WinSysPath)
+C:\WINNT\system32\Crystl32.OCX=$(WinSysPath)
+C:\WINNT\system32\crpe32.dll=$(WinSysPath)
+C:\WINNT\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINNT\system32\MSDATLST.OCX=$(WinSysPath)
+C:\WINNT\system32\comdlg32.ocx=$(WinSysPath)
+C:\WINNT\system32\MSXBSE35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+\\Matriz\c\saeg\SFI.exe=$(AppPath)
+\\Matriz\c\saeg\BemaFI32.dll=$(WinSysPath)
+\\Matriz\c\saeg\EXTENS32.DLL=$(WinSysPath)
+\\Matriz\c\saeg\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MCI32.OCX=$(WinSysPath)
+C:\saeg\BemaFI32.dll=$(WinSysPath)
+C:\saeg\Cotação.exe=$(AppPath)
+C:\saeg\Administrador.exe=$(AppPath)
+C:\Dinnamus\viagem_261102\Administrador.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\OC30.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSHFLXGD.OCX=$(WinSysPath)
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxdrt.dll=$(WinSysPath)
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxddrt.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Crpaig80.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MFC42.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2smon.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\FlatBtn2.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DAXCTLE.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\msflxgrd.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\VertMenu.ocx=$(WinSysPath)
+C:\Dinnamus\viagem_261102\Orçamento.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\BarCode.ocx=$(WinSysPath)
+C:\Dinnamus\viagem_261102\abcClienteQuantidade.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\abcClienteValores.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\abcFornecedoresQuantidade.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\abcFornecedoresValores.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\abcGrupoQuantidade.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\abcProdutoQuantidade.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\abcProdutoValores.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\abcVendedorValor.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\AnaliticoDeVendas.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\aniversario.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\apaga2.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\apaga3.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\apaga4.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\apagar.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\areceber.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\areceber2.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\areceber3.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\AvisoRegistroSPC.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\buletas.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\Caixa.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\carne.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\carneD.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\cartacobranca1.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\cheque01.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\cheque01e.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\cheque03.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\cheque02.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\cheque04.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\contacorrente.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\etiq.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\ETIQ2.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\etiqueta01.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\gradestotais.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\inventario.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\ListaProdutos.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\MovEstoque.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\Orcamento.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\Orcamento2.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\OrdemDeServico.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\progcartao.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\ProtocoloAvisoCobranca.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\ProtocoloAvisoRegistroSPC.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\ProtocoloRegistroSPC.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\recibo.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\recibo2.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\RelatorioDePedidos.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\RelComissao.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\relcli.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\RelConveio.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\relOrc2.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\relOrcamentos.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\relOrcRes.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\relOrcRes2.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\relvenda.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\RESUMO DOS SERVICOS.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\saldoestoque.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\TabeladePreço.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\venccartao.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\visaodup.rpt=$(AppPath)
+C:\Dinnamus\viagem_261102\bloqueado.ico=$(AppPath)
+C:\Dinnamus\viagem_261102\liberado.ico=$(AppPath)
+C:\Dinnamus\viagem_261102\MAIL01A.ICO=$(AppPath)
+C:\Dinnamus\viagem_261102\pasta.ico=$(AppPath)
+C:\Dinnamus\viagem_261102\Dinnamus_DadosInstalacao.Din=$(AppPath)
+
+[Package|Soluções DinnamuS|Configure Shared Files]
+Applicable=Yes
+C:\Saeg\SAEg.exe=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Saeg\Orçamento.exe=Yes
+C:\saeg\SFI.exe=No
+\\Matriz\c\saeg\SFI.exe=Yes
+C:\saeg\Cotação.exe=Yes
+C:\saeg\Administrador.exe=No
+C:\Dinnamus\viagem_261102\Administrador.exe=Yes
+C:\Dinnamus\viagem_261102\Orçamento.exe=No
+C:\Dinnamus\viagem_261102\abcClienteQuantidade.rpt=No
+C:\Dinnamus\viagem_261102\abcClienteValores.rpt=No
+C:\Dinnamus\viagem_261102\abcFornecedoresQuantidade.rpt=No
+C:\Dinnamus\viagem_261102\abcFornecedoresValores.rpt=No
+C:\Dinnamus\viagem_261102\abcGrupoQuantidade.rpt=No
+C:\Dinnamus\viagem_261102\abcProdutoQuantidade.rpt=No
+C:\Dinnamus\viagem_261102\abcProdutoValores.rpt=No
+C:\Dinnamus\viagem_261102\abcVendedorValor.rpt=No
+C:\Dinnamus\viagem_261102\AnaliticoDeVendas.rpt=No
+C:\Dinnamus\viagem_261102\aniversario.rpt=No
+C:\Dinnamus\viagem_261102\apaga2.rpt=No
+C:\Dinnamus\viagem_261102\apaga3.rpt=No
+C:\Dinnamus\viagem_261102\apaga4.rpt=No
+C:\Dinnamus\viagem_261102\apagar.rpt=No
+C:\Dinnamus\viagem_261102\areceber.rpt=No
+C:\Dinnamus\viagem_261102\areceber2.rpt=No
+C:\Dinnamus\viagem_261102\areceber3.rpt=No
+C:\Dinnamus\viagem_261102\AvisoRegistroSPC.rpt=No
+C:\Dinnamus\viagem_261102\buletas.rpt=No
+C:\Dinnamus\viagem_261102\Caixa.rpt=No
+C:\Dinnamus\viagem_261102\carne.rpt=No
+C:\Dinnamus\viagem_261102\carneD.rpt=No
+C:\Dinnamus\viagem_261102\cartacobranca1.rpt=No
+C:\Dinnamus\viagem_261102\cheque01.rpt=No
+C:\Dinnamus\viagem_261102\cheque01e.rpt=No
+C:\Dinnamus\viagem_261102\cheque03.rpt=No
+C:\Dinnamus\viagem_261102\cheque02.rpt=No
+C:\Dinnamus\viagem_261102\cheque04.rpt=No
+C:\Dinnamus\viagem_261102\contacorrente.rpt=No
+C:\Dinnamus\viagem_261102\etiq.rpt=No
+C:\Dinnamus\viagem_261102\ETIQ2.rpt=No
+C:\Dinnamus\viagem_261102\etiqueta01.rpt=No
+C:\Dinnamus\viagem_261102\gradestotais.rpt=No
+C:\Dinnamus\viagem_261102\inventario.rpt=No
+C:\Dinnamus\viagem_261102\ListaProdutos.rpt=No
+C:\Dinnamus\viagem_261102\MovEstoque.rpt=No
+C:\Dinnamus\viagem_261102\Orcamento.rpt=No
+C:\Dinnamus\viagem_261102\Orcamento2.rpt=No
+C:\Dinnamus\viagem_261102\OrdemDeServico.rpt=No
+C:\Dinnamus\viagem_261102\progcartao.rpt=No
+C:\Dinnamus\viagem_261102\ProtocoloAvisoCobranca.rpt=No
+C:\Dinnamus\viagem_261102\ProtocoloAvisoRegistroSPC.rpt=No
+C:\Dinnamus\viagem_261102\ProtocoloRegistroSPC.rpt=No
+C:\Dinnamus\viagem_261102\recibo.rpt=No
+C:\Dinnamus\viagem_261102\recibo2.rpt=No
+C:\Dinnamus\viagem_261102\RelatorioDePedidos.rpt=No
+C:\Dinnamus\viagem_261102\RelComissao.rpt=No
+C:\Dinnamus\viagem_261102\relcli.rpt=No
+C:\Dinnamus\viagem_261102\RelConveio.rpt=No
+C:\Dinnamus\viagem_261102\relOrc2.rpt=No
+C:\Dinnamus\viagem_261102\relOrcamentos.rpt=No
+C:\Dinnamus\viagem_261102\relOrcRes.rpt=No
+C:\Dinnamus\viagem_261102\relOrcRes2.rpt=No
+C:\Dinnamus\viagem_261102\relvenda.rpt=No
+C:\Dinnamus\viagem_261102\RESUMO DOS SERVICOS.rpt=No
+C:\Dinnamus\viagem_261102\saldoestoque.rpt=No
+C:\Dinnamus\viagem_261102\TabeladePreço.rpt=No
+C:\Dinnamus\viagem_261102\venccartao.rpt=No
+C:\Dinnamus\viagem_261102\visaodup.rpt=No
+C:\Dinnamus\viagem_261102\bloqueado.ico=No
+C:\Dinnamus\viagem_261102\liberado.ico=No
+C:\Dinnamus\viagem_261102\MAIL01A.ICO=No
+C:\Dinnamus\viagem_261102\pasta.ico=No
+C:\Dinnamus\viagem_261102\Dinnamus_DadosInstalacao.Din=No
+
+[Package|Soluções DinnamuS|Distribution]
+Type=single
+Size=1.44 MB
+Title=Soluções Dinnamus
+
+[Package|Soluções DinnamuS|IconGroups]
+Group0=Soluções Dinnamus
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Soluções DinnamuS|Soluções Dinnamus]
+Icon1=Administrador.exe
+Title1=Soluções Dinnamus
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Soluções DinnamuS|Package]
+PackageFolder=c:\Instalação do Dinnamus
+ProjectFolder=C:\Dinnamus\viagem_261102
+ServerSideCab=
+File1=c:\Instalação do Dinnamus\setup.exe
+File2=c:\Instalação do Dinnamus\Setup.Lst
+File3=c:\Instalação do Dinnamus\Administrador.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|DinnamuS-Server|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=d:\DinnamuS 1.0\Instalação VB
+
+[Package|DinnamuS-Server|Configure DAO ISAMs]
+Applicable=Yes
+Xbase=Yes
+Jet 2.x=Yes
+
+[Package|DinnamuS-Server|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|DinnamuS-Server|Files Found]
+FS345_32.dll=D:\WINNT\system\FS345_32.dll
+
+[Package|DinnamuS-Server|Files Released]
+CRPE32.DLL=
+GDI.DLL=
+User.DLL=
+GCE.DEF=
+gScanDLL.DLL=
+IJL10.DLL=
+GSUBTMR3.DLL=
+GTILEBMP3.DLL=
+MSGHOO32.OCX=
+OC30.DLL=
+U2FXLS.DLL=
+U2FWORDW.DLL=
+U2FWKS.DLL=
+U2FTEXT.DLL=
+U2FSEPV.DLL=
+U2FRTF.DLL=
+U2FREC.DLL=
+U2FHTML.DLL=
+U2FDIF.DLL=
+U2FCR.DLL=
+U2DMAPI.DLL=
+CRXLAT32.DLL=
+Extens16.dll=
+BemaFi32.dll=
+PG32CONV.DLL=
+SSCSDK80.DLL=
+Extens32.dll=
+USER=
+
+[Package|DinnamuS-Server|Missing Dependency Information]
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=
+C:\WINDOWS\SYSTEM\BemaFI32.dll=
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=
+C:\Saeg\EXTENS32.DLL=
+\\Matriz\c\saeg\EXTENS32.DLL=
+\\Matriz\c\saeg\BemaFI32.dll=
+C:\saeg\BemaFI32.dll=
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxdrt.dll=
+C:\WINDOWS\SYSTEM\OC30.DLL=
+C:\WINDOWS\SYSTEM\VertMenu.ocx=
+C:\WINDOWS\SYSTEM\DAXCTLE.OCX=
+C:\WINDOWS\SYSTEM\FlatBtn2.ocx=
+D:\WINNT\system\mp20fi32.dll=
+D:\WINNT\system\FlatBtn2.ocx=
+D:\Arquivos de programas\Seagate Software\Report Designer Component\craxdrt.dll=
+D:\Arquivos de programas\Arquivos comuns\System\ado\msado20.tlb=
+D:\WINNT\system\BemaFI32.dll=
+E:\Windows\System32\crwrap32.dll=
+D:\WINNT\system\cPopMenu.ocx=
+
+[Package|DinnamuS-Server|Out-of-Date Dependency Information]
+C:\WINDOWS\SYSTEM\COMCT332.OCX=
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=
+C:\WINDOWS\SYSTEM\Richtx32.ocx=
+C:\WINDOWS\SYSTEM\CRYSTL32.OCX=
+C:\WINDOWS\SYSTEM\DBGRID32.OCX=
+C:\WINDOWS\SYSTEM\comdlg32.ocx=
+C:\WINNT\system32\comdlg32.ocx=
+C:\WINNT\system32\mscomctl.ocx=
+C:\WINDOWS\SYSTEM\MSBIND.DLL=
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=
+C:\WINDOWS\SYSTEM\msflxgrd.ocx=
+D:\WINNT\system32\COMCT332.OCX=
+D:\WINNT\system32\comdlg32.ocx=
+D:\WINNT\system32\mscomctl.ocx=
+
+[Package|DinnamuS-Server|Files Added]
+D:\WINNT\system\BemaFI32.dll=
+D:\WINNT\system\BemaFI32.ini=
+E:\Windows\System32\cpeaut32.dep=
+E:\Windows\System32\crwrap32.dll=
+
+[Package|DinnamuS-Server|Files Removed]
+c:\windows\system\crpe32.dll=
+c:\windows\system\crystl32.ocx=
+c:\arquivos de programas\seagate software\viewers\activexviewer\crviewer.dll=
+d:\winnt\system32\crpaig80.dll=
+d:\winnt\system32\crpe32.dll=
+d:\arquivos de programas\seagate software\viewers\activexviewer\crviewer.dll=
+d:\winnt\system32\crystl32.ocx=
+e:\windows\system32\crwrap32.dll=
+
+[Package|DinnamuS-Server|Files In Project]
+D:\DinnamuS 1.0\Administrador.exe=Yes
+D:\WINNT\system32\msvbvm60.dll=Yes
+D:\WINNT\system32\oleaut32.dll=Yes
+D:\WINNT\system32\olepro32.dll=Yes
+D:\WINNT\system32\asycfilt.dll=Yes
+D:\WINNT\system32\stdole2.tlb=Yes
+D:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+D:\DinnamuS 1.0\Ecfdll32.dll=Yes
+D:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\DAO2535.TLB=Yes
+D:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\DAO350.DLL=Yes
+D:\WINNT\system32\MSJET35.DLL=Yes
+D:\WINNT\system32\MSJTER35.DLL=Yes
+D:\WINNT\system32\MSJINT35.DLL=Yes
+D:\WINNT\system32\vbajet32.dll=Yes
+D:\WINNT\system32\expsrv.dll=Yes
+D:\WINNT\system32\MSRD2X35.DLL=Yes
+D:\WINNT\system32\MSREPL35.DLL=Yes
+D:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+D:\WINNT\system32\VB5DB.DLL=Yes
+D:\WINNT\system32\MSADODC.OCX=Yes
+D:\WINNT\system32\MSSTDFMT.DLL=Yes
+D:\Arquivos de programas\Arquivos comuns\System\ado\msado20.tlb=Yes
+D:\WINNT\system32\MSBIND.DLL=Yes
+D:\WINNT\system32\MSMASK32.OCX=Yes
+D:\WINNT\system32\DBLIST32.OCX=Yes
+D:\WINNT\system32\TABCTL32.OCX=Yes
+D:\WINNT\system32\RICHTX32.OCX=Yes
+D:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+D:\WINNT\system32\mscomctl.ocx=Yes
+D:\WINNT\system32\Crystl32.OCX=No
+D:\WINNT\system32\crpe32.dll=No
+D:\WINNT\system32\MSDATGRD.OCX=Yes
+D:\WINNT\system32\MSDATLST.OCX=Yes
+D:\WINNT\system32\comdlg32.ocx=Yes
+D:\WINNT\system32\MCI32.OCX=Yes
+D:\WINNT\system32\PICCLP32.OCX=Yes
+D:\WINNT\system32\MSHFLXGD.OCX=Yes
+D:\WINNT\system32\COMCT232.OCX=Yes
+D:\WINNT\system32\MSCOMCT2.OCX=Yes
+D:\WINNT\system32\COMCT332.OCX=Yes
+D:\Arquivos de programas\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=No
+D:\Arquivos de programas\Seagate Software\Report Designer Component\craxddrt.dll=Yes
+D:\WINNT\system32\Implode.dll=Yes
+D:\WINNT\system32\Crpaig80.dll=Yes
+D:\WINNT\system32\msvcrt.dll=Yes
+D:\WINNT\system32\mfc42.dll=Yes
+D:\WINNT\system32\P2smon.dll=Yes
+D:\WINNT\system32\MSXBSE35.DLL=Yes
+D:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+D:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+D:\WINNT\system32\VB6STKIT.DLL=Yes
+D:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+D:\WINNT\system32\BemaFI32.dll=Yes
+D:\WINNT\system32\mp20fi32.dll=Yes
+D:\WINNT\system32\FS345_32.dll=Yes
+D:\WINNT\system32\craxdrt.dll=Yes
+D:\WINNT\system32\FlatBtn2.ocx=Yes
+D:\WINNT\system\cPopMenu.ocx=Yes
+D:\WINNT\system32\MSWINSCK.OCX=Yes
+
+[Package|DinnamuS-Server|Configure Registry Files]
+Applicable=No
+
+[Package|DinnamuS-Server|Configure Remote Servers]
+Applicable=No
+
+[Package|DinnamuS-Server|Install Locations]
+C:\Saeg\SAEg.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\Dao2535.tlb=$(MSDAOPath)
+C:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\SYSTEM\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msjter35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\Msjint35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VBAJET32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\EXPSRV.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\msrd2x35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\BemaFI32.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSMASK32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBLIST32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Richtx32.ocx=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\COMCT232.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\PICCLP32.OCX=$(WinSysPath)
+C:\Arquivos de programas\Arquivos comuns\SYSTEM\ADO\MSADO20.TLB=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Mscomctl.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCT332.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSBIND.DLL=$(WinSysPath)
+C:\Arquivos de programas\Arquivos comuns\designer\MSDERUN.DLL=$(CommonFiles)\designer
+C:\WINDOWS\SYSTEM\CRYSTL32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\msxbse35.dll=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Saeg\Orçamento.exe=$(AppPath)
+C:\Saeg\EXTENS32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\CRPE32.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\IMPLODE.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\PG32.DLL=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\CO2C40EN.DLL=$(WinSysPath)
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT20.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\P2BBND.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2BDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2CTDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2IRDAO.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2SODBC.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\U2DDISK.DLL=$(WinPath)\Crystal
+C:\saeg\SFI.exe=$(AppPath)
+C:\saeg\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSDATLST.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\comdlg32.ocx=$(WinSysPath)
+C:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJTER35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSJINT35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\MSRD2X35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINNT\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINNT\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINNT\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINNT\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINNT\system32\DBLIST32.OCX=$(WinSysPath)
+C:\WINNT\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\RICHTX32.OCX=$(WinSysPath)
+C:\WINNT\system32\mscomctl.ocx=$(WinSysPath)
+C:\WINNT\system32\Crystl32.OCX=$(WinSysPath)
+C:\WINNT\system32\crpe32.dll=$(WinSysPath)
+C:\WINNT\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINNT\system32\MSDATLST.OCX=$(WinSysPath)
+C:\WINNT\system32\comdlg32.ocx=$(WinSysPath)
+C:\WINNT\system32\MSXBSE35.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+\\Matriz\c\saeg\SFI.exe=$(AppPath)
+\\Matriz\c\saeg\BemaFI32.dll=$(WinSysPath)
+\\Matriz\c\saeg\EXTENS32.DLL=$(WinSysPath)
+\\Matriz\c\saeg\DBGRID32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MCI32.OCX=$(WinSysPath)
+C:\saeg\BemaFI32.dll=$(WinSysPath)
+C:\saeg\Cotação.exe=$(AppPath)
+C:\saeg\Administrador.exe=$(AppPath)
+C:\Dinnamus\viagem_261102\Administrador.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\OC30.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSHFLXGD.OCX=$(WinSysPath)
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxdrt.dll=$(WinSysPath)
+C:\Arquivos de programas\Seagate Software\Report Designer Component\craxddrt.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Crpaig80.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MFC42.DLL=$(WinSysPath)
+C:\WINDOWS\SYSTEM\P2smon.dll=$(WinSysPath)
+C:\WINDOWS\SYSTEM\FlatBtn2.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\DAXCTLE.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\msflxgrd.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\VertMenu.ocx=$(WinSysPath)
+D:\DinnamuS 1.0\Administrador.exe=$(AppPath)
+D:\WINNT\system32\msvbvm60.dll=$(WinSysPathSysFile)
+D:\WINNT\system32\oleaut32.dll=$(WinSysPathSysFile)
+D:\WINNT\system32\olepro32.dll=$(WinSysPathSysFile)
+D:\WINNT\system32\asycfilt.dll=$(WinSysPathSysFile)
+D:\WINNT\system32\stdole2.tlb=$(WinSysPathSysFile)
+D:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+D:\DinnamuS 1.0\Ecfdll32.dll=$(AppPath)
+D:\WINNT\system\mp20fi32.dll=$(WinSysPath)
+D:\WINNT\system\FS345_32.dll=$(AppPath)
+D:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\DAO2535.TLB=$(MSDAOPath)
+D:\Arquivos de programas\Arquivos comuns\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+D:\WINNT\system32\MSJET35.DLL=$(WinSysPathSysFile)
+D:\WINNT\system32\MSJTER35.DLL=$(WinSysPathSysFile)
+D:\WINNT\system32\MSJINT35.DLL=$(WinSysPathSysFile)
+D:\WINNT\system32\vbajet32.dll=$(WinSysPathSysFile)
+D:\WINNT\system32\expsrv.dll=$(WinSysPathSysFile)
+D:\WINNT\system32\MSRD2X35.DLL=$(WinSysPathSysFile)
+D:\WINNT\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+D:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+D:\WINNT\system32\VB5DB.DLL=$(WinSysPath)
+D:\WINNT\system32\MSADODC.OCX=$(WinSysPath)
+D:\WINNT\system32\MSSTDFMT.DLL=$(WinSysPath)
+D:\Arquivos de programas\Arquivos comuns\System\ado\msado20.tlb=$(WinSysPath)
+D:\WINNT\system32\MSBIND.DLL=$(WinSysPath)
+D:\WINNT\system32\MSMASK32.OCX=$(WinSysPath)
+D:\WINNT\system32\DBLIST32.OCX=$(WinSysPath)
+D:\WINNT\system32\TABCTL32.OCX=$(WinSysPath)
+D:\WINNT\system32\RICHTX32.OCX=$(WinSysPath)
+D:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+D:\WINNT\system32\mscomctl.ocx=$(WinSysPath)
+D:\WINNT\system32\MSDATGRD.OCX=$(WinSysPath)
+D:\WINNT\system32\MSDATLST.OCX=$(WinSysPath)
+D:\WINNT\system32\comdlg32.ocx=$(WinSysPath)
+D:\WINNT\system32\MCI32.OCX=$(WinSysPath)
+D:\WINNT\system32\PICCLP32.OCX=$(WinSysPath)
+D:\WINNT\system32\MSHFLXGD.OCX=$(WinSysPath)
+D:\WINNT\system32\COMCT232.OCX=$(WinSysPath)
+D:\WINNT\system32\MSCOMCT2.OCX=$(WinSysPath)
+D:\WINNT\system32\COMCT332.OCX=$(WinSysPath)
+D:\Arquivos de programas\Seagate Software\Report Designer Component\craxdrt.dll=$(WinSysPath)
+D:\Arquivos de programas\Seagate Software\Report Designer Component\craxddrt.dll=$(WinSysPath)
+D:\WINNT\system32\Implode.dll=$(AppPath)
+D:\WINNT\system32\msvcrt.dll=$(WinSysPath)
+D:\WINNT\system32\mfc42.dll=$(WinSysPath)
+D:\WINNT\system32\P2smon.dll=$(WinSysPath)
+D:\WINNT\system\FlatBtn2.ocx=$(WinSysPath)
+D:\WINNT\system32\MSXBSE35.DLL=$(WinSysPathSysFile)
+D:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+D:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+D:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+D:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+D:\WINNT\system\BemaFI32.dll=$(WinSysPath)
+D:\WINNT\system\BemaFI32.ini=$(AppPath)
+E:\Windows\System32\cpeaut32.dep=$(AppPath)
+D:\WINNT\system32\BemaFI32.dll=$(WinSysPath)
+D:\WINNT\system32\mp20fi32.dll=$(WinSysPath)
+D:\WINNT\system32\FS345_32.dll=$(AppPath)
+D:\WINNT\system32\crpe32.dll=$(WinSysPath)
+D:\Arquivos de programas\Seagate Software\Viewers\ActiveXViewer\crviewer.dll=$(WinSysPath)
+D:\WINNT\system32\craxdrt.dll=$(WinSysPath)
+D:\WINNT\system32\Crpaig80.dll=$(WinSysPath)
+D:\WINNT\system32\FlatBtn2.ocx=$(WinSysPath)
+D:\WINNT\system\cPopMenu.ocx=$(WinSysPath)
+D:\WINNT\system32\MSWINSCK.OCX=$(WinSysPath)
+
+[Package|DinnamuS-Server|Configure Shared Files]
+Applicable=Yes
+C:\Saeg\SAEg.exe=Yes
+C:\Arquivos de programas\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Saeg\Orçamento.exe=Yes
+C:\saeg\SFI.exe=No
+\\Matriz\c\saeg\SFI.exe=Yes
+C:\saeg\Cotação.exe=Yes
+C:\saeg\Administrador.exe=No
+C:\Dinnamus\viagem_261102\Administrador.exe=Yes
+D:\DinnamuS 1.0\Administrador.exe=Yes
+D:\DinnamuS 1.0\Ecfdll32.dll=Yes
+D:\WINNT\system\FS345_32.dll=Yes
+D:\WINNT\system32\Implode.dll=Yes
+D:\WINNT\system\BemaFI32.ini=Yes
+E:\Windows\System32\cpeaut32.dep=Yes
+D:\WINNT\system32\FS345_32.dll=Yes
+
+[Package|DinnamuS-Server|Distribution]
+Type=single
+Size=1.44 MB
+Title=Setup DinnamuS 1.0 (Server)
+
+[Package|DinnamuS-Server|IconGroups]
+Group0=DinnamuS
+PrivateGroup0=False
+Parent0=$(Programs)
+
+[Package|DinnamuS-Server|DinnamuS]
+Icon1=Administrador.exe
+Title1=DinnamuS - Administrador
+StartIn1=$(AppPath)
+Key1=Icon2
+
+[Package|DinnamuS-Server|Package]
+PackageFolder=d:\DinnamuS 1.0\Instalação VB
+ProjectFolder=D:\DinnamuS 1.0
+ServerSideCab=
+File1=d:\DinnamuS 1.0\Instalação VB\setup.exe
+File2=d:\DinnamuS 1.0\Instalação VB\Setup.Lst
+File3=d:\DinnamuS 1.0\Instalação VB\Administrador.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz

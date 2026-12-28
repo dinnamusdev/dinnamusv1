@@ -1,0 +1,32 @@
+       TRANSACAO  D-TEF
+--------------------------------------
+               VISANET
+        COMPROVANTE DE OPERACAO
+VISA     - 4915147079911132    - 02/03
+
+ESTABEL: Sweda Informática
+         Rua Dona Brígida, 723
+         Vila Mariana São Paulo/SP
+         010063958200001
+
+PDV= 1017898                NSU=050859
+08/12/2002 08:49  AUTORIZ=608475 ONL-D
+VENDA CREDITO A VISTA
+
+VALOR VENDA   :        5,20
+VALOR SERVICO :        0,00
+VALOR FINAL   :        5,20
+
+       RECONHECO E PAGAREI A
+         IMPORTANCIA ACIMA
+
+
+    ----------------------------
+            ASSINATURA
+
+        CONFIRA A ASSINATURA
+
+
+        (CUPOM FISCAL: 000046)
+        (NSU D-TEF   : 050859)
+03.00--31102002--OP000145----------ON

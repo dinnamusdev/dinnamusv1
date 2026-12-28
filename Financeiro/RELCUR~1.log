@@ -1,0 +1,65 @@
+Line 102: Class MSMask.MaskEdBox of control datai was not a loaded control class.
+Line 287: Class Crystal.CrystalReport of control visao was not a loaded control class.
+Line 305: Class MSMask.MaskEdBox of control dataf was not a loaded control class.
+Line 319: Class MSAdodcLib.Adodc of control paramentros was not a loaded control class.
+Line 366: Class MSDataListLib.DataCombo of control dcFilial was not a loaded control class.
+Line 386: Class MSDataListLib.DataCombo of control dcTabelaPreco was not a loaded control class.
+Line 406: Class MSDataListLib.DataCombo of control dcCentroAdm was not a loaded control class.
+Line 108: The property name _ExtentX in datai is invalid.
+Line 109: The property name _ExtentY in datai is invalid.
+Line 110: The property name _Version in datai is invalid.
+Line 111: The property name MaxLength in datai is invalid.
+Line 112: The property name Format in datai is invalid.
+Line 113: The property name Mask in datai is invalid.
+Line 114: The property name PromptChar in datai is invalid.
+Line 290: The property name _ExtentX in visao is invalid.
+Line 291: The property name _ExtentY in visao is invalid.
+Line 292: The property name _Version in visao is invalid.
+Line 293: The property name ReportFileName in visao is invalid.
+Line 294: The property name PrintFileLinesPerPage in visao is invalid.
+Line 311: The property name _ExtentX in dataf is invalid.
+Line 312: The property name _ExtentY in dataf is invalid.
+Line 313: The property name _Version in dataf is invalid.
+Line 314: The property name MaxLength in dataf is invalid.
+Line 315: The property name Format in dataf is invalid.
+Line 316: The property name Mask in dataf is invalid.
+Line 317: The property name PromptChar in dataf is invalid.
+Line 325: The property name _ExtentX in paramentros is invalid.
+Line 326: The property name _ExtentY in paramentros is invalid.
+Line 327: The property name ConnectMode in paramentros is invalid.
+Line 328: The property name CursorLocation in paramentros is invalid.
+Line 329: The property name IsolationLevel in paramentros is invalid.
+Line 330: The property name ConnectionTimeout in paramentros is invalid.
+Line 331: The property name CommandTimeout in paramentros is invalid.
+Line 332: The property name CursorType in paramentros is invalid.
+Line 333: The property name LockType in paramentros is invalid.
+Line 334: The property name CommandType in paramentros is invalid.
+Line 335: The property name CursorOptions in paramentros is invalid.
+Line 336: The property name CacheSize in paramentros is invalid.
+Line 337: The property name MaxRecords in paramentros is invalid.
+Line 338: The property name BOFAction in paramentros is invalid.
+Line 339: The property name EOFAction in paramentros is invalid.
+Line 340: The property name ConnectStringType in paramentros is invalid.
+Line 344: The property name Orientation in paramentros is invalid.
+Line 346: The property name Connect in paramentros is invalid.
+Line 347: The property name OLEDBString in paramentros is invalid.
+Line 348: The property name OLEDBFile in paramentros is invalid.
+Line 349: The property name DataSourceName in paramentros is invalid.
+Line 350: The property name OtherAttributes in paramentros is invalid.
+Line 351: The property name UserName in paramentros is invalid.
+Line 352: The property name Password in paramentros is invalid.
+Line 353: The property name RecordSource in paramentros is invalid.
+Line 354: The property name Caption in paramentros is invalid.
+Line 364: The property name _Version in paramentros is invalid.
+Line 372: The property name _ExtentX in dcFilial is invalid.
+Line 373: The property name _ExtentY in dcFilial is invalid.
+Line 374: The property name _Version in dcFilial is invalid.
+Line 375: The property name Text in dcFilial is invalid.
+Line 392: The property name _ExtentX in dcTabelaPreco is invalid.
+Line 393: The property name _ExtentY in dcTabelaPreco is invalid.
+Line 394: The property name _Version in dcTabelaPreco is invalid.
+Line 395: The property name Text in dcTabelaPreco is invalid.
+Line 412: The property name _ExtentX in dcCentroAdm is invalid.
+Line 413: The property name _ExtentY in dcCentroAdm is invalid.
+Line 414: The property name _Version in dcCentroAdm is invalid.
+Line 415: The property name Text in dcCentroAdm is invalid.

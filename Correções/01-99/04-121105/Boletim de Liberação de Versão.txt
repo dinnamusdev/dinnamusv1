@@ -1,0 +1,25 @@
+DTI Informatica
+DinnamuS 1.0
+
+BLV 12/11/05
+
+Correções dos modulos:
+	1 Financeiro
+		Inclusão do campo Negativa Cliente no Modulo de situacoes bancarias
+	2 Orçamento
+		Extrato do cliente - Criacao da consulta de cheque por cliente
+		Lancamento de Cheques - Consulta de Cheques em situacao negativa	
+		Consulta de Produtos - Exibicao do campo Localizacao e Referencia na busca
+					de produtos por nome.
+		Emissao de Orcamento no Papel A4 em modo Texto
+
+	3 Cadastro de Produtos
+		Inclusão de um campo de localizacao no estoque
+		
+
+
+PROCEDIMENTO DE ATUALIZAÇÃO
+
+
+1º)  Executar SCRIPT.SQL
+2º)  Copiar os executaveis dinCadastro.exe, dinEstoque.exe, dinVendas.exe ,dinFinanceiro.exe ,dinOutros.exe

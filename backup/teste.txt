@@ -1,0 +1,69 @@
+GLOBO ESPORTE
+------------------------------------------------
+COTAÇÃO
+Codigo 13112  Vendedor VENDA NAO COMISSIONADA
+Data  15/08/07
+------------------------------------------------
+CodigoDescricao  QT     Preco     Desc    Total
+------------------------------------------------
+TENIS UMBRO MANOEL TOBIAS ID BCO/PTO/AM 37
+7890000006101      1     99,00    19,80   79,00
+PE DE PATO NIKE VM/CZ 37
+7890000018654      1   50,00      15,00  135,00
+               ot.Desc Itens      34,80
+------------------------------------------------
+           Total Bruto            214,00
+           Desconto                 0,00
+           Total Geral            214,00
+
+
+
+------------------------------------------------
+Caixa: 1 - CAIXA
+Operador: VENDA NAO COMISSIONADA
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

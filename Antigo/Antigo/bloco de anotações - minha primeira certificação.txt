@@ -1,0 +1,7 @@
+termos uteis: mcsd (70-300) Requirements and Defining .NET Solution Architectures (MCP)
+
+side-by-side execution - Execução de lado a lado da mesma do mesmo componente com diferentes versões.
+
+Aplication Isolation - Aplicações rodam isoladamente uma do outra.
+
+assembly ( msil )

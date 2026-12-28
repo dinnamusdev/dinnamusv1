@@ -1,0 +1,18 @@
+DTI Informatica
+DinnamuS 1.0
+
+BLV 01/04/06
+
+Atualização
+	1 Estoque - Cadatro de Produtos
+		Inclusão da opção tabela base na aba preco do cadastro de produtos
+	2 Estoque - Tabela de Preço
+		Inclusão da opção tabela base no cadastro de tabelas de preco
+
+				
+			
+PROCEDIMENTO DE ATUALIZAÇÃO
+
+
+1º)  Executar SCRIPT.SQL
+2º) Copias os Arquivos  DinEstoque.exe

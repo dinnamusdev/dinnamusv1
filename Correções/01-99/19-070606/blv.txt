@@ -1,0 +1,10 @@
+Permissões de Acesso ( DinnamuS Antigo )
+
+	Criação de Permissões de Acesso 
+		Entrada de Estoque
+		Saida de Estoque
+		Baixa de crediario
+		Baixa de crediario com valor menor que a parcela.
+		
+	
+	DinCadastro.exe

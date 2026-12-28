@@ -1,0 +1,87 @@
+20/11/12 05:02:34 - Iniciando processo de envio
+20/11/12 05:02:34 - Processando Tabela LOJAS
+20/11/12 05:02:34 - 3 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela FILIAL
+20/11/12 05:02:34 - 3 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela GRUPO
+20/11/12 05:02:34 - 1 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela SUBGRUPO
+20/11/12 05:02:34 - 3 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela GRADE
+20/11/12 05:02:34 - 1 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela itenstabgrade
+20/11/12 05:02:34 - 3 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela FORNECEDORES
+20/11/12 05:02:34 - 7 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela FABRICANTE
+20/11/12 05:02:34 - 2 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela TABELADEPRECO
+20/11/12 05:02:34 - 1 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela CADPRODUTO
+20/11/12 05:02:34 - 16 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela ITENSGRADEPRODUTO
+20/11/12 05:02:34 - 22 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela ESTOQUEFILIAL
+20/11/12 05:02:34 - 66 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela ITENSTABELAPRECO
+20/11/12 05:02:34 - 44 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela forneceproduto
+20/11/12 05:02:34 - 2 - Registro[s]
+20/11/12 05:02:34 - OK
+
+20/11/12 05:02:34 - Processando Tabela CLIENTES
+20/11/12 05:02:35 - 1053 - Registro[s]
+20/11/12 05:02:35 - OK
+
+20/11/12 05:02:35 - Processando Tabela STATUS
+20/11/12 05:02:35 - 0 - Registro[s]
+20/11/12 05:02:35 - OK
+
+20/11/12 05:02:35 - Processando Tabela CLIENTES_FOTO
+20/11/12 05:02:35 - 0 - Registro[s]
+20/11/12 05:02:35 - OK
+
+20/11/12 05:02:35 - Processando Tabela OcorrenciasDosClientes
+20/11/12 05:02:35 - 0 - Registro[s]
+20/11/12 05:02:35 - OK
+
+20/11/12 05:02:35 - Processando Tabela CLIENTES_CARTAO_RESGATE
+20/11/12 05:02:35 - 0 - Registro[s]
+20/11/12 05:02:35 - OK
+
+20/11/12 05:02:35 - Processando Tabela PROFISSAOCLIENTE
+20/11/12 05:02:35 - 0 - Registro[s]
+20/11/12 05:02:35 - OK
+
+20/11/12 05:02:35 - Processando Tabela ALIQUOTAS
+20/11/12 05:02:35 - 18 - Registro[s]
+20/11/12 05:02:35 - OK
+
+20/11/12 05:02:35 - Processando Tabela CondicoesdeVenda
+20/11/12 05:02:35 - 48 - Registro[s]

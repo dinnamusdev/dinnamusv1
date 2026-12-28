@@ -1,0 +1,9 @@
+FrmUnificacao = 132, 132, 762, 768, , 110, 110, 872, 478, C
+mod_Declaracoes = 154, 154, 784, 790, 
+mod_DAO = 176, 176, 806, 812, C
+mod_UI = 198, 198, 828, 834, C
+UI = 220, 220, 850, 856, 
+RegrasDeNegocio = 242, 242, 872, 878, C
+Entidade = 264, 264, 894, 900, C
+Module1 = 110, 110, 872, 478, Z
+UnificacaoVenda = 154, 154, 782, 541, 

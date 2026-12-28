@@ -1,0 +1,5 @@
+1;1 - Normal;1;
+2;2 - Contigencia;;
+3;3 - Contigencia com SCAN;;
+4;4 - Contigencia via DPEC;;
+5;5 - Contigencia FS;;

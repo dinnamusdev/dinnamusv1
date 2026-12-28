@@ -1,0 +1,23 @@
+09/02/14 21:57:54 - Extraindo Arquivos...
+09/02/14 21:57:57 - Arquivos Extraidos com sucesso 
+09/02/14 21:57:58 - Processando arquivos de dados...
+09/02/14 21:57:59 - Processando Arquivo 0001-LOJAS#codigo#070214#094131.din
+09/02/14 21:58:02 - Processando Arquivo 0002-FILIAL#CodigoLoja#070214#094131.din
+09/02/14 21:58:02 - Processando Arquivo 0003-GRUPO#chaveunica#070214#094131.din
+09/02/14 21:58:04 - Processando Arquivo 0004-SUBGRUPO#chaveunica#070214#094131.din
+09/02/14 21:58:10 - Processando Arquivo 0005-GRADE#chaveunica#070214#094131.din
+09/02/14 21:58:11 - Processando Arquivo 0006-itenstabgrade#chaveunica#070214#094131.din
+09/02/14 21:58:12 - Processando Arquivo 0007-FORNECEDORES#idunico#070214#094131.din
+09/02/14 21:58:12 - Processando Arquivo 0008-FABRICANTE#codigo#070214#094131.din
+09/02/14 21:58:35 - Processando Arquivo 0009-TABELADEPRECO#chaveunica#070214#094131.din
+09/02/14 21:58:36 - Processando Arquivo 0010-CADPRODUTO#chaveunica#070214#094131.din
+09/02/14 21:59:48 - Processando Arquivo 0011-ITENSGRADEPRODUTO#chaveunica#070214#094131.din
+09/02/14 22:04:38 - Processando Arquivo 0012-ESTOQUEFILIAL#id#070214#094131.din
+09/02/14 23:47:44 - Processando Arquivo 0013-ITENSTABELAPRECO#chaveunica#070214#094131.din
+09/02/14 23:57:07 - Processando Arquivo 0047-ALIQUOTAS#ChavePrimaria#070214#094131.din
+09/02/14 23:57:07 - Processando Arquivo 0055-planodecontas#codigo#070214#094131.din
+09/02/14 23:57:09 - Processando Arquivo 0056-apagar_CentroDeCusto#codigo#070214#094131.din
+09/02/14 23:57:09 - Processando Arquivo 0057-apagar_CentroDeCusto_permissao#codigo#070214#094131.din
+09/02/14 23:57:10 - Processando Arquivo 0058-TipoMovEstoque#chaveprimaria#070214#094131.din
+09/02/14 23:57:12 - Registro de recepção realizado com sucesso
+09/02/14 23:57:12 - Arquivos de dados Processados com sucesso

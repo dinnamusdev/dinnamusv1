@@ -1,0 +1,3 @@
+- Precisa ter o RXTX instalado
+- Precisa colocar o librxtxSerial.so na pasta /lib
+- Precisa configurar a porta para 115200 8E1

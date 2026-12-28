@@ -1,0 +1,17 @@
+1;HP01;8;;envEvento;;;;;;;;;;;2013-05-15 14:16:08;;;
+3;HP03;8;idNfeCanc;idLote;identif. de controle lote;HP01;;;;;;;;;2013-05-15 14:16:08;;;
+4;HP04;8;;evento;Evento, um lote;HP01;G;;;;;;;;2013-05-15 14:16:08;;;
+6;HP06;8;;infEvento;grupo de info do reg do event;HP04;G;;;;;;;;2013-05-15 14:16:08;;;
+8;HP08;8;;cOrgao;Codigo do Orgão de recepção;HP06;;;;;;;;15;2013-05-15 14:16:08;;;
+9;HP09;8;tpAmb;tpAmb;Tipo de ambiente;HP06;;;;;;;;;2013-05-15 14:16:08;;;
+10;HP10;8;CNPJ;CNPJ;;HP06;;;;;;;;;2013-05-15 14:16:08;;;
+11;HP11;8;;CPF;;HP06;;;;;;;;;2013-05-15 14:16:08;;;
+12;HP12;8;chNFe;chNFe;;HP06;;;;;;;;;2013-05-15 14:16:08;;;
+13;HP13;8;dhEvento;dhEvento;;HP06;;;;;;;;;2013-05-15 14:16:08;;;yyyy-mm-ddThh:mm:ss-03:00
+14;HP14;8;;tpEvento;Codigo 110111;HP06;;;;;;;;110111;2013-05-15 14:16:08;;;
+15;HP15;8;;nSeqEvento;Geralmente 1;HP06;;;;;;;;1;2013-05-15 14:16:08;;;
+16;HP16;8;;verEvento;versao do Detalhe;HP06;;;;;;;;1.00;2013-05-15 14:16:08;;;
+17;HP17;8;;detEvento;info do pedido cancelemento;HP06;G;;;;;;;;2013-05-15 14:16:08;;;
+19;HP19;8;;descEvento;cancelamento;HP17;;;;;;;;Cancelamento;2013-05-15 14:16:08;;;
+20;HP20;8;nProt;nProt;protocolo da nfe;HP17;;;;;;;;;2013-05-15 14:16:08;;;
+21;HP21;8;xJust;xJust;justificativa;HP17;;;;;;;;;2013-05-15 14:16:08;;;

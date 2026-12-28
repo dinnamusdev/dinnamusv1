@@ -1,0 +1,3 @@
+0;Nacional
+1;Estrangeira - Importacao Direta
+2;Estrangeira - Adquirida no Mercado Interno

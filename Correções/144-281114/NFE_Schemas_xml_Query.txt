@@ -1,0 +1,1 @@
+32$$1$$select *, '900' CSOSN_900 ,origem origem_900  from NFE_PROD_ICMS_SN_900  where CodigoNFEProduto=:CodigoNFEProduto$$ICMSSN900$$det$$CodigoNFEProduto$$2014-11-28 08:08:29

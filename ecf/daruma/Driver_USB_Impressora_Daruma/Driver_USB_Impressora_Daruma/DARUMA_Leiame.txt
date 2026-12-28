@@ -1,0 +1,23 @@
+Ignorando o número de série de hardware
+
+Cada número de série de impressora Daruma detectado no sistema é tratado como um novo dispositivo.
+Isto causa a reinstalação do driver e a criação de uma entrada específica no registry para cada uma.
+
+É possível modificar esse comportamento e fazer com que o sistema trate todas as impressoras conectadas
+na mesma porta USB do computador como se fossem o mesmo dispositivo.
+
+Isso é feito criando-se o valor binário 01
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\UsbFlags\IgnoreHWSerNum04036010
+no registry.
+ATENÇÃO: esse valor deve ser adicionado ANTES da instalação do driver!!
+
+Desta maneira apenas uma entrada será criada no registry e o driver precisará ser instalado apenas uma vez,
+quando da conexão da primeira impressora.
+
+Para criar automaticamente esse valor dê um duplo clique no arquivo Daruma_USB.reg.
+
+OBS 1:Se a impressora for conectada em outra porta USB o driver precisará ser instalado novamente para
+aquela porta.
+
+OBS 2: Para desinstalar o driver DARUMA do sistema desconecte qualquer impressora do PC e utilize 
+o programa FTCLEAN.EXE. 

@@ -1,0 +1,14 @@
+CREATE TABLE [cst_de_para] (
+	[id] [int] NOT NULL ,
+	[loja] [int] NOT NULL ,
+	[cst_origem] [varchar] (3) COLLATE Latin1_General_CI_AS NOT NULL ,
+	[regime_destino] [int] NOT NULL ,
+	[cst_destino] [varchar] (3) COLLATE Latin1_General_CI_AS NOT NULL ,
+	 PRIMARY KEY  CLUSTERED 
+	(
+		[id]
+	)  ON [PRIMARY] 
+) ON [PRIMARY]
+GO
+
+

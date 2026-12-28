@@ -1,0 +1,42 @@
+
+Controle de Transferencia nº191
+----------------------------------------------
+
+DATA: 20/11/2015
+De: PATCA AEROPORTO
+Para: MATRIZ - PRODUÇÃO
+
+----------------------------------------------
+Responsável:                                                                                                     
+Motorista:                                                                                                     
+Carro:                                                   
+
+----------------------------------------------
+ITENS DA TRANSFERÊNCIA:
+
+PRODUTO                             QUANTIDADE
+764  AC.FEM.FRANSQUERA ARTE                 1
+
+NÚMERO DE ITENS: 1
+TOTAL DE PRODUTOS: 1
+
+----------------------------------------------
+
+
+
+
+
+
+
+    --------------------------------------    
+       Responsável:                                                                                                     
+
+
+                     Automação DinnamuS 1.0
+
+
+
+
+
+
+

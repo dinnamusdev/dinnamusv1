@@ -1,0 +1,15 @@
+29;8;select 
+nc.idNfeCanc ,
+ide.tipoambiente tpAmb,
+emit.cnpj,
+replace(ide.chavedeacesso,'Nfe','') chNFe,
+getdate() dhEvento ,
+ide.protocolo nProt,
+nc.xJust , 'ID110111' + REPLACE(IDE.CHAVEDEACESSO,'NFE','') + '01' ID
+from 
+ nfe_cancelamento nc
+ inner join nfe_ide ide
+ on ide.codigonfe=nc.codigonfe
+ inner join nfe_emit emit 
+  on emit.codigonfe=ide.codigonfe
+where ide.codigonfe=:CodigoNFe;envEvento;;;2013-05-15 15:03:56

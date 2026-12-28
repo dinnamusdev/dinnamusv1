@@ -1,0 +1,17 @@
+DTI Informatica
+DinnamuS 1.0
+
+BLV 09/11/05
+
+Funcões Acrescentadas
+Vendas Cotação/Orcamento/Vendas - OBS impressa nos comprovantes fiscais ou não fiscais
+Vendas Vendas - Cupom Bematech ( Possibilidade de imprimir produto com Isenção ou Substituição) de icms ativada
+Vendas - Vendas Nome do Cliente no Cupom Fiscal
+Cadastro (Fornecedor/Cliente) Mascara de Entrada de dados no Campo CNPJ/CPF
+CAdastro (Caixas/Usuario) Sincrinismo com a versão antiga
+Financeiro - (Cheques Recebidos) Criação do campo envelope
+Estoque (Produtos) - Campo Localização
+
+
+1º) Executar scripts.sql
+3º) Atualizar o modulo dinCadastro.exe,dinFinanceiro.exe,dinVendas.exe,dinEstoque.exe

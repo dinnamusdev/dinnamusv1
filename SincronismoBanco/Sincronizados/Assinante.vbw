@@ -1,0 +1,16 @@
+frmAssinante = 176, 176, 784, 812, C, 0, 0, 608, 636, C
+AssinanteModulo_FrmAssinante = 154, 154, 1190, 544, C
+APIs = 88, 88, 806, 478, C
+XML = 220, 220, 848, 856, C
+ZIPModule = 22, 22, 1012, 658, C
+CGUnzipFiles = 176, 176, 1166, 812, C
+CGZipFiles = 110, 110, 744, 746, C
+clsCRC = 110, 110, 1146, 492, C
+CSHFileOp = 198, 198, 1188, 834, C
+declaracoes_assinante = 154, 154, 762, 790, C
+frmListaAssinantes = 220, 220, 828, 856, C, 198, 198, 806, 834, C
+frmConfiguracaoServAssinante = 110, 110, 718, 746, C, 88, 88, 696, 724, C
+AssinanteModulo_FrmListaAssinante = 88, 88, 696, 724, C
+encriptacao = 0, 0, 1036, 390, C
+basMD5 = 176, 176, 810, 812, C
+modulos_comuns = 132, 132, 1168, 500, C

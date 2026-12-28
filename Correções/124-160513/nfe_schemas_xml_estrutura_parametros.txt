@@ -1,0 +1,6 @@
+39;8;HP06;Id;Id;;;2013-05-15 14:04:20
+40;8;HP17;versao;;C;1.00;2013-05-07 18:35:09
+42;8;HP01;xmlns;;C;http://www.portalfiscal.inf.br/nfe;2013-05-15 13:46:57
+43;8;HP04;xmlns;;C;http://www.portalfiscal.inf.br/nfe;2013-05-15 13:47:00
+44;8;HP01;versao;;C;1.00;2013-05-15 13:50:51
+45;8;HP04;versao;;C;1.00;2013-05-15 13:50:52

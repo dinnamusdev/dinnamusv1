@@ -1,0 +1,115 @@
+==========================================================================================
+LOG DE ATIVIDADES DE ENVIO - AGENDAMENTO DAS : 10:08 - DATA 30/09/11(Sex)
+==========================================================================================
+30/09/11 10:08:38 - Iniciando processo de envio
+30/09/11 10:08:38 - Processando Tabela LOJAS
+30/09/11 10:08:38 - 3 - Registro[s]
+30/09/11 10:08:39 - OK
+
+30/09/11 10:08:39 - Processando Tabela FILIAL
+30/09/11 10:08:39 - 3 - Registro[s]
+30/09/11 10:08:39 - OK
+
+30/09/11 10:08:39 - Processando Tabela GRUPO
+30/09/11 10:08:39 - 17 - Registro[s]
+30/09/11 10:08:39 - OK
+
+30/09/11 10:08:39 - Processando Tabela SUBGRUPO
+30/09/11 10:08:39 - 54 - Registro[s]
+30/09/11 10:08:39 - OK
+
+30/09/11 10:08:39 - Processando Tabela GRADE
+30/09/11 10:08:39 - 1 - Registro[s]
+30/09/11 10:08:39 - OK
+
+30/09/11 10:08:39 - Processando Tabela itenstabgrade
+30/09/11 10:08:39 - 4 - Registro[s]
+30/09/11 10:08:39 - OK
+
+30/09/11 10:08:39 - Processando Tabela FORNECEDORES
+30/09/11 10:08:39 - 3 - Registro[s]
+30/09/11 10:08:39 - OK
+
+30/09/11 10:08:39 - Processando Tabela FABRICANTE
+30/09/11 10:08:39 - 53 - Registro[s]
+30/09/11 10:08:39 - OK
+
+30/09/11 10:08:39 - Processando Tabela TABELADEPRECO
+30/09/11 10:08:39 - 3 - Registro[s]
+30/09/11 10:08:39 - OK
+
+30/09/11 10:08:39 - Processando Tabela CADPRODUTO
+30/09/11 10:08:41 - 12844 - Registro[s]
+30/09/11 10:08:43 - OK
+
+30/09/11 10:08:43 - Processando Tabela ITENSGRADEPRODUTO
+30/09/11 10:08:44 - 12143 - Registro[s]
+30/09/11 10:08:45 - OK
+
+30/09/11 10:08:45 - Processando Tabela ESTOQUEFILIAL
+30/09/11 10:08:45 - 36393 - Registro[s]
+30/09/11 10:08:47 - OK
+
+30/09/11 10:08:47 - Processando Tabela ITENSTABELAPRECO
+30/09/11 10:08:48 - 15859 - Registro[s]
+30/09/11 10:08:48 - OK
+
+30/09/11 10:08:48 - Processando Tabela forneceproduto
+30/09/11 10:08:48 - 13 - Registro[s]
+30/09/11 10:08:48 - OK
+
+30/09/11 10:08:48 - Processando Tabela CLIENTES
+30/09/11 10:08:48 - 3 - Registro[s]
+30/09/11 10:08:48 - OK
+
+30/09/11 10:08:48 - Processando Tabela STATUS
+30/09/11 10:08:48 - 0 - Registro[s]
+30/09/11 10:08:48 - OK
+
+30/09/11 10:08:48 - Processando Tabela CLIENTES_FOTO
+30/09/11 10:08:48 - 0 - Registro[s]
+30/09/11 10:08:48 - OK
+
+30/09/11 10:08:48 - Processando Tabela OcorrenciasDosClientes
+30/09/11 10:08:48 - 0 - Registro[s]
+30/09/11 10:08:48 - OK
+
+30/09/11 10:08:48 - Processando Tabela CLIENTES_CARTAO_RESGATE
+30/09/11 10:08:48 - 0 - Registro[s]
+30/09/11 10:08:48 - OK
+
+30/09/11 10:08:48 - Processando Tabela PROFISSAOCLIENTE
+30/09/11 10:08:48 - 0 - Registro[s]
+30/09/11 10:08:48 - OK
+
+30/09/11 10:08:48 - Processando Tabela ALIQUOTAS
+30/09/11 10:08:49 - 6 - Registro[s]
+30/09/11 10:08:49 - OK
+
+30/09/11 10:08:49 - Processando Tabela CondicoesdeVenda
+30/09/11 10:08:49 - 7 - Registro[s]
+30/09/11 10:08:49 - OK
+
+30/09/11 10:08:49 - Processando Tabela usuario
+30/09/11 10:08:49 - 9 - Registro[s]
+30/09/11 10:08:49 - OK
+
+30/09/11 10:08:49 - Processando Tabela AcessoUsuario
+30/09/11 10:08:49 - 1416 - Registro[s]
+30/09/11 10:08:49 - OK
+
+30/09/11 10:08:49 - Processando Tabela CAIXAS
+30/09/11 10:08:49 - 3 - Registro[s]
+30/09/11 10:08:49 - OK
+
+30/09/11 10:08:49 - Processando Tabela TiposdePagamentos
+30/09/11 10:08:49 - 13 - Registro[s]
+30/09/11 10:08:49 - OK
+
+30/09/11 10:08:49 - Processando Tabela TabparcPagto
+30/09/11 10:08:49 - 3 - Registro[s]
+30/09/11 10:08:49 - OK
+
+30/09/11 10:10:08 - Compactando arquivo...
+30/09/11 10:10:12 - Gerando arquivo lista
+30/09/11 10:10:12 - Arquivo lista gerado com sucesso

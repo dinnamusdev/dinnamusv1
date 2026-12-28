@@ -1,0 +1,17 @@
+Line 49: Class MSDataGridLib.DataGrid of control DataGrid2 was not a loaded control class.
+Line 226: Class MSDataGridLib.DataGrid of control DataGrid1 was not a loaded control class.
+Line 340: Class MSMask.MaskEdBox of control MaskEdBox5 was not a loaded control class.
+Line 366: Class MSDataListLib.DataCombo of control DataCombo1 was not a loaded control class.
+Line 416: Class MSDataListLib.DataCombo of control dbcombo5 was not a loaded control class.
+Line 514: Class MSDataListLib.DataCombo of control dbcombo1 was not a loaded control class.
+Line 557: Class MSMask.MaskEdBox of control MaskEdBox1 was not a loaded control class.
+Line 581: Class MSMask.MaskEdBox of control MaskEdBox2 was not a loaded control class.
+Line 606: Class MSDataListLib.DataCombo of control dbcombo2 was not a loaded control class.
+Line 630: Class MSDataListLib.DataCombo of control dbcombo3 was not a loaded control class.
+Line 910: Class MSAdodcLib.Adodc of control historico was not a loaded control class.
+Line 957: Class MSAdodcLib.Adodc of control contas was not a loaded control class.
+Line 1003: Class MSAdodcLib.Adodc of control agencias was not a loaded control class.
+Line 1049: Class MSAdodcLib.Adodc of control bancos was not a loaded control class.
+Line 1095: Class MSAdodcLib.Adodc of control cheques was not a loaded control class.
+Line 1141: Class MSAdodcLib.Adodc of control Forn was not a loaded control class.
+Line 1188: Class MSAdodcLib.Adodc of control TabSituacao was not a loaded control class.

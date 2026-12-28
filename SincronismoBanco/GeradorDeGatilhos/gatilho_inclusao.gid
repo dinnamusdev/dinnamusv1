@@ -1,0 +1,77 @@
+
+CREATE TRIGGER Gatilho_Inclusao_?Tabela? on ?Tabela?
+for insert as
+
+SET   NOCOUNT ON
+IF (select count(*) from master..sysdatabases where name='?Repositorio?')>0
+BEGIN
+IF (SELECT count(*) from inserted)>0
+BEGIN
+	 
+	DECLARE @CodigoTabelaSincronismo int
+	DECLARE @sql_insert_Campos varchar(1000), @sql_insert_Valores varchar(8000),@sql_insert_Valores2 varchar(8000),@sql_insert_Valores3 varchar(8000)
+	DECLARE @sql varchar(8000), @coluna varchar(100),@tipocoluna varchar(20), @posicao int,@ValorIns varchar(100),@separador varchar(50)	
+	DECLARE @Texto varchar(1000),@CodigoTabela varchar(10)
+	SET  @sql_insert_campos=''
+	SET  @sql_insert_Valores=''	
+	SET  @sql_insert_Valores2=''
+	SET  @sql_insert_Valores3=''
+	SET  @separador=''
+	
+	SELECT @CodigoTabelaSincronismo=Codigo from ?Repositorio?..Sincronismo_Tabelas where NomeTabela='?Tabela?'	
+
+
+	DECLARE lista cursor local for
+	SELECT column_name , data_type, ordinal_position from INFORMATION_SCHEMA.columns where table_name='?Tabela?' and not data_type in ('text','ntext','image','uniqueidentifier')
+	OPEN lista	
+	FETCH NEXT FROM lista into @coluna,@tipocoluna,@posicao
+	WHILE @@FETCH_STATUS=0
+	BEGIN	
+
+		
+		if len(@sql_insert_campos)>0
+		   set @sql_insert_campos=@sql_insert_campos + ','
+
+		set @sql_insert_campos=@sql_insert_campos+ @coluna			 
+				
+
+		if len(@sql_insert_Valores)>0
+		   set @separador = ' +' + ''',''' + '+ '		
+		
+		if @tipocoluna='varchar' or @tipocoluna='nvarchar' or @tipocoluna='datetime' or @tipocoluna='char' or @tipocoluna='nchar' or @tipocoluna='smalldatetime' 
+		   set @ValorIns=' '''''''' + replace(cast(' + @coluna +' as varchar(1000)),char(39),'''') + '''''''' '
+		else		    
+ 		   set @ValorIns=' cast(' + @coluna +' as varchar)'
+		   
+		
+		set @Texto= 'CASE WHEN cast(' + @coluna +' as varchar) IS NULL THEN ''NULL'' ELSE ' + @ValorIns + ' END'			
+		if len(@sql_insert_Valores+@Texto) <7500	
+ 		   set @sql_insert_Valores=@sql_insert_Valores+@Separador+@Texto
+		else
+   	  	   if len(@sql_insert_Valores2+@Texto) <7500	
+   		      set @sql_insert_Valores2=@sql_insert_Valores2+@Separador+@Texto
+		   else
+   		      set @sql_insert_Valores3=@sql_insert_Valores3+@Separador+@Texto
+	
+		FETCH NEXT FROM lista
+		INTO  @coluna,@tipocoluna,@posicao
+	
+	end
+	close lista
+	deallocate lista
+
+
+	set @CodigoTabela=cast(@CodigoTabelaSincronismo as varchar)
+	set @sql_insert_campos='insert into ?Tabela?('+@sql_insert_campos + ')'	
+
+	SELECT * into #tmp_inserted from ?Tabela? where ?ChavePrimaria? in (select ?ChavePrimaria? from inserted)	
+
+	exec('insert ?Repositorio?..Sincronismo_TransacoesRealizadas(IdentificadorDeProcesso,CodigoTabela,ComandoSQL) (select  0,'+  @CodigoTabela +',''' + @sql_insert_campos + ' values ('' +' +' '+@sql_insert_Valores + @sql_insert_Valores2 +@sql_insert_Valores3 + ' + '')''' + ' InstrucaoSQL from #tmp_inserted)')
+
+	IF @@ERROR<>0
+	   ROLLBACK
+
+	DROP TABLE #tmp_inserted	
+end
+end
+SET NOCOUNT Off

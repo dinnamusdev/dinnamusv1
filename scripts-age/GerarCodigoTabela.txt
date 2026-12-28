@@ -1,0 +1,27 @@
+SET QUOTED_IDENTIFIER ON 
+GO
+SET ANSI_NULLS ON 
+GO
+
+ALTER  procedure GerarCodigoTabela
+@nomeTabela varchar(100),
+@loja as int,
+@NovoCodigo bigint output
+
+as
+
+declare @seqtabela as bigint
+declare @codigo_pdv_online int
+
+select @codigo_pdv_online = codigo_pdv_online from lojas where codigo=@loja
+ 
+exec NovoCodigoTabela @nomeTabela , @seqtabela  output
+
+set @NovoCodigo = cast(@loja as varchar)+'0' + cast(@codigo_pdv_online as varchar) + '0' + cast(@seqtabela as varchar)
+
+GO
+SET QUOTED_IDENTIFIER OFF 
+GO
+SET ANSI_NULLS ON 
+GO
+

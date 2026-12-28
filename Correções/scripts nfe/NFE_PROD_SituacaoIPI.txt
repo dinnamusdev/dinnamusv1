@@ -1,0 +1,14 @@
+00;Entrada com recupera‡Æo de Cr‚dito
+01;Entrada Tributada com Aliquota Zero
+02;Entrada Isenta
+03;Entrada NÆo-Tributada
+04;Entrada Imune
+05;Entrada com SuspensÆo
+49;Outras Entradas
+50;Saidas Tributada
+51;Saida Tributada com Aliquota Zero
+52;Saida Isenta
+53;Saida nao-tributada
+54;Saida imune
+55;Saida com suspensÆo
+99;Outras Saidas

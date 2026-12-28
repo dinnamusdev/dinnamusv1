@@ -1,0 +1,11 @@
+33$$10$$SELECT 	(case when (SELECT  COUNT(*) FROM NFE_PROD P INNER JOIN NFE_CFOP C ON C.CODIGO=P.CFOP where p.codigonfe=ide.codigonfe AND C.nome like 'DEVOLU%' )=0 then '1' else '4' end ) finNFE,
+IDE.uffatorgerador uf,left(IDE.numeronotasistema,8) NumeroNotaApp,
+case when dest.tipodocID ='CPF' then '1' else '0' end indFinal,
+IDE.serie,IDE.NumeroNotaFiscal NumeroNota,IDE.emissao,IDE.DataSaida,IDE.HoraSaida,IDE.TipoOperacao,IDE.MunicipioFatorGerador, 
+IDE.TipoImpressoDanfe, IDE.TipoEmissaoNFE, IDE.DigitoVerificador,IDE.TipoAmbiente,IDE.ProcessoEmissao,IDE.versaoprocessoemissao 
+verProcEmissao,IDE.FinalidadeEmissao ,IDE.infCPL,IDE.NaturezaOperacao,IDE.idPagamento,IDE.UFEmbarq,IDE.xLocEmbarq,
+(CASE WHEN DEST.PAIS <> '1058' THEN '3' ELSE ( CASE WHEN RTRIM(IDE.uffatorgerador) = RTRIM(UF.CODIGO) THEN '1' ELSE '2' END ) END) IDDEST 
+FROM NFE_IDE IDE 
+	INNER JOIN NFE_DEST DEST ON IDE.CODIGONFE=DEST.CODIGONFE 
+	INNER JOIN CEP_UF UF ON UF.NOME=DEST.UF 
+where IDE.CodigoNFe=:CodigoNFe$$ide$$$$$$2013-08-02 19:19:59

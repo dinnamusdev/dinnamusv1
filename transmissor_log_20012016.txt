@@ -1,0 +1,144 @@
+20/01/16 17:57 - INFO: INICIANDO TRANSMISSOR....
+20/01/16 18:07 - INFO: INICIANDO O SERVIDOR (POP)
+20/01/16 18:07 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+20/01/16 18:07 - INFO: INICIANDO O SERVIDOR (SMTP)
+20/01/16 18:07 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+20/01/16 18:07 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+20/01/16 18:07 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+20/01/16 18:07 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+20/01/16 18:07 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+20/01/16 18:07 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+20/01/16 18:13 - ERRO: Server not found
+20/01/16 18:19 - INFO: RECEBENDO MENSAGEM TRANSFERENCIA 270 - LOJA ORIGEM :1
+20/01/16 18:19 - INFO: --> MENSAGEM RECEBIDA COM SUCESSO
+20/01/16 18:19 - EXCLUINDO MSG DO SERVIDOR : 1
+20/01/16 18:24 - INFO: RECEBENDO MENSAGEM MOVIMENTO 53 - LOJA ORIGEM :1
+20/01/16 18:24 - INFO: --> MENSAGEM RECEBIDA COM SUCESSO
+20/01/16 18:24 - EXCLUINDO MSG DO SERVIDOR : 1
+20/01/16 18:24 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 51. Você esta tentando receber o pacote de numero : 53. O recebimento foi CANCELADO
+20/01/16 18:24 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 51. Você esta tentando receber o pacote de numero : 53. O recebimento foi CANCELADO
+20/01/16 18:24 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 51. Você esta tentando receber o pacote de numero : 53. O recebimento foi CANCELADO
+20/01/16 18:24 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 51. Você esta tentando receber o pacote de numero : 53. O recebimento foi CANCELADO
+20/01/16 18:25 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 51. Você esta tentando receber o pacote de numero : 53. O recebimento foi CANCELADO
+20/01/16 18:25 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 51. Você esta tentando receber o pacote de numero : 53. O recebimento foi CANCELADO
+20/01/16 18:25 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 51. Você esta tentando receber o pacote de numero : 53. O recebimento foi CANCELADO
+20/01/16 18:26 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 51. Você esta tentando receber o pacote de numero : 53. O recebimento foi CANCELADO
+20/01/16 18:27 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 51. Você esta tentando receber o pacote de numero : 53. O recebimento foi CANCELADO
+20/01/16 18:27 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 51. Você esta tentando receber o pacote de numero : 53. O recebimento foi CANCELADO
+20/01/16 18:29 - INFO: RECEBENDO MENSAGEM MOVIMENTO 54 - LOJA ORIGEM :1
+20/01/16 18:29 - INFO: --> MENSAGEM RECEBIDA COM SUCESSO
+20/01/16 18:29 - EXCLUINDO MSG DO SERVIDOR : 1
+20/01/16 18:31 - INFO: RECEBENDO MENSAGEM MOVIMENTO 55 - LOJA ORIGEM :1
+20/01/16 18:31 - INFO: --> MENSAGEM RECEBIDA COM SUCESSO
+20/01/16 18:31 - EXCLUINDO MSG DO SERVIDOR : 1
+20/01/16 18:37 - INFO: RECEBENDO MENSAGEM TRANSFERENCIA 271 - LOJA ORIGEM :1
+20/01/16 18:37 - INFO: --> MENSAGEM RECEBIDA COM SUCESSO
+20/01/16 18:37 - EXCLUINDO MSG DO SERVIDOR : 1
+20/01/16 18:41 - INFO: RECEBENDO MENSAGEM MOVIMENTO 56 - LOJA ORIGEM :1
+20/01/16 18:41 - INFO: --> MENSAGEM RECEBIDA COM SUCESSO
+20/01/16 18:41 - EXCLUINDO MSG DO SERVIDOR : 1
+20/01/16 18:41 - ERRO : Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[].    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataTable.NewRecordFromArray(Object[] value)
+   em System.Data.DataRowCollection.Add(Object[] values)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual)
+20/01/16 18:41 - ERRO : Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[].    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataTable.NewRecordFromArray(Object[] value)
+   em System.Data.DataRowCollection.Add(Object[] values)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual)
+20/01/16 18:41 - ERRO : Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[].    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataTable.NewRecordFromArray(Object[] value)
+   em System.Data.DataRowCollection.Add(Object[] values)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual)
+20/01/16 18:41 - ERRO : Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[].    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataTable.NewRecordFromArray(Object[] value)
+   em System.Data.DataRowCollection.Add(Object[] values)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual)
+20/01/16 18:42 - ERRO : Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[].    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataTable.NewRecordFromArray(Object[] value)
+   em System.Data.DataRowCollection.Add(Object[] values)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual)
+20/01/16 18:42 - ERRO : Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[].    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataTable.NewRecordFromArray(Object[] value)
+   em System.Data.DataRowCollection.Add(Object[] values)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual)
+20/01/16 18:43 - ERRO : Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[].    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataTable.NewRecordFromArray(Object[] value)
+   em System.Data.DataRowCollection.Add(Object[] values)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual)
+20/01/16 18:44 - ERRO : Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[].    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataTable.NewRecordFromArray(Object[] value)
+   em System.Data.DataRowCollection.Add(Object[] values)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual)
+20/01/16 18:45 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+20/01/16 18:45 - INFO: INICIANDO TRANSMISSOR....
+20/01/16 18:46 - INFO: INICIANDO O SERVIDOR (POP)
+20/01/16 18:46 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+20/01/16 18:46 - INFO: INICIANDO O SERVIDOR (SMTP)
+20/01/16 18:46 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+20/01/16 18:46 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+20/01/16 18:46 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+20/01/16 18:46 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+20/01/16 18:46 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+20/01/16 18:46 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+20/01/16 18:46 - ERRO : Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[].    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataTable.NewRecordFromArray(Object[] value)
+   em System.Data.DataRowCollection.Add(Object[] values)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual)
+20/01/16 18:48 - ERRO : Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[].    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataTable.NewRecordFromArray(Object[] value)
+   em System.Data.DataRowCollection.Add(Object[] values)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual)
+20/01/16 18:59 - ERRO : Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[].    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataTable.NewRecordFromArray(Object[] value)
+   em System.Data.DataRowCollection.Add(Object[] values)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual)
+20/01/16 19:16 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+20/01/16 19:18 - INFO: INICIANDO TRANSMISSOR....
+20/01/16 19:18 - INFO: INICIANDO O SERVIDOR (POP)
+20/01/16 19:18 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+20/01/16 19:18 - INFO: INICIANDO O SERVIDOR (SMTP)
+20/01/16 19:18 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+20/01/16 19:18 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+20/01/16 19:18 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+20/01/16 19:18 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+20/01/16 19:18 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+20/01/16 19:18 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+20/01/16 19:19 - ERRO : Não há linha na posição 0.    em System.Data.RBTree`1.GetNodeByIndex(Int32 userIndex)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual)
+20/01/16 19:37 - ERRO: Não é possível ler os dados da conexão de transporte: Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu.
+20/01/16 19:45 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+20/01/16 19:55 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+20/01/16 19:56 - INFO: INICIANDO TRANSMISSOR....
+20/01/16 19:56 - INFO: INICIANDO O SERVIDOR (POP)
+20/01/16 19:56 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+20/01/16 19:56 - INFO: INICIANDO O SERVIDOR (SMTP)
+20/01/16 19:56 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+20/01/16 19:56 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+20/01/16 19:56 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+20/01/16 19:56 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+20/01/16 19:56 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+20/01/16 19:56 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+20/01/16 19:57 - ERRO : Incorrect syntax near the keyword 'SET'.
+Incorrect syntax near the keyword 'from'.
+20/01/16 19:57 - ERRO : Referência de objeto não definida para uma instância de um objeto.    em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual)
+20/01/16 20:24 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+20/01/16 20:25 - INFO: INICIANDO TRANSMISSOR....
+20/01/16 20:25 - INFO: INICIANDO O SERVIDOR (POP)
+20/01/16 20:25 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+20/01/16 20:25 - INFO: INICIANDO O SERVIDOR (SMTP)
+20/01/16 20:25 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+20/01/16 20:25 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+20/01/16 20:25 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+20/01/16 20:25 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+20/01/16 20:25 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+20/01/16 20:25 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+20/01/16 23:13 - ERRO: Server not found
+20/01/16 23:13 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+20/01/16 23:25 - ERRO: Server not found
+20/01/16 23:52 - ERRO: Não é possível ler os dados da conexão de transporte: Foi forçado o cancelamento de uma conexão existente pelo host remoto.

@@ -1,0 +1,13 @@
+Modulo : Cadastro de Caixa
+
+
+	Inclusão do Campo checkbox [ Aciona Gaveta de Dinheiro ].
+	Criação do Campo na Tabela de Caixas
+	
+	Descrição [Gaveta] Tipo [bit]
+
+
+Modulo Orçamento/Venda
+
+	Modulo: TrocoNota.Form_Activate
+	Controlador de abertura da gaveta.		

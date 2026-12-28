@@ -1,0 +1,22 @@
+DTI Informatica
+DinnamuS 1.0
+
+BLV 30/03/06
+
+Correções dos modulos:
+
+	1 VENDAS
+		Solicitação de senha quando houver duplicatas em atraso.
+		
+	3 CADASTRO 
+		inserção do campo [Permitir Venda crediario em Atraso] no cadastro de loja (Ativado/Desativado)		
+		(Campo que influenciara a processo de venda para formas de pagamento de crediario)
+
+		Inclusao de perfil de acesso para autorizacao de venda em crediario
+		   
+
+PROCEDIMENTO DE ATUALIZAÇÃO
+
+
+1º)  Executar SCRIPT.SQL
+2º)  Copiar os executaveis dinnamus.exe, dinVendas.exe

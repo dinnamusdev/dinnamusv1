@@ -1,0 +1,15 @@
+DTI Informatica
+DinnamuS 1.0
+
+BLV 25/07/06
+
+
+Estoque - Relatorio de Entradas/Saidas/Saldo - MultiFilial
+
+
+
+Procedimento.
+
+1 ) script.sql
+2 ) Copiar dinEstoque.exe
+3 ) Copia relatorio MultiFilial_PosicaoEstoque_Sai.rpt 

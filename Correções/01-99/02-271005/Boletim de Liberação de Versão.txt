@@ -1,0 +1,23 @@
+DTI Informatica
+DinnamuS 1.0
+
+BLV 27/10/05
+
+Correções dos modulos:
+	1 Cadastros
+		1.1 Usuarios	
+		    Normalização do foco.
+		    Retirada das mensagens de erro.	
+		    Ativação do recurso (SUPER USUARIO) - Usuario com acesso total ao sistema
+		    sem a necessidade de um perfil de acesso.	
+]	2.Estoque 
+		2.1 Personalização do modulo de geração do preco de venda com base na nota
+			Formula em uso	      : Margem de Lucro calculada com base no PRECO DE COMPRA
+			Formula personalizada : Margem de Lucro Calculada com base no PRECO DE CUSTO
+		   
+
+PROCEDIMENTO DE ATUALIZAÇÃO
+
+
+1º)  Executar SCRIPT.SQL
+2º)  Copiar os executaveis dinCadastro.exe, dinEstoque.exe, dinVendas.exe ,dinFinanceiro.exe ,dinOutros.exe

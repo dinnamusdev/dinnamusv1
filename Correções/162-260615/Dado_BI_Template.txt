@@ -1,0 +1,28 @@
+1;Vendas;select  
+l.nome Loja,v.nome Vendedor,cl.nome Cliente,cl.Cidade Cidade,cp.nome Produto,g.descricao Grupo,sg.descricao 
+SubGrupo,f.nome Fornecedor, fab.Nome Fabricante, dbo.nomedomes(do.data) as Data 	
+	from dadosorc do
+		inner join itensorc io
+			on io.codigo=do.codigo
+		inner join itensgradeproduto ig
+			on ig.chaveunica=io.codprod
+		inner join cadproduto cp
+			on cp.chaveunica=ig.codigo
+		inner join lojas l
+			on l.codigo = do.loja
+		left outer join grupo g
+			on g.codigo=cp.grupo and g.loja=cp.loja
+		left outer join subgrupo sg
+			on sg.chaveunica=cp.idsubgrupo and g.loja=cp.loja
+		left outer join clientes cl
+			on cast(cl.codigo as varchar)=do.codcliente 
+		left outer join vendedor v
+			on v.codigo=do.codvendedor and v.loja=do.loja
+		left outer join forneceproduto fp
+			on fp.codigo=cp.chaveunica
+		left outer join fornecedores f
+			on fp.codigoforn=f.idunico
+		left outer join fabricante fab
+			on fab.codigo=cp.fabricante
+	where do.recebido IN ('S')
+	group by l.nome ,v.nome ,cl.nome ,cl.Cidade,cp.nome ,g.descricao ,sg.descricao ,f.nome, fab.Nome, dbo.nomedomes(do.data);v.nome Vendedor,cp.nome Produto;;sum(io.liquido) [TOTAL(P)],sum(io.quantidade) [QTD(P)];;;do.data>= '?{do.data ; Data Inicial ; D ; mm/dd/yy; DI}?'  and do.data<= '?{do.data ; Data Final ; D ; mm/dd/yy ; DF}?' and

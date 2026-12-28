@@ -1,0 +1,62 @@
+
+Sub Verificar_Este_Codigo()
+ Dim vDatai, vDataf, vDataLimite, StringControleCX, vControle As String
+    If ckFiltro.Value = 1 Then
+            If IsDate(datai.Text) = True Then
+                vData = CDate(Format(Trim(datai.Text), "d/m/yy"))
+                vData = DateAdd("d", -1, vData)
+            Else
+                MsgBox "Data inválida.", vbInformation, "Automação DinnamuS"
+                datai.SetFocus
+                datai.SelStart = 0
+                datai.SelLength = Len(mkData)
+            End If
+            
+            If IsDate(dataf.Text) = True Then
+                vDataf = CDate(Format(Trim(dataf.Text), "d/m/yy"))
+            Else
+                MsgBox "Data inválida.", vbInformation, "Automação DinnamuS"
+                dataf.SetFocus
+                dataf.SelStart = 0
+                dataf.SelLength = Len(mkData)
+            End If
+            
+            adoConsulta.RecordSource = "SELECT DISTINCT TOP 1 data FROM abrircaixa WHERE (TipoOperacao = 'A') AND (Hora IS NOT NULL) AND (ControleCx IS NOT NULL) AND (Data IS NOT NULL) ORDER BY data"
+            adoConsulta.Refresh
+            If adoConsulta.Recordset.RecordCount > 0 Then
+                vDataLimite = adoConsulta.Recordset!Data
+                If CDate(vDataLimite) > CDate(vData) Then
+                    vData = vDataLimite
+                End If
+            Else
+                vDataLimite = CDate(Format(Trim(vData), "d/m/yy"))
+                vDataLimite = DateAdd("m", -1, vDataLimite)
+            End If
+            
+            StringControleCX = ""
+            While Len(StringControleCX) <= 0
+                Me.Enabled = False
+                adoConsulta.RecordSource = "SELECT DISTINCT ControleCx FROM abrircaixa WHERE data='" & Format(Trim(CDate(vData)), "m/d/yy") & "' AND TipoOperacao = 'A' AND Hora IS NOT NULL"
+                adoConsulta.Refresh
+                DoEvents
+                If adoConsulta.Recordset.RecordCount > 0 Then
+                    adoConsulta.Recordset.MoveLast
+                    vControle = adoConsulta.Recordset!controlecx
+                    StringControleCX = " AND {dadosorc.ControleCx}<>'" & adoConsulta.Recordset!controlecx & "'"
+                Else
+                    vData = CDate(Format(Trim(vData), "d/m/yy"))
+                    vData = DateAdd("d", -1, vData)
+                End If
+            Wend
+            adoConsulta.RecordSource = "SELECT DISTINCT ControleCx FROM abrircaixa WHERE data='" & Format(Trim(CDate(vDataf)), "m/d/yy") & "' AND TipoOperacao = 'A' AND Hora IS NOT NULL"
+            adoConsulta.Refresh
+            If adoConsulta.Recordset.RecordCount > 0 Then
+                adoConsulta.Recordset.MoveLast
+                If Trim(adoConsulta.Recordset!controlecx) <> Trim(vControle) Then
+                    StringControleCX = StringControleCX & " OR {dadosorc.ControleCx}='" & adoConsulta.Recordset!controlecx & "'"
+                End If
+            End If
+            Me.Enabled = True
+    End If
+   
+End Sub

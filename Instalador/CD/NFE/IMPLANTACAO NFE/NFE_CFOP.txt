@@ -1,0 +1,661 @@
+1101;Compra para industrializaá∆o
+1102;Compra para comercializaá∆o
+1111;Compra para industrializaá∆o de mercadoria recebida anteriormente em consignaá∆o industrial
+1113;Compra para comercializaá∆o de mercadoria recebida anteriormente em consignaá∆o mercantil
+1116;Compra para industrializaá∆o originada de encomenda para recebimento futuro
+1117;Compra para comercializaá∆o originada de encomenda para recebimento futuro
+1118;Compra de mercadoria para comercializaá∆o pelo adquirente origin†rio, entregue pelo vendedor remetente ao destinat†rio, em venda Ö ordem
+1120;Compra para industrializaá∆o, em venda Ö ordem, j† recebida do vendedor remetente
+1121;Compra para comercializaá∆o, em venda Ö ordem, j† recebida do vendedor remetente
+1122;Compra para industrializaá∆o em que a mercadoria foi remetida pelo fornecedor ao industrializador sem transitar pelo estabelecimento adquirente
+1124;Industrializaá∆o efetuada por outra empresa
+1125;Industrializaá∆o efetuada por outra empresa quando a mercadoria remetida para utilizaá∆o no processo de industrializaá∆o n∆o transitou pelo estabelecimento adquirente da mercadoria
+1126;Compra para utilizaá∆o na prestaá∆o de serviáo
+1150;TRANSFER“NCIAS PARA INDUSTRIALIZAÄ«O, COMERCIALIZAÄ«O OU PRESTAÄ«O DE SERVIÄOS
+1151;Transferància para industrializaá∆o
+1152;Transferància para comercializaá∆o
+1153;Transferància de energia elÇtrica para distribuiá∆o
+1154;Transferància para utilizaá∆o na prestaá∆o de serviáo
+1201;Devoluá∆o de venda de produá∆o do estabelecimento
+1202;Devoluá∆o de venda de mercadoria adquirida ou recebida de terceiros
+1203;Devoluá∆o de venda de produá∆o do estabelecimento, destinada Ö Zona Franca de Manaus ou µreas de Livre ComÇrcio
+1204;Devoluá∆o de venda de mercadoria adquirida ou recebida de terceiros, destinada Ö Zona Franca de Manaus ou µreas de Livre ComÇrcio
+1205;Anulaá∆o de valor relativo Ö prestaá∆o de serviáo de comunicaá∆o
+1206;Anulaá∆o de valor relativo Ö prestaá∆o de serviáo de transporte
+1207;Anulaá∆o de valor relativo Ö venda de energia elÇtrica
+1208;Devoluá∆o de produá∆o do estabelecimento, remetida em transferància
+1209;Devoluá∆o de mercadoria adquirida ou recebida de terceiros, remetida em transferància
+1250;COMPRAS DE ENERGIA ELêTRICA
+1251;Compra de energia elÇtrica para distribuiá∆o ou comercializaá∆o
+1252;Compra de energia elÇtrica por estabelecimento industrial
+1253;Compra de energia elÇtrica por estabelecimento comercial
+1254;Compra de energia elÇtrica por estabelecimento prestador de serviáo de transporte
+1255;Compra de energia elÇtrica por estabelecimento prestador de serviáo de comunicaá∆o
+1256;Compra de energia elÇtrica por estabelecimento de produtor rural
+1257;Compra de energia elÇtrica para consumo por demanda contratada
+1301;Aquisiá∆o de serviáo de comunicaá∆o para execuá∆o de serviáo da mesma natureza
+1302;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento industrial
+1303;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento comercial
+1304;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento de prestador de serviáo de transporte
+1305;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento de geradora ou de distribuidora de energia elÇtrica
+1306;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento de produtor rural
+1350;AQUISIÄÂES DE SERVIÄOS DE TRANSPORTE
+1351;Aquisiá∆o de serviáo de transporte para execuá∆o de serviáo da mesma natureza
+1352;Aquisiá∆o de serviáo de transporte por estabelecimento industrial
+1353;Aquisiá∆o de serviáo de transporte por estabelecimento comercial
+1354;Aquisiá∆o de serviáo de transporte por estabelecimento de prestador de serviáo de comunicaá∆o
+1355;Aquisiá∆o de serviáo de transporte por estabelecimento de geradora ou de distribuidora de energia elÇtrica
+1356;Aquisiá∆o de serviáo de transporte por estabelecimento de produtor rural
+1403;Compra para comercializaá∆o em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+1406;Compra de bem para o ativo imobilizado cuja mercadoria est† sujeita ao regime de substituiá∆o tribut†ria
+1407;Compra de mercadoria para uso ou consumo cuja mercadoria est† sujeita ao regime de substituiá∆o tribut†ria
+1410;Devoluá∆o de venda de produá∆o do estabelecimento em operaá∆o com produto sujeito ao regime de substituiá∆o tribut†ria
+1411;Devoluá∆o de venda de mercadoria adquirida ou recebida de terceiros em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+1414;Retorno de produá∆o do estabelecimento, remetida para venda fora do estabelecimento em operaá∆o com produto sujeito ao regime de substituiá∆o tribut†ria
+1415;Retorno de mercadoria adquirida ou recebida de terceiros, remetida para venda fora do estabelecimento em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+1450;SISTEMAS DE INTEGRAÄ«O
+1451;Retorno de animal do estabelecimento produtor
+1452;Retorno de insumo n∆o utilizado na produá∆o
+1501;Entrada de mercadoria recebida com fim espec°fico de exportaá∆o
+1503;Entrada decorrente de devoluá∆o de produto remetido com fim espec°fico de exportaá∆o, de produá∆o do estabelecimento
+1504;Entrada decorrente de devoluá∆o de mercadoria remetida com fim espec°fico de exportaá∆o, adquirida ou recebida de terceiros
+1550;OPERAÄÂES COM BENS DE ATIVO IMOBILIZADO E MATERIAIS PARA USO OU CONSUMO
+1551;Compra de bem para o ativo imobilizado
+1552;Transferància de bem do ativo imobilizado
+1553;Devoluá∆o de venda de bem do ativo imobilizado
+1554;Retorno de bem do ativo imobilizado remetido para uso fora do estabelecimento
+1555;Entrada de bem do ativo imobilizado de terceiro, remetido para uso no estabelecimento
+1556;Compra de material para uso ou consumo
+1557;Transferància de material para uso ou consumo
+1601;Recebimento, por transferància, de crÇdito de ICMS
+1602;Recebimento, por transferància, de saldo credor de ICMS de outro estabelecimento da mesma empresa, para compensaá∆o de saldo devedor de ICMS
+1603;Ressarcimento de ICMS retido por substituiá∆o tribut†ria
+1604; Lanáamento do crÇdito relativo Ö compra de bem para o ativo imobilizado
+1605; Recebimento, por transferància, de saldo devedor de ICMS de outro estabelecimento da mesma empresa.
+1650;ENTRADAS DE COMBUST÷VEIS, DERIVADOS OU N«O DE PETR‡LEO E LUBRIFICANTES
+1651; Compra de combust°vel ou lubrificante para industrializaá∆o subseqÅente
+1652; Compra de combust°vel ou lubrificante para comercializaá∆o
+1653;Compra de combust°vel ou lubrificante por consumidor ou usu†rio final
+1658;Transferància de combust°vel e lubrificante para industrializaá∆o
+1659;Transferància de combust°vel e lubrificante para comercializaá∆o
+1660;Devoluá∆o de venda de combust°vel ou lubrificante destinado Ö industrializaá∆o subseqÅente
+1661; Devoluá∆o de venda de combust°vel ou lubrificante destinado Ö comercializaá∆o
+1662; Devoluá∆o de venda de combust°vel ou lubrificante destinado a consumidor ou usu†rio final
+1663;Entrada de combust°vel ou lubrificante para armazenagem
+1664;Retorno de combust°vel ou lubrificante remetido para armazenagem
+1901;Entrada para industrializaá∆o por encomenda
+1902;Retorno de mercadoria remetida para industrializaá∆o por encomenda
+1903;Entrada de mercadoria remetida para industrializaá∆o e n∆o aplicada no referido processo
+1904;Retorno de remessa para venda fora do estabelecimento
+1905;Entrada de mercadoria recebida para dep¢sito em dep¢sito fechado ou armazÇm geral
+1906;Retorno de mercadoria remetida para dep¢sito fechado ou armazÇm geral
+1907;Retorno simb¢lico de mercadoria remetida para dep¢sito fechado ou armazÇm geral
+1908;Entrada de bem por conta de contrato de comodato
+1909;Retorno de bem remetido por conta de contrato de comodato
+1910;Entrada de bonificaá∆o, doaá∆o ou brinde
+1911;Entrada de amostra gr†tis
+1912;Entrada de mercadoria ou bem recebido para demonstraá∆o
+1913;Retorno de mercadoria ou bem remetido para demonstraá∆o
+1914;Retorno de mercadoria ou bem remetido para exposiá∆o ou feira
+1915;Entrada de mercadoria ou bem recebido para conserto ou reparo
+1916;Retorno de mercadoria ou bem remetido para conserto ou reparo
+1917;Entrada de mercadoria recebida em consignaá∆o mercantil ou industrial
+1918;Devoluá∆o de mercadoria remetida em consignaá∆o mercantil ou industrial
+1919;Devoluá∆o simb¢lica de mercadoria vendida ou utilizada em processo industrial, remetida anteriormente em consignaá∆o mercantil ou industrial
+1920;Entrada de vasilhame ou sacaria
+1921;Retorno de vasilhame ou sacaria
+1922;Lanáamento efetuado a t°tulo de simples faturamento decorrente de compra para recebimento futuro
+1923;Entrada de mercadoria recebida do vendedor remetente, em venda Ö ordem
+1924;Entrada para industrializaá∆o por conta e ordem do adquirente da mercadoria, quando esta n∆o transitar pelo estabelecimento do adquirente
+1925;Retorno de mercadoria remetida para industrializaá∆o por conta e ordem do adquirente da mercadoria, quando esta n∆o transitar pelo estabelecimento do adquirente
+1926;Lanáamento efetuado a t°tulo de reclassificaá∆o de mercadoria decorrente de formaá∆o de kit ou de sua desagregaá∆o
+1931;Lanáamento efetuado pelo tomador do serviáo de transporte quando a responsabilidade de retená∆o do imposto for atribu°da ao remetente ou alienante da mercadoria, pelo serviáo de transporte realizado por transportador autìnomo ou por transportador n∆o inscrito na unidade da Federaá∆o onde iniciado o serviáo.
+1932;Aquisiá∆o de serviáo de transporte iniciado em unidade da Federaá∆o diversa daquela onde inscrito o prestador.
+1933;Aquisiá∆o de serviáo tributado pelo ISSQN
+1949;Outra entrada de mercadoria ou prestaá∆o de serviáo n∆o especificada
+2101;Compra para industrializaá∆o
+2102;Compra para comercializaá∆o
+2111;Compra para industrializaá∆o de mercadoria recebida anteriormente em consignaá∆o industrial
+2113;Compra para comercializaá∆o, de mercadoria recebida anteriormente em consignaá∆o mercantil
+2116;Compra para industrializaá∆o originada de encomenda para recebimento futuro
+2117;Compra para comercializaá∆o originada de encomenda para recebimento futuro
+2118;Compra de mercadoria para comercializaá∆o pelo adquirente origin†rio, entregue pelo vendedor remetente ao destinat†rio, em venda Ö ordem
+2120;Compra para industrializaá∆o, em venda Ö ordem, j† recebida do vendedor remetente
+2121;Compra para comercializaá∆o, em venda Ö ordem, j† recebida do vendedor remetente
+2122;Compra para industrializaá∆o em que a mercadoria foi remetida pelo fornecedor ao industrializador sem transitar pelo estabelecimento adquirente
+2124;Industrializaá∆o efetuada por outra empresa
+1.101;Compra para industrializaá∆o
+1.102;Compra para comercializaá∆o
+1.111;Compra para industrializaá∆o de mercadoria recebida anteriormente em consignaá∆o industrial
+1.113;Compra para comercializaá∆o, de mercadoria recebida anteriormente em consignaá∆o mercantil
+1.116;Compra para industrializaá∆o originada de encomenda para recebimento futuro
+1.117;Compra para comercializaá∆o originada de encomenda para recebimento futuro
+1.118;Compra de mercadoria para comercializaá∆o pelo adquirente origin†rio, entregue pelo vendedor remetente ao destinat†rio, em venda Ö ordem
+1.120;Compra para industrializaá∆o, em venda Ö ordem, j† recebida do vendedor remetente
+1.121;Compra para comercializaá∆o, em venda Ö ordem, j† recebida do vendedor remetente
+1.122;Compra para industrializaá∆o em que a mercadoria foi remetida pelo fornecedor ao industrializador sem transitar pelo estabelecimento adquirente
+1.124;Industrializaá∆o efetuada por outra empresa
+1.125;Industrializaá∆o efetuada por outra empresa quando a mercadoria remetida para utilizaá∆o no processo de industrializaá∆o n∆o transitou pelo estabelecimento adquirente da mercadoria
+1.126;Compra para utilizaá∆o na prestaá∆o de serviáo
+1.151;Transferància para industrializaá∆o
+1.152;Transferància para comercializaá∆o
+1.153;Transferància de energia elÇtrica para distribuiá∆o
+1.154;Transferància para utilizaá∆o na prestaá∆o de serviáo
+1.201;Devoluá∆o de venda de produá∆o do estabelecimento
+1.202;Devoluá∆o de venda de mercadoria adquirida ou recebida de terceiros
+1.203;Devoluá∆o de venda de produá∆o do estabelecimento, destinada Ö Zona Franca de Manaus ou µreas de Livre ComÇrcio
+1.204;Devoluá∆o de venda de mercadoria adquirida ou recebida de terceiros, destinada Ö Zona Franca de Manaus ou µreas de Livre ComÇrcio
+1.205;Anulaá∆o de valor relativo Ö prestaá∆o de serviáo de comunicaá∆o
+1.206;Anulaá∆o de valor relativo Ö prestaá∆o de serviáo de transporte
+1.207;Anulaá∆o de valor relativo Ö venda de energia elÇtrica
+1.208;Devoluá∆o de produá∆o do estabelecimento, remetida em transferància
+1.209;Devoluá∆o de mercadoria adquirida ou recebida de terceiros, remetida em transferància
+1.251;Compra de energia elÇtrica para distribuiá∆o ou comercializaá∆o
+1.252;Compra de energia elÇtrica por estabelecimento industrial
+1.253;Compra de energia elÇtrica por estabelecimento comercial
+1.254;Compra de energia elÇtrica por estabelecimento prestador de serviáo de transporte
+1.255;Compra de energia elÇtrica por estabelecimento prestador de serviáo de comunicaá∆o
+1.256;Compra de energia elÇtrica por estabelecimento de produtor rural
+1.257;Compra de energia elÇtrica para consumo por demanda contratada
+1.301;Aquisiá∆o de serviáo de comunicaá∆o para execuá∆o de serviáo da mesma natureza
+1.302;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento industrial
+1.303;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento comercial
+1.304;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento de prestador de serviáo de transporte
+1.305;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento de geradora ou de distribuidora de energia elÇtrica
+1.306;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento de produtor rural
+1.351;Aquisiá∆o de serviáo de transporte para execuá∆o de serviáo da mesma natureza
+1.352;Aquisiá∆o de serviáo de transporte por estabelecimento industrial
+1.353;Aquisiá∆o de serviáo de transporte por estabelecimento comercial
+1.354;Aquisiá∆o de serviáo de transporte por estabelecimento de prestador de serviáo de comunicaá∆o
+1.355;Aquisiá∆o de serviáo de transporte por estabelecimento de geradora ou de distribuidora de energia elÇtrica
+1.356;Aquisiá∆o de serviáo de transporte por estabelecimento de produtor rural
+1.401;Compra para industrializaá∆o em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+1.403;Compra para comercializaá∆o em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+1.406;Compra de bem para o ativo imobilizado cuja mercadoria est† sujeita ao regime de substituiá∆o tribut†ria
+1.407;Compra de mercadoria para uso ou consumo cuja mercadoria est† sujeita ao regime de substituiá∆o tribut†ria
+1.408;Transferància para industrializaá∆o em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+1.409;Transferància para comercializaá∆o em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+1.410;Devoluá∆o de venda de produá∆o do estabelecimento em operaá∆o com produto sujeito ao regime de substituiá∆o tribut†ria
+1.411;Devoluá∆o de venda de mercadoria adquirida ou recebida de terceiros em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+1.414;Retorno de produá∆o do estabelecimento, remetida para venda fora do estabelecimento em operaá∆o com produto sujeito ao regime de substituiá∆o tribut†ria
+1.415;Retorno de mercadoria adquirida ou recebida de terceiros, remetida para venda fora do estabelecimento em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+1.451;Retorno de animal do estabelecimento produtor
+1.452;Retorno de insumo n∆o utilizado na produá∆o
+1.501;Entrada de mercadoria recebida com fim espec°fico de exportaá∆o
+1.503;Entrada decorrente de devoluá∆o de produto remetido com fim espec°fico de exportaá∆o, de produá∆o do estabelecimento
+1.504;Entrada decorrente de devoluá∆o de mercadoria remetida com fim espec°fico de exportaá∆o, adquirida ou recebida de terceiros
+1.551;Compra de bem para o ativo imobilizado
+1.552;Transferància de bem do ativo imobilizado
+1.553;Devoluá∆o de venda de bem do ativo imobilizado
+1.554;Retorno de bem do ativo imobilizado remetido para uso fora do estabelecimento
+1.555;Entrada de bem do ativo imobilizado de terceiro, remetido para uso no estabelecimento
+1.556;Compra de material para uso ou consumo
+1.557;Transferància de material para uso ou consumo
+1.601;Recebimento, por transferància, de crÇdito de ICMS
+1.602;Recebimento, por transferància, de saldo credor de ICMS de outro estabelecimento da mesma empresa, para compensaá∆o de saldo devedor de ICMS
+1.603;Ressarcimento de ICMS retido por substituiá∆o tribut†ria
+1.604;Lanáamento do crÇdito relativo Ö compra de bem para o ativo imobilizado
+1.605;Recebimento, por transferància, de saldo devedor de ICMS de outro estabelecimento da mesma empresa
+1.650;ENTRADAS DE COMBUST÷VEIS, DERIVADOS OU N«O DE PETR‡LEO E LUBRIFICANTES
+1.651;Compra de combust°vel ou lubrificante para industrializaá∆o subseqÅente
+1.652;Compra de combust°vel ou lubrificante para comercializaá∆o
+1.653;Compra de combust°vel ou lubrificante por consumidor ou usu†rio final
+1.658;Transferància de combust°vel e lubrificante para industrializaá∆o
+1.659;Transferància de combust°vel e lubrificante para comercializaá∆o
+1.660;Devoluá∆o de venda de combust°vel ou lubrificante destinado Ö industrializaá∆o
+1.661;Devoluá∆o de venda de combust°vel ou lubrificante destinado Ö comercializaá∆o
+1.662;Devoluá∆o de venda de combust°vel ou lubrificante destinado a consumidor ou usu†rio final
+1.663;Entrada de combust°vel ou lubrificante para armazenagem
+1.664;Retorno de combust°vel ou lubrificante remetido para armazenagem
+1.901;Entrada para industrializaá∆o por encomenda
+1.902;Retorno de mercadoria remetida para industrializaá∆o por encomenda
+1.903;Entrada de mercadoria remetida para industrializaá∆o e n∆o aplicada no referido processo
+1.904;Retorno de remessa para venda fora do estabelecimento
+1.905;Entrada de mercadoria recebida para dep¢sito em dep¢sito fechado ou armazÇm geral
+1.906;Retorno de mercadoria remetida para dep¢sito fechado ou armazÇm geral
+1.907;Retorno simb¢lico de mercadoria remetida para dep¢sito fechado ou armazÇm geral
+1.908;Entrada de bem por conta de contrato de comodato
+1.909;Retorno de bem remetido por conta de contrato de comodato
+1.910;Entrada de bonificaá∆o, doaá∆o ou brinde
+1.911;Entrada de amostra gr†tis
+1.912;Entrada de mercadoria ou bem recebido para demonstraá∆o
+1.913;Retorno de mercadoria ou bem remetido para demonstraá∆o
+1.914;Retorno de mercadoria ou bem remetido para exposiá∆o ou feira
+1.915;Entrada de mercadoria ou bem recebido para conserto ou reparo
+1.916;Retorno de mercadoria ou bem remetido para conserto ou reparo
+1.917;Entrada de mercadoria recebida em consignaá∆o mercantil ou industrial
+1.918;Devoluá∆o de mercadoria remetida em consignaá∆o mercantil ou industrial
+1.919;Devoluá∆o simb¢lica de mercadoria vendida ou utilizada em processo industrial, remetida anteriormente em consignaá∆o mercantil ou industrial
+1.920;Entrada de vasilhame ou sacaria
+1.921;Retorno de vasilhame ou sacaria
+1.922;Lanáamento efetuado a t°tulo de simples faturamento decorrente de compra para recebimento futuro
+1.923;Entrada de mercadoria recebida do vendedor remetente, em venda Ö ordem
+1.924;Entrada para industrializaá∆o por conta e ordem do adquirente da mercadoria, quando esta n∆o transitar pelo estabelecimento do adquirente
+1.925;Retorno de mercadoria remetida para industrializaá∆o por conta e ordem do adquirente da mercadoria, quando esta n∆o transitar pelo estabelecimento do adquirente
+1.926;Lanáamento efetuado a t°tulo de reclassificaá∆o de mercadoria decorrente de formaá∆o de kit ou de sua desagregaá∆o
+1.931;Lanáamento efetuado pelo tomador do serviáo de transporte quando a responsabilidade de retená∆o do imposto for atribu°da ao remetente ou alienante da mercadoria, pelo serviáo de transporte realizado por transportador autìnomo ou por transportador n∆o inscrito na Unidade da Federaá∆o onde iniciado o serviáo 
+1.932;Aquisiá∆o de serviáo de transporte iniciado em Unidade da Federaá∆o diversa daquela onde inscrito o prestador
+1.933;Aquisiá∆o de serviáo tributado pelo ISSQN
+1.949;Outra entrada de mercadoria ou prestaá∆o de serviáo n∆o especificada
+2.101;Compra para industrializaá∆o
+2.102;Compra para comercializaá∆o
+2.111;Compra para industrializaá∆o de mercadoria recebida anteriormente em consignaá∆o industrial
+2.113;Compra para comercializaá∆o, de mercadoria recebida anteriormente em consignaá∆o mercantil
+2.116;Compra para industrializaá∆o originada de encomenda para recebimento futuro
+2.117;Compra para comercializaá∆o originada de encomenda para recebimento futuro
+2.118;Compra de mercadoria para comercializaá∆o pelo adquirente origin†rio, entregue pelo vendedor remetente ao destinat†rio, em venda Ö ordem
+2.120;Compra para industrializaá∆o, em venda Ö ordem, j† recebida do vendedor remetente
+2.121;Compra para comercializaá∆o, em venda Ö ordem, j† recebida do vendedor remetente
+2.122;Compra para industrializaá∆o em que a mercadoria foi remetida pelo fornecedor ao industrializador sem transitar pelo estabelecimento adquirente
+2.124;Industrializaá∆o efetuada por outra empresa
+2.125;Industrializaá∆o efetuada por outra empresa quando a mercadoria remetida para utilizaá∆o no processo de industrializaá∆o n∆o transitou pelo estabelecimento adquirente da mercadoria
+2.126;Compra para utilizaá∆o na prestaá∆o de serviáo
+2.151;Transferància para industrializaá∆o
+2.152;Transferància para comercializaá∆o
+2.153;Transferància de energia elÇtrica para distribuiá∆o
+2.154;Transferància para utilizaá∆o na prestaá∆o de serviáo
+2.201;Devoluá∆o de venda de produá∆o do estabelecimento
+2.202;Devoluá∆o de venda de mercadoria adquirida ou recebida de terceiros
+2.203;Devoluá∆o de venda de produá∆o do estabelecimento, destinada Ö Zona Franca de Manaus ou µreas de Livre ComÇrcio
+2.204;Devoluá∆o de venda de mercadoria adquirida ou recebida de terceiros, destinada Ö Zona Franca de Manaus ou µreas de Livre ComÇrcio
+2.205;Anulaá∆o de valor relativo Ö prestaá∆o de serviáo de comunicaá∆o
+2.206;Anulaá∆o de valor relativo Ö prestaá∆o de serviáo de transporte
+2.207;Anulaá∆o de valor relativo Ö venda de energia elÇtrica
+2.208;Devoluá∆o de produá∆o do estabelecimento, remetida em transferància
+2.209;Devoluá∆o de mercadoria adquirida ou recebida de terceiros, remetida em transferància
+2.251;Compra de energia elÇtrica para distribuiá∆o ou comercializaá∆o
+2.252;Compra de energia elÇtrica por estabelecimento industrial
+2.253;Compra de energia elÇtrica por estabelecimento comercial
+2.254;Compra de energia elÇtrica por estabelecimento prestador de serviáo de transporte
+2.255;Compra de energia elÇtrica por estabelecimento prestador de serviáo de comunicaá∆o
+2.256;Compra de energia elÇtrica por estabelecimento de produtor rural
+2.257;Compra de energia elÇtrica para consumo por demanda contratada
+2.301;Aquisiá∆o de serviáo de comunicaá∆o para execuá∆o de serviáo da mesma natureza
+2.302;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento industrial
+2.303;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento comercial
+2.304;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento de prestador de serviáo de transporte
+2.305;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento de geradora ou de distribuidora de energia elÇtrica
+2.306;Aquisiá∆o de serviáo de comunicaá∆o por estabelecimento de produtor rural
+2.351;Aquisiá∆o de serviáo de transporte para execuá∆o de serviáo da mesma natureza
+2.352;Aquisiá∆o de serviáo de transporte por estabelecimento industrial
+2.353;Aquisiá∆o de serviáo de transporte por estabelecimento comercial
+2.354;Aquisiá∆o de serviáo de transporte por estabelecimento de prestador de serviáo de comunicaá∆o
+2.355;Aquisiá∆o de serviáo de transporte por estabelecimento de geradora ou de distribuidora de energia elÇtrica
+2.356;Aquisiá∆o de serviáo de transporte por estabelecimento de produtor rural
+2.401;Compra para industrializaá∆o em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+2.403;Compra para comercializaá∆o em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+2.406;Compra de bem para o ativo imobilizado cuja mercadoria est† sujeita ao regime de substituiá∆o tribut†ria
+2.407;Compra de mercadoria para uso ou consumo cuja mercadoria est† sujeita ao regime de substituiá∆o tribut†ria
+2.408;Transferància para industrializaá∆o em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+2.409;Transferància para comercializaá∆o em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+2.410;Devoluá∆o de venda de produá∆o do estabelecimento em operaá∆o com produto sujeito ao regime de substituiá∆o tribut†ria
+2.411;Devoluá∆o de venda de mercadoria adquirida ou recebida de terceiros em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+2.414;Retorno de produá∆o do estabelecimento, remetida para venda fora do estabelecimento em operaá∆o com produto sujeito ao regime de substituiá∆o tribut†ria
+2.415;Retorno de mercadoria adquirida ou recebida de terceiros, remetida para venda fora do estabelecimento em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+2.501;Entrada de mercadoria recebida com fim espec°fico de exportaá∆o
+2.503;Entrada decorrente de devoluá∆o de produto remetido com fim espec°fico de exportaá∆o, de produá∆o do estabelecimento
+2.504;Entrada decorrente de devoluá∆o de mercadoria remetida com fim espec°fico de exportaá∆o, adquirida ou recebida de terceiros
+2.551;Compra de bem para o ativo imobilizado
+2.552;Transferància de bem do ativo imobilizado
+2.553;Devoluá∆o de venda de bem do ativo imobilizado
+2.554;Retorno de bem do ativo imobilizado remetido para uso fora do estabelecimento
+2.555;Entrada de bem do ativo imobilizado de terceiro, remetido para uso no estabelecimento
+2.556;Compra de material para uso ou consumo
+2.557;Transferància de material para uso ou consumo
+2.603;Ressarcimento de ICMS retido por substituiá∆o tribut†ria
+2.651;ENTRADAS DE COMBUST÷VEIS, DERIVADOS OU N«O DE PETR‡LEO E LUBRIFICANTES
+2.652;Compra de combust°vel ou lubrificante para comercializaá∆o
+2.653;Compra de combust°vel ou lubrificante por consumidor ou usu†rio final
+2.658;Transferància de combust°vel e lubrificante para industrializaá∆o
+2.659;Transferància de combust°vel e lubrificante para comercializaá∆o
+2.660;Devoluá∆o de venda de combust°vel ou lubrificante destinado Ö industrializaá∆o
+2.661;Devoluá∆o de venda de combust°vel ou lubrificante destinado Ö comercializaá∆o
+2.662;Devoluá∆o de venda de combust°vel ou lubrificante destinado a consumidor ou usu†rio final
+2.663;Entrada de combust°vel ou lubrificante para armazenagem
+2.664;Retorno de combust°vel ou lubrificante remetido para armazenagem
+2.901;Entrada para industrializaá∆o por encomenda
+2.902;Retorno de mercadoria remetida para industrializaá∆o por encomenda
+2.903;Entrada de mercadoria remetida para industrializaá∆o e n∆o aplicada no referido processo
+2.904;Retorno de remessa para venda fora do estabelecimento
+2.905;Entrada de mercadoria recebida para dep¢sito em dep¢sito fechado ou armazÇm geral
+2.906;Retorno de mercadoria remetida para dep¢sito fechado ou armazÇm geral
+2.907;Retorno simb¢lico de mercadoria remetida para dep¢sito fechado ou armazÇm geral
+2.908;Entrada de bem por conta de contrato de comodato
+2.909;Retorno de bem remetido por conta de contrato de comodato
+2.910;Entrada de bonificaá∆o, doaá∆o ou brinde
+2.911;Entrada de amostra gr†tis
+2.912;Entrada de mercadoria ou bem recebido para demonstraá∆o
+2.913;Retorno de mercadoria ou bem remetido para demonstraá∆o
+2.914;Retorno de mercadoria ou bem remetido para exposiá∆o ou feira
+2.915;Entrada de mercadoria ou bem recebido para conserto ou reparo
+2.916;Retorno de mercadoria ou bem remetido para conserto ou reparo
+2.917;Entrada de mercadoria recebida em consignaá∆o mercantil ou industrial
+2.918;Devoluá∆o de mercadoria remetida em consignaá∆o mercantil ou industrial
+2.919;Devoluá∆o simb¢lica de mercadoria vendida ou utilizada em processo industrial, remetida anteriormente em consignaá∆o mercantil ou industrial
+2.920;Entrada de vasilhame ou sacaria
+2.921;Retorno de vasilhame ou sacaria
+2.922;Lanáamento efetuado a t°tulo de simples faturamento decorrente de compra para recebimento futuro
+2.923;Entrada de mercadoria recebida do vendedor remetente, em venda Ö ordem
+2.924;Entrada para industrializaá∆o por conta e ordem do adquirente da mercadoria, quando esta n∆o transitar pelo estabelecimento do adquirente
+2.925;Retorno de mercadoria remetida para industrializaá∆o por conta e ordem do adquirente da mercadoria, quando esta n∆o transitar pelo estabelecimento do adquirente
+2.931;Lanáamento efetuado pelo tomador do serviáo de transporte quando a responsabilidade de retená∆o do imposto for atribu°da ao remetente ou alienante da mercadoria, pelo serviáo de transporte realizado por transportador autìnomo ou por transportador n∆o inscrito na Unidade da Federaá∆o onde iniciado o serviáo 
+2.932;Aquisiá∆o de serviáo de transporte iniciado em Unidade da Federaá∆o diversa daquela onde inscrito o prestador
+2.933;Aquisiá∆o de serviáo tributado pelo ISSQN
+2.949;Outra entrada de mercadoria ou prestaá∆o de serviáo n∆o especificado
+3.101;Compra para industrializaá∆o
+3.102;Compra para comercializaá∆o
+3.126;Compra para utilizaá∆o na prestaá∆o de serviáo
+3.127;Compra para industrializaá∆o sob o regime de "drawback"
+3.201;Devoluá∆o de venda de produá∆o do estabelecimento
+3.202;Devoluá∆o de venda de mercadoria adquirida ou recebida de terceiros
+3.205;Anulaá∆o de valor relativo Ö prestaá∆o de serviáo de comunicaá∆o
+3.206;Anulaá∆o de valor relativo Ö prestaá∆o de serviáo de transporte
+3.207;Anulaá∆o de valor relativo Ö venda de energia elÇtrica
+3.211;Devoluá∆o de venda de produá∆o do estabelecimento sob o regime de "drawback"
+3.251;Compra de energia elÇtrica para distribuiá∆o ou comercializaá∆o
+3.301;Aquisiá∆o de serviáo de comunicaá∆o para execuá∆o de serviáo da mesma natureza
+3.351;Aquisiá∆o de serviáo de transporte para execuá∆o de serviáo da mesma natureza
+3.352;Aquisiá∆o de serviáo de transporte por estabelecimento industrial
+3.353;Aquisiá∆o de serviáo de transporte por estabelecimento comercial
+3.354;Aquisiá∆o de serviáo de transporte por estabelecimento de prestador de serviáo de comunicaá∆o
+3.355;Aquisiá∆o de serviáo de transporte por estabelecimento de geradora ou de distribuidora de energia elÇtrica
+3.356;Aquisiá∆o de serviáo de transporte por estabelecimento de produtor rural
+3.503;Devoluá∆o de mercadoria exportada que tenha sido recebida com fim espec°fico de exportaá∆o
+3.551;Compra de bem para o ativo imobilizado
+3.553;Devoluá∆o de venda de bem do ativo imobilizado
+3.556;Compra de material para uso ou consumo
+3.650;ENTRADAS DE COMBUST÷VEIS, DERIVADOS OU N«O DE PETR‡LEO E LUBRIFICANTES
+3.651;Compra de combust°vel ou lubrificante para industrializaá∆o subseqÅente
+3.652;Compra de combust°vel ou lubrificante para comercializaá∆o
+3.653;Compra de combust°vel ou lubrificante por consumidor ou usu†rio final
+3.930;Lanáamento efetuado a t°tulo de entrada de bem sob amparo de regime especial aduaneiro de admiss∆o tempor†ria
+3.949;Outra entrada de mercadoria ou prestaá∆o de serviáo n∆o especificado
+5.101;Venda de produá∆o do estabelecimento
+5.102;Venda de mercadoria adquirida ou recebida de terceiros
+5.103;Venda de produá∆o do estabelecimento, efetuada fora do estabelecimento
+5.104;Venda de mercadoria adquirida ou recebida de terceiros, efetuada fora do estabelecimento
+5.105;Venda de produá∆o do estabelecimento que n∆o deva por ele transitar
+5.106;Venda de mercadoria adquirida ou recebida de terceiros, que n∆o deva por ele transitar
+5.109;Venda de produá∆o do estabelecimento, destinada Ö Zona Franca de Manaus ou µreas de Livre ComÇrcio
+5.110;Venda de mercadoria adquirida ou recebida de terceiros, destinada Ö Zona Franca de Manaus ou µreas de Livre ComÇrcio
+5.111;Venda de produá∆o do estabelecimento remetida anteriormente em consignaá∆o industrial
+5.112;Venda de mercadoria adquirida ou recebida de terceiros remetida anteriormente em consignaá∆o industrial
+5.113;Venda de produá∆o do estabelecimento remetida anteriormente em consignaá∆o mercantil
+5.114;Venda de mercadoria adquirida ou recebida de terceiros remetida anteriormente em consignaá∆o mercantil
+5.115;Venda de mercadoria adquirida ou recebida de terceiros, recebida anteriormente em consignaá∆o mercantil
+5.116;Venda de produá∆o do estabelecimento originada de encomenda para entrega futura
+5.117;Venda de mercadoria adquirida ou recebida de terceiros, originada de encomenda para entrega futura
+5.118;Venda de produá∆o do estabelecimento entregue ao destinat†rio por conta e ordem do adquirente origin†rio, em venda Ö ordem
+5.119;Venda de mercadoria adquirida ou recebida de terceiros entregue ao destinat†rio por conta e ordem do adquirente origin†rio, em venda Ö ordem
+5.120;Venda de mercadoria adquirida ou recebida de terceiros entregue ao destinat†rio pelo vendedor remetente, em venda Ö ordem
+5.122;Venda de produá∆o do estabelecimento remetida para industrializaá∆o, por conta e ordem do adquirente, sem transitar pelo estabelecimento do adquirente
+5.123;Venda de mercadoria adquirida ou recebida de terceiros remetida para industrializaá∆o, por conta e ordem do adquirente, sem transitar pelo estabelecimento do adquirente
+5.124;Industrializaá∆o efetuada para outra empresa
+5.125;Industrializaá∆o efetuada para outra empresa quando a mercadoria recebida para utilizaá∆o no processo de industrializaá∆o n∆o transitar pelo estabelecimento adquirente da mercadoria
+5.151;Transferància de produá∆o do estabelecimento
+5.152;Transferància de mercadoria adquirida ou recebida de terceiros
+5.153;Transferància de energia elÇtrica
+5.155;Transferància de produá∆o do estabelecimento, que n∆o deva por ele transitar
+5.156;Transferància de mercadoria adquirida ou recebida de terceiros, que n∆o deva por ele transitar
+5.201;Devoluá∆o de compra para industrializaá∆o
+5.202;Devoluá∆o de compra para comercializaá∆o
+5.205;Anulaá∆o de valor relativo a aquisiá∆o de serviáo de comunicaá∆o
+5.206;Anulaá∆o de valor relativo a aquisiá∆o de serviáo de transporte
+5.207;Anulaá∆o de valor relativo Ö compra de energia elÇtrica
+5.208;Devoluá∆o de mercadoria recebida em transferància para industrializaá∆o
+5.209;Devoluá∆o de mercadoria recebida em transferància para comercializaá∆o
+5.210;Devoluá∆o de compra para utilizaá∆o na prestaá∆o de serviáo
+5.251;Venda de energia elÇtrica para distribuiá∆o ou comercializaá∆o
+5.252;Venda de energia elÇtrica para estabelecimento industrial
+5.253;Venda de energia elÇtrica para estabelecimento comercial
+5.254;Venda de energia elÇtrica para estabelecimento prestador de serviáo de transporte
+5.255;Venda de energia elÇtrica para estabelecimento prestador de serviáo de comunicaá∆o
+5.256;Venda de energia elÇtrica para estabelecimento de produtor rural
+5.257;Venda de energia elÇtrica para consumo por demanda contratada
+5.258;Venda de energia elÇtrica a n∆o contribuinte
+5.301;Prestaá∆o de serviáo de comunicaá∆o para execuá∆o de serviáo da mesma natureza
+5.302;Prestaá∆o de serviáo de comunicaá∆o a estabelecimento industrial
+5.303;Prestaá∆o de serviáo de comunicaá∆o a estabelecimento comercial
+5.304;Prestaá∆o de serviáo de comunicaá∆o a estabelecimento de prestador de serviáo de transporte
+5.305;Prestaá∆o de serviáo de comunicaá∆o a estabelecimento de geradora ou de distribuidora de energia elÇtrica
+5.306;Prestaá∆o de serviáo de comunicaá∆o a estabelecimento de produtor rural
+5.307;Prestaá∆o de serviáo de comunicaá∆o a n∆o contribuinte
+5.351;Prestaá∆o de serviáo de transporte para execuá∆o de serviáo da mesma natureza
+5.352;Prestaá∆o de serviáo de transporte a estabelecimento industrial
+5.353;Prestaá∆o de serviáo de transporte a estabelecimento comercial
+5.354;Prestaá∆o de serviáo de transporte a estabelecimento de prestador de serviáo de comunicaá∆o
+5.355;Prestaá∆o de serviáo de transporte a estabelecimento de geradora ou de distribuidora de energia elÇtrica
+5.356;Prestaá∆o de serviáo de transporte a estabelecimento de produtor rural
+5.357;Prestaá∆o de serviáo de transporte a n∆o contribuinte
+5.359;Prestaá∆o de serviáo de transporte a contribuinte ou a n∆o contribuinte quando a mercadoria transportada est† dispensada de emiss∆o de nota fiscal
+5.401;Venda de produá∆o do estabelecimento em operaá∆o com produto sujeito ao regime de substituiá∆o tribut†ria, na condiá∆o de contribuinte substituto
+5.402;Venda de produá∆o do estabelecimento de produto sujeito ao regime de substituiá∆o tribut†ria, em operaá∆o entre contribuintes substitutos do mesmo produto
+5.403;Venda de mercadoria adquirida ou recebida de terceiros em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria, na condiá∆o de contribuinte substituto
+5.405;Venda de mercadoria adquirida ou recebida de terceiros em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria, na condiá∆o de contribuinte substitu°do
+5.408;Transferància de produá∆o do estabelecimento em operaá∆o com produto sujeito ao regime de substituiá∆o tribut†ria
+5.409;Transferància de mercadoria adquirida ou recebida de terceiros em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+5.410;Devoluá∆o de compra para industrializaá∆o em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+5.411;Devoluá∆o de compra para comercializaá∆o em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+5.412;Devoluá∆o de bem do ativo imobilizado, em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+5.413;Devoluá∆o de mercadoria destinada ao uso ou consumo, em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+5.414;Remessa de produá∆o do estabelecimento para venda fora do estabelecimento em operaá∆o com produto sujeito ao regime de substituiá∆o tribut†ria
+5.415;Remessa de mercadoria adquirida ou recebida de terceiros para venda fora do estabelecimento, em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+5.451;Remessa de animal e de insumo para estabelecimento produtor
+5.501;Remessa de produá∆o do estabelecimento, com fim espec°fico de exportaá∆o
+5.502;Remessa de mercadoria adquirida ou recebida de terceiros, com fim espec°fico de exportaá∆o
+5.503;Devoluá∆o de mercadoria recebida com fim espec°fico de exportaá∆o
+5.551;Venda de bem do ativo imobilizado
+5.552;Transferància de bem do ativo imobilizado
+5.553;Devoluá∆o de compra de bem para o ativo imobilizado
+5.554;Remessa de bem do ativo imobilizado para uso fora do estabelecimento
+5.555;Devoluá∆o de bem do ativo imobilizado de terceiro, recebido para uso no estabelecimento
+5.556;Devoluá∆o de compra de material de uso ou consumo
+5.557;Transferància de material de uso ou consumo
+5.601;Transferància de crÇdito de ICMS acumulado
+5.602;Transferància de saldo credor de ICMS para outro estabelecimento da mesma empresa, destinado Ö compensaá∆o de saldo devedor de ICMS
+5.603;Ressarcimento de ICMS retido por substituiá∆o tribut†ria
+5.605;Transferància de saldo devedor de ICMS de outro estabelecimento da mesma empresa
+5.650;SA÷DAS DE COMBUST÷VEIS, DERIVADOS OU N«O DE PETR‡LEO E LUBRIFICANTES
+5.651;Venda de combust°vel ou lubrificante de produá∆o do estabelecimento destinado Ö industrializaá∆o subseqÅente
+5.652;Venda de combust°vel ou lubrificante de produá∆o do estabelecimento destinado Ö comercializaá∆o
+5.653;Venda de combust°vel ou lubrificante de produá∆o do estabelecimento destinado a consumidor ou usu†rio final
+5.654;Venda de combust°vel ou lubrificante adquirido ou recebido de terceiros destinado Ö industrializaá∆o subseqÅente
+5.655;Venda de combust°vel ou lubrificante adquirido ou recebido de terceiros destinado Ö comercializaá∆o
+5.656;Venda de combust°vel ou lubrificante adquirido ou recebido de terceiros destinado a consumidor ou usu†rio final
+5.657;Remessa de combust°vel ou lubrificante adquirido ou recebido de terceiros para venda fora do estabelecimento
+5.658;Transferància de combust°vel ou lubrificante de produá∆o do estabelecimento
+5.659;Transferància de combust°vel ou lubrificante adquirido ou recebido de terceiro
+5.660;Devoluá∆o de compra de combust°vel ou lubrificante adquirido para industrializaá∆o subseqÅente
+5.661;Devoluá∆o de compra de combust°vel ou lubrificante adquirido para comercializaá∆
+5.662;Devoluá∆o de compra de combust°vel ou lubrificante adquirido por consumidor ou usu†rio final
+5.663;Remessa para armazenagem de combust°vel ou lubrificante
+5.664;Retorno de combust°vel ou lubrificante recebido para armazenagem
+5.665;Retorno simb¢lico de combust°vel ou lubrificante recebido para armazenagem
+5.666;Remessa por conta e ordem de terceiros de combust°vel ou lubrificante recebido para armazenagem
+5.901;Remessa para industrializaá∆o por encomenda
+5.902;Retorno de mercadoria utilizada na industrializaá∆o por encomenda
+5.903;Retorno de mercadoria recebida para industrializaá∆o e n∆o aplicada no referido processo
+5.904;Remessa para venda fora do estabelecimento
+5.905;Remessa para dep¢sito fechado ou armazÇm geral
+5.906;Retorno de mercadoria depositada em dep¢sito fechado ou armazÇm geral
+5.907;Retorno simb¢lico de mercadoria depositada em dep¢sito fechado ou armazÇm geral
+5.908;Remessa de bem por conta de contrato de comodato
+5.909;Retorno de bem recebido por conta de contrato de comodato
+5.910;Remessa em bonificaá∆o, doaá∆o ou brinde
+5.911;Remessa de amostra gr†tis
+5.912;Remessa de mercadoria ou bem para demonstraá∆o
+5.913;Retorno de mercadoria ou bem recebido para demonstraá∆o
+5.914;Remessa de mercadoria ou bem para exposiá∆o ou feira
+5.915;Remessa de mercadoria ou bem para conserto ou reparo
+5.916;Retorno de mercadoria ou bem recebido para conserto ou reparo
+5.917;Remessa de mercadoria em consignaá∆o mercantil ou industrial
+5.918;Devoluá∆o de mercadoria recebida em consignaá∆o mercantil ou industrial
+5.919;Devoluá∆o simb¢lica de mercadoria vendida ou utilizada em processo industrial, recebida anteriormente em consignaá∆o mercantil ou industrial
+5.920;Remessa de vasilhame ou sacaria
+5.921;Devoluá∆o de vasilhame ou sacaria
+5.922;Lanáamento efetuado a t°tulo de simples faturamento decorrente de venda para entrega futura
+5.923;Remessa de mercadoria por conta e ordem de terceiros, em venda Ö ordem
+5.924;Remessa para industrializaá∆o por conta e ordem do adquirente da mercadoria, 
+5.925;Retorno de mercadoria recebida para industrializaá∆o por conta e ordem do adquirente da mercadoria, quando aquela n∆o transitar pelo estabelecimento do adquirente
+5.926;Lanáamento efetuado a t°tulo de reclassificaá∆o de mercadoria decorrente de formaá∆o de kit ou de sua desagregaá∆o
+5.927;Lanáamento efetuado a t°tulo de baixa de estoque decorrente de perda, roubo ou deterioraá∆o
+5.928;Lanáamento efetuado a t°tulo de baixa de estoque decorrente do encerramento da atividade da empresa
+5.929;Lanáamento efetuado em decorrància de emiss∆o de documento fiscal relativo a operaá∆o ou prestaá∆o tambÇm registrada em equipamento Emissor de Cupom Fiscal
+5.931;Lanáamento efetuado em decorrància da responsabilidade de retená∆o do imposto por substituiá∆o tribut†ria, atribu°da ao remetente ou alienante da mercadoria, pelo serviáo de transporte realizado por transportador autìnomo ou por transportador n∆o inscrito na unidade da Federaá∆o onde iniciado o serviáo
+5.932;Prestaá∆o de serviáo de transporte iniciada em unidade da Federaá∆o diversa daquela onde inscrito o prestador
+5.933;Prestaá∆o de serviáo tributado pelo ISSQN
+5.949;Outra sa°da de mercadoria ou prestaá∆o de serviáo n∆o especificado
+6.101;Venda de produá∆o do estabelecimento
+6.102;Venda de mercadoria adquirida ou recebida de terceiros
+6.103;Venda de produá∆o do estabelecimento, efetuada fora do estabelecimento
+6.104;Venda de mercadoria adquirida ou recebida de terceiros, efetuada fora do estabelecimento
+6.105;Venda de produá∆o do estabelecimento que n∆o deva por ele transitar
+6.106;Venda de mercadoria adquirida ou recebida de terceiros, que n∆o deva por ele transitar
+6.107;Venda de produá∆o do estabelecimento, destinada a n∆o contribuinte
+6.108;Venda de mercadoria adquirida ou recebida de terceiros, destinada a n∆o contribuinte
+6.109;Venda de produá∆o do estabelecimento, destinada Ö Zona Franca de Manaus ou µreas de Livre ComÇrcio
+6.110;Venda de mercadoria adquirida ou recebida de terceiros, destinada Ö Zona Franca de Manaus ou µreas de Livre ComÇrcio
+6.111;Venda de produá∆o do estabelecimento remetida anteriormente em consignaá∆o industrial
+6.112;Venda de mercadoria adquirida ou recebida de Terceiros remetida anteriormente em consignaá∆o industrial
+6.113;Venda de produá∆o do estabelecimento remetida anteriormente em consignaá∆o mercantil
+6.114;Venda de mercadoria adquirida ou recebida de terceiros remetida anteriormente em consignaá∆o mercantil
+6.115;Venda de mercadoria adquirida ou recebida de terceiros, recebida anteriormente em consignaá∆o mercantil
+6.116;Venda de produá∆o do estabelecimento originada de encomenda para entrega futura
+6.117;Venda de mercadoria adquirida ou recebida de terceiros, originada de encomenda para entrega futura
+6.118;Venda de produá∆o do estabelecimento entregue ao destinat†rio por conta e ordem do adquirente origin†rio, em venda Ö ordem
+6.119;Venda de mercadoria adquirida ou recebida de terceiros entregue ao destinat†rio por conta e ordem do adquirente origin†rio, em venda Ö ordem
+6.120;Venda de mercadoria adquirida ou recebida de terceiros entregue ao destinat†rio pelo vendedor remetente, em venda Ö ordem
+6.122;Venda de produá∆o do estabelecimento remetida para industrializaá∆o, por conta e ordem do adquirente, sem transitar pelo estabelecimento do adquirente
+6.123;Venda de mercadoria adquirida ou recebida de terceiros remetida para industrializaá∆o, por conta e ordem do adquirente, sem transitar pelo estabelecimento do adquirente
+6.124;Industrializaá∆o efetuada para outra empresa
+6.125;Industrializaá∆o efetuada para outra empresa quando a mercadoria recebida para utilizaá∆o no processo de industrializaá∆o n∆o transitar pelo estabelecimento adquirente da mercadoria
+6.151;Transferància de produá∆o do estabelecimento
+6.152;Transferància de mercadoria adquirida ou recebida de terceiros
+6.153;Transferància de energia elÇtrica
+6.155;Transferància de produá∆o do estabelecimento, que n∆o deva por ele transitar
+6.156;Transferància de mercadoria adquirida ou recebida de terceiros, que n∆o deva por ele transitar
+6.201;Devoluá∆o de compra para industrializaá∆o
+6.202;Devoluá∆o de compra para comercializaá∆o
+6.205;Anulaá∆o de valor relativo a aquisiá∆o de serviáo de comunicaá∆o
+6.206;Anulaá∆o de valor relativo a aquisiá∆o de serviáo de transporte
+6.207;Anulaá∆o de valor relativo Ö compra de energia elÇtrica
+6.208;Devoluá∆o de mercadoria recebida em transferància para industrializaá∆o
+6.209;Devoluá∆o de mercadoria recebida em transferància para comercializaá∆o
+6.210;Devoluá∆o de compra para utilizaá∆o na prestaá∆o de serviáo
+6.251;Venda de energia elÇtrica para distribuiá∆o ou comercializaá∆o
+6.252;Venda de energia elÇtrica para estabelecimento industrial
+6.917;Remessa de mercadoria em consignaá∆o mercantil ou industrial
+6.918;Devoluá∆o de mercadoria recebida em consignaá∆o mercantil ou industrial
+6.919;Devoluá∆o simb¢lica de mercadoria vendida ou utilizada em processo industrial, recebida anteriormente em consignaá∆o mercantil ou industrial
+6.920;Remessa de vasilhame ou sacaria
+6.921;Devoluá∆o de vasilhame ou sacaria
+6.922;Lanáamento efetuado a t°tulo de simples faturamento decorrente de venda para entrega futura
+6.923;Remessa de mercadoria por conta e ordem de terceiros, em venda Ö ordem
+6.924;Remessa para industrializaá∆o por conta e ordem do adquirente da mercadoria, quando esta n∆o transitar pelo estabelecimento do adquirente
+6.925;Retorno de mercadoria recebida para industrializaá∆o por conta e ordem do adquirente da mercadoria, quando aquela n∆o transitar pelo estabelecimento do adquirente
+6.929;Lanáamento efetuado em decorrància de emiss∆o de documento fiscal relativo a operaá∆o ou prestaá∆o tambÇm registrada em equipamento Emissor de Cupom Fiscal
+6.931;Lanáamento efetuado em decorrància da responsabilidade de retená∆o do imposto por substituiá∆o tribut†ria, atribu°da ao remetente ou alienante da mercadoria, pelo serviáo de transporte realizado por transportador autìnomo ou por transportador n∆o inscrito na unidade da Federaá∆o onde iniciado o serviáo
+6.932;Prestaá∆o de serviáo de transporte iniciada em unidade da Federaá∆o diversa daquela onde inscrito o prestador
+6.933;Prestaá∆o de serviáo tributado pelo ISSQN
+6.949;Outra sa°da de mercadoria ou prestaá∆o de serviáo n∆o especificado
+7.101;Venda de produá∆o do estabelecimento
+7.102;Venda de mercadoria adquirida ou recebida de terceiros
+7.105;Venda de produá∆o do estabelecimento, que n∆o deva por ele transitar
+7.106;Venda de mercadoria adquirida ou recebida de terceiros, que n∆o deva por ele transitar
+7.127;Venda de produá∆o do estabelecimento sob o regime de "drawback"
+7.201;Devoluá∆o de compra para industrializaá∆o
+7.202;Devoluá∆o de compra para comercializaá∆o
+7.205;Anulaá∆o de valor relativo Ö aquisiá∆o de serviáo de comunicaá∆o
+7.206;Anulaá∆o de valor relativo a aquisiá∆o de serviáo de transporte
+7.207;Anulaá∆o de valor relativo Ö compra de energia elÇtrica
+7.210;Devoluá∆o de compra para utilizaá∆o na prestaá∆o de serviáo
+7.211;Devoluá∆o de compras para industrializaá∆o sob o regime de drawback"
+7.251;Venda de energia elÇtrica para o exterior
+7.301;Prestaá∆o de serviáo de comunicaá∆o para execuá∆o de serviáo da mesma natureza
+7.358;Prestaá∆o de serviáo de transporte
+7.501;Exportaá∆o de mercadorias recebidas com fim espec°fico de exportaá∆o
+7.551;Venda de bem do ativo imobilizado
+7.553;Devoluá∆o de compra de bem para o ativo imobilizado
+7.556;Devoluá∆o de compra de material de uso ou consumo
+7.650;SA÷DAS DE COMBUST÷VEIS, DERIVADOS OU N«O DE PETR‡LEO E LUBRIFICANTES
+7.651;Venda de combust°vel ou lubrificante de produá∆o do estabelecimento
+7.654;Venda de combust°vel ou lubrificante adquirido ou recebido de terceiros
+7.930;Lanáamento efetuado a t°tulo de devoluá∆o de bem cuja entrada tenha ocorrido sob amparo de regime especial aduaneiro de admiss∆o tempor†ria
+7.949;Outra sa°da de mercadoria ou prestaá∆o de serviáo n∆o especificado
+6.253;Venda de energia elÇtrica para estabelecimento comercial
+6.254;Venda de energia elÇtrica para estabelecimento prestador de serviáo de transporte
+6.255;Venda de energia elÇtrica para estabelecimento prestador de serviáo de comunicaá∆o
+6.256;Venda de energia elÇtrica para estabelecimento de produtor rural
+6.257;Venda de energia elÇtrica para consumo por demanda contratada
+6.258;Venda de energia elÇtrica a n∆o contribuinte
+6.301;Prestaá∆o de serviáo de comunicaá∆o para execuá∆o de serviáo da mesma natureza
+6.302;Prestaá∆o de serviáo de comunicaá∆o a estabelecimento industrial
+6.303;Prestaá∆o de serviáo de comunicaá∆o a estabelecimento comercial
+6.304;Prestaá∆o de serviáo de comunicaá∆o a estabelecimento de prestador de serviáo de transporte
+6.305;Prestaá∆o de serviáo de comunicaá∆o a estabelecimento de geradora ou de distribuidora de energia elÇtrica
+6.306;Prestaá∆o de serviáo de comunicaá∆o a estabelecimento de produtor rural
+6.307;Prestaá∆o de serviáo de comunicaá∆o a n∆o contribuinte
+6.351;Prestaá∆o de serviáo de transporte para execuá∆o de serviáo da mesma natureza
+6.352;Prestaá∆o de serviáo de transporte a estabelecimento industrial
+6.353;Prestaá∆o de serviáo de transporte a estabelecimento comercial
+6.354;Prestaá∆o de serviáo de transporte a estabelecimento de prestador de serviáo de comunicaá∆o
+6.355;Prestaá∆o de serviáo de transporte a estabelecimento de geradora ou de distribuidora de energia elÇtrica
+6.356;Prestaá∆o de serviáo de transporte a estabelecimento de produtor rural
+6.357;Prestaá∆o de serviáo de transporte a n∆o contribuinte
+6.359;Prestaá∆o de serviáo de transporte a contribuinte ou a n∆o contribuinte quando a mercadoria transportada est† dispensada de emiss∆o de nota fiscal
+6.401;Venda de produá∆o do estabelecimento em operaá∆o com produto sujeito ao regime de substituiá∆o tribut†ria, na condiá∆o de contribuinte substituto
+6.402;Venda de produá∆o do estabelecimento de produto sujeito ao regime de substituiá∆o tribut†ria, em operaá∆o entre contribuintes substitutos do mesmo produto
+6.403;Venda de mercadoria adquirida ou recebida de terceiros em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria, na condiá∆o de contribuinte substituto
+6.404;Venda de mercadoria sujeita ao regime de substituiá∆o tribut†ria, cujo imposto j† tenha sido retido anteriormente
+6.408;Transferància de produá∆o do estabelecimento em operaá∆o com produto sujeito ao regime de substituiá∆o tribut†ria
+6.409;Transferància de mercadoria adquirida ou recebida de terceiros em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+6.410;Devoluá∆o de compra para industrializaá∆o em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+6.411;Devoluá∆o de compra para comercializaá∆o em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+6.412;Devoluá∆o de bem do ativo imobilizado, em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+6.413;Devoluá∆o de mercadoria destinada ao uso ou consumo, em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+6.414;Remessa de produá∆o do estabelecimento para venda fora do estabelecimento em operaá∆o com produto sujeito ao regime de substituiá∆o tribut†ria
+6.415;Remessa de mercadoria adquirida ou recebida de terceiros para venda fora do estabelecimento, em operaá∆o com mercadoria sujeita ao regime de substituiá∆o tribut†ria
+6.501;Remessa de produá∆o do estabelecimento, com fim espec°fico de exportaá∆o
+6.502;Remessa de mercadoria adquirida ou recebida de terceiros, com fim espec°fico de exportaá∆o
+6.503;Devoluá∆o de mercadoria recebida com fim espec°fico de exportaá∆o
+6.551;Venda de bem do ativo imobilizado
+6.552;Transferància de bem do ativo imobilizado
+6.553;Devoluá∆o de compra de bem para o ativo imobilizado
+6.554;Remessa de bem do ativo imobilizado para uso fora do estabelecimento
+6.555;Devoluá∆o de bem do ativo imobilizado de terceiro, recebido para uso no estabelecimento
+6.556;Devoluá∆o de compra de material de uso ou consumo
+6.557;Transferància de material de uso ou consumo
+6.603;Ressarcimento de ICMS retido por substituiá∆o tribut†ria
+6.650;SA÷DAS DE COMBUST÷VEIS, DERIVADOS OU N«O DE PETR‡LEO E LUBRIFICANTES
+6.651;Venda de combust°vel ou lubrificante de produá∆o do estabelecimento destinado Ö industrializaá∆o subseqÅente
+6.652;Venda de combust°vel ou lubrificante de produá∆o do estabelecimento destinado Ö comercializaá∆o
+6.653;Venda de combust°vel ou lubrificante de produá∆o do estabelecimento destinado a consumidor ou usu†rio final
+6.654;Venda de combust°vel ou lubrificante adquirido ou recebido de terceiros destinado Ö industrializaá∆o subseqÅente
+6.655;Venda de combust°vel ou lubrificante adquirido ou recebido de terceiros destinado Ö comercializaá∆o
+6.656;Venda de combust°vel ou lubrificante adquirido ou recebido de terceiros destinado a consumidor ou usu†rio final
+6.657;Remessa de combust°vel ou lubrificante adquirido ou recebido de terceiros para venda fora do estabelecimento
+6.658;Transferància de combust°vel ou lubrificante de produá∆o do estabelecimento
+6.659;Transferància de combust°vel ou lubrificante adquirido ou recebido de terceiro
+6.660;Devoluá∆o de compra de combust°vel ou lubrificante adquirido para industrializaá∆o subseqÅente
+6.661;Devoluá∆o de compra de combust°vel ou lubrificante adquirido para comercializaá∆o
+6.662;Devoluá∆o de compra de combust°vel ou lubrificante adquirido por consumidor ou usu†rio final
+6.663;Remessa para armazenagem de combust°vel ou lubrificante
+6.664;Retorno de combust°vel ou lubrificante recebido para armazenagem
+6.665;Retorno simb¢lico de combust°vel ou lubrificante recebido para armazenagem
+6.666;Remessa por conta e ordem de terceiros de combust°vel ou lubrificante recebido para armazenagem
+6.901;Remessa para industrializaá∆o por encomenda
+6.902;Retorno de mercadoria utilizada na industrializaá∆o por encomenda
+6.903;Retorno de mercadoria recebida para industrializaá∆o e n∆o aplicada no referido processo
+6.904;Remessa para venda fora do estabelecimento
+6.905;Remessa para dep¢sito fechado ou armazÇm geral
+6.906;Retorno de mercadoria depositada em dep¢sito fechado ou armazÇm geral
+6.907;Retorno simb¢lico de mercadoria depositada em dep¢sito fechado ou armazÇm geral
+6.908;Remessa de bem por conta de contrato de comodato
+6.909;Retorno de bem recebido por conta de contrato de comodato
+6.910;Remessa em bonificaá∆o, doaá∆o ou brinde
+6.911;Remessa de amostra gr†tis
+6.912;Remessa de mercadoria ou bem para demonstraá∆o
+6.913;Retorno de mercadoria ou bem recebido para demonstraá∆o
+6.914;Remessa de mercadoria ou bem para exposiá∆o ou feira
+6.915;Remessa de mercadoria ou bem para conserto ou reparo
+6.916;Retorno de mercadoria ou bem recebido para conserto ou reparo

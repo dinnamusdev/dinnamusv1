@@ -1,0 +1,2 @@
+"id","idLayOut","Query","Tag","TagPai","CampoTag","ultimamodificacao"
+111,11,"select [ibs_cbs_cst], [cClassTrib], [pIBSUF], [vIBSUF], [pIBSMun], [vIBSMun], [pCBS], [vCSB], [vBCIBSCBS] , isnull(vIBSUF,0) + isnull( vIBSMun,0) vIBS from nfe_prod  where CodigoNFEProduto=:CodigoNFEProduto","IBSCBS","det","CodigoNFEProduto",2026-07-31 00:01:01

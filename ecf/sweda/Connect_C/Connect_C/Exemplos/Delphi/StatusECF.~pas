@@ -1,0 +1,154 @@
+unit StatusECF;
+
+interface
+
+uses
+  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, Forms,
+  Dialogs, Grids, StdCtrls,idGlobal;
+
+type
+  TFormStatusECF = class(TForm)
+    GroupBox1: TGroupBox;
+    Label1: TLabel;
+    Label2: TLabel;
+    Label3: TLabel;
+    Label4: TLabel;
+    Label5: TLabel;
+    Label6: TLabel;
+    GroupBox2: TGroupBox;
+    Label7: TLabel;
+    Label8: TLabel;
+    Label9: TLabel;
+    Label10: TLabel;
+    Label11: TLabel;
+    Label12: TLabel;
+    Label13: TLabel;
+    Label14: TLabel;
+    Label15: TLabel;
+    Label16: TLabel;
+    Label17: TLabel;
+    Label18: TLabel;
+    Label19: TLabel;
+    Label20: TLabel;
+    Label21: TLabel;
+    Button1: TButton;
+    Button2: TButton;
+    GroupBox3: TGroupBox;
+    Label22: TLabel;
+    procedure Button1Click(Sender: TObject);
+    procedure Button2Click(Sender: TObject);
+    procedure FormShow(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  FormStatusECF: TFormStatusECF;
+
+implementation
+
+uses principal, funcoesapoio, declaracoes;
+
+{$R *.dfm}
+
+procedure TFormStatusECF.Button1Click(Sender: TObject);
+var     iValor:Integer;
+        bValor:String[32];
+begin
+        // Flags Fiscais--------------------------------------------------------------------
+        FormStatusECF.Label1.Font.Color:=clBlack;
+        FormStatusECF.Label2.Font.Color:=clBlack;
+        FormStatusECF.Label3.Font.Color:=clBlack;
+        FormStatusECF.Label4.Font.Color:=clBlack;
+        FormStatusECF.Label5.Font.Color:=clBlack;
+        FormStatusECF.Label6.Font.Color:=clBlack;
+        iValor:=0;
+        FormPrincipal.Statusbar1.Panels[0].Text:='Flags Fiscais:'; WaitProcess;
+        Resposta:= ECF_FlagsFiscais(iValor);
+        VerificaRetornoFuncao(Resposta);
+        bValor:= IntToBin(iValor);
+
+        if bvalor[32]='1' then FormStatusECF.Label1.Font.Color:=clRed;
+        if bvalor[31]='1' then FormStatusECF.Label2.Font.Color:=clRed;
+        if bvalor[30]='1' then FormStatusECF.Label3.Font.Color:=clRed;
+        if bvalor[28]='1' then FormStatusECF.Label4.Font.Color:=clRed;
+        if bvalor[27]='1' then FormStatusECF.Label5.Font.Color:=clRed;
+        if bvalor[26]='1' then FormStatusECF.Label6.Font.Color:=clRed;
+
+        FormPrincipal.Memo1.Lines.Add('Flags Fiscais:'+inttostr(Resposta));
+        FormPrincipal.Memo1.Lines.Add(' ');
+
+end;
+
+procedure TFormStatusECF.Button2Click(Sender: TObject);
+var     ack, iValor, ivalor2:Integer;
+        bValor:String[32];
+begin
+        // Verifica Estado IMpressora--------------------------------------------------------------------
+        FormStatusECF.Label8.Font.Color:=clBlack;
+        FormStatusECF.Label9.Font.Color:=clBlack;
+        FormStatusECF.Label10.Font.Color:=clBlack;
+        FormStatusECF.Label11.Font.Color:=clBlack;
+        FormStatusECF.Label12.Font.Color:=clBlack;
+        FormStatusECF.Label13.Font.Color:=clBlack;
+        iValor:=0; iValor2:=0;
+        FormPrincipal.Statusbar1.Panels[0].Text:='Retorno Impresora:'; WaitProcess;
+        Resposta:= ECF_RetornoImpressora(Ack, iValor, iValor2);
+        VerificaRetornoFuncao(Resposta);
+
+        bValor:= IntToBin(iValor);
+        if bvalor[25]='1' then FormStatusECF.Label8.Font.Color:=clRed;
+        if bvalor[26]='1' then FormStatusECF.Label9.Font.Color:=clRed;
+        if bvalor[27]='1' then FormStatusECF.Label10.Font.Color:=clRed;
+        if bvalor[29]='1' then FormStatusECF.Label11.Font.Color:=clRed;
+        if bvalor[30]='1' then FormStatusECF.Label12.Font.Color:=clRed;
+        if bvalor[31]='1' then FormStatusECF.Label13.Font.Color:=clRed;
+
+        bValor:= IntToBin(iValor2);
+        if bvalor[26]='1' then FormStatusECF.Label19.Font.Color:=clRed;
+        if bvalor[27]='1' then FormStatusECF.Label18.Font.Color:=clRed;
+        if bvalor[28]='1' then FormStatusECF.Label17.Font.Color:=clRed;
+        if bvalor[29]='1' then FormStatusECF.Label16.Font.Color:=clRed;
+        if bvalor[30]='1' then FormStatusECF.Label15.Font.Color:=clRed;
+        if bvalor[31]='1' then FormStatusECF.Label14.Font.Color:=clRed;
+        if bvalor[32]='1' then FormStatusECF.Label21.Font.Color:=clRed;
+
+
+        FormPrincipal.Memo1.Lines.Add('Verifica Estado Impressora:'+inttostr(Resposta));
+        FormPrincipal.Memo1.Lines.Add(' ');
+
+
+end;
+
+procedure TFormStatusECF.FormShow(Sender: TObject);
+var tipo:integer;
+begin
+        if Resposta = 1 then begin
+                Button1.Click;
+                Button2.Click;
+        end;
+
+        // Verifica Tipo IMpressora--------------------------------------------------------------------
+        FormPrincipal.Statusbar1.Panels[0].Text:='Verifica Tipo Impresora:'; WaitProcess;
+        Resposta:= ECF_VerificaTipoImpressora(Tipo);
+        VerificaRetornoFuncao(Resposta);
+
+        case tipo of begin
+        1: label22.Caption:='1 - Impressora fiscal, gaveta, autenticação';
+        2: label22.Caption:='2 - Impressora fiscal, gaveta, cutter';
+        3: label22.Caption:='3 - Impressora fiscal, presenter, autenticação';
+        4: label22.Caption:='4 - Impressora fiscal, presenter, cutter';
+        5: label22.Caption:='5 - bilhete de passagem, gaveta, autenticação';
+        6: label22.Caption:='6 - bilhete de passagem, gaveta, cutter';
+        7: label22.Caption:='7 - bilhete de passagem, presenter, autenticação';
+        8: label22.Caption:='8 - bilhete de passagem, presenter, cutter';
+
+
+
+        end
+
+end;
+
+end.

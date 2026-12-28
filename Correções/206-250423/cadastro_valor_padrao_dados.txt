@@ -1,0 +1,1 @@
+1$$cadproduto$$Cadastro de produtos$$1$$select * from cadproduto where chaveunica=:chaveunica

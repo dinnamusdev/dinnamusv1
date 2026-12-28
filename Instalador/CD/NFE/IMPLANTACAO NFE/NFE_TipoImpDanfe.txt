@@ -1,0 +1,2 @@
+1;1 - Retrato;1;
+2;2 - Paisagem;;

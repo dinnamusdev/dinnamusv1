@@ -1,0 +1,42 @@
+VENDA CONDICIONAL
+
+Requisitos/Casos de Uso
+
+Req.1
+	Deve permitir o fechamento da venda/orçamento com a Forma de Pagamento Condicional no valor total ou parcial 
+	da venda/orçamento.
+
+	UC.1	
+	     Forma de Pagamento. Criar opção "Condicional" no Cadastro de Formas de Pagamento. (ok)
+	Uc.2
+	     No Modulo de Venda/Orçamento ou Cotação permitir o Fechamento Condicional Total/Parcial (ok)		 
+
+		U.C.2.1	 Fazer validação dos valores entrados em Caso de Venda Condicional. 
+ 
+		    	
+
+Req.2
+	No Resumo de caixa, deve ser exibido o valor das venda na Forma Condicional. (ok)	
+
+
+Req.3
+	A Venda/orçamento fica na forma de pagamento Condicional até que a forma de pagamento definitiva seja Informada.(ok)
+
+
+Req.4
+	No ato da mudança da condição de pagamento da Venda/Orçamento Condicional para definitiva, 
+	deve se exibir no resumo de caixa o valor(es) da(s) das condições definitiva. (ok)
+	
+Req.5 
+	Será necessário um relatorio que informe as venda/Orçamento em condicional.(ok)
+
+Req.6  
+	Para efeito de comissão dos vendedores, poderá ser utilizado as data de abertura da venda/Orçamento condicional ou 
+	a data do fechamento da condição de pagamento definitiva.(ok)
+
+Req.7
+	Os relatorio de retaguarda ( ABC / Resumo de Vendas etc) , deverão ter como opcional , incluir as vendas/Orçamento 
+	em condicional. (pendente)
+
+
+Ultima Atualização:04/10/2006

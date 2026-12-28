@@ -1,0 +1,210 @@
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3
+Arquivo Configuracao ->  
+C:\WINDOWS\sitconf.ini
+Endereco   = 02f8
+ Tipo       = VERIFONESC552
+ PortaSerial= 2
+ Velocidade   = 9600
+ Irq                      = 3

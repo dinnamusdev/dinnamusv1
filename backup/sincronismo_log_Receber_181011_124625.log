@@ -1,0 +1,15 @@
+18/10/11 12:46:25 - Extraindo Arquivos...
+18/10/11 12:47:22 - Arquivos Extraidos com sucesso 
+18/10/11 12:47:30 - Processando arquivos de dados...
+18/10/11 12:47:30 - Pacote fora da sequência.O ultimo pacote recebido da loja: [FZR BRITO]  foi a sequencia : 9. Você esta tentando receber o pacote de numero : 38. O recebimento foi CANCELADO
+18/10/11 12:47:30 - Não foi possível processar os Arquivos de dados
+18/10/11 12:48:28 - Extraindo Arquivos...
+18/10/11 12:48:38 - Arquivos Extraidos com sucesso 
+18/10/11 12:48:38 - Processando arquivos de dados...
+18/10/11 12:48:38 - Processando Arquivo 0001-LOJAS#codigo#181011#121447.din
+18/10/11 12:48:39 - Processando Arquivo 0002-FILIAL#CodigoLoja#181011#121447.din
+18/10/11 12:48:39 - Processando Arquivo 0003-GRUPO#chaveunica#181011#121447.din
+18/10/11 12:48:39 - Processando Arquivo 0004-SUBGRUPO#chaveunica#181011#121447.din
+18/10/11 12:48:39 - Processando Arquivo 0010-CADPRODUTO#chaveunica#181011#121447.din
+18/10/11 12:48:45 - Processando Arquivo 0011-ITENSGRADEPRODUTO#chaveunica#181011#121447.din
+18/10/11 12:49:00 - Não foi possível processar os Arquivos de dados

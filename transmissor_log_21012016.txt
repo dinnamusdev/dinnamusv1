@@ -1,0 +1,649 @@
+21/01/16 00:31 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 00:42 - ERRO: Server not found
+21/01/16 13:07 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 13:07 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 13:08 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 13:08 - ERRO: Server not found
+21/01/16 13:08 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 13:08 - ERRO: Server not found
+21/01/16 13:08 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 13:09 - ERRO: Server not found
+21/01/16 13:09 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 13:09 - ERRO: Server not found
+21/01/16 13:09 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 13:09 - ERRO: Server not found
+21/01/16 13:10 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 13:10 - ERRO: Server not found
+21/01/16 13:10 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 13:10 - ERRO: Server not found
+21/01/16 13:11 - ERRO: Server not found
+21/01/16 13:11 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 13:11 - ERRO: Server not found
+21/01/16 13:11 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 13:11 - ERRO: Server not found
+21/01/16 13:11 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Host:mail.dinnamus.com.br:587 - Uma conexão estabelecida foi anulada pelo software no computador host 177.85.98.2:587
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:12 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:12 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:13 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:13 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:14 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:14 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:15 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Server not found
+21/01/16 13:16 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Server not found
+21/01/16 13:17 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:18 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:18 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Server not found
+21/01/16 13:19 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em um host inacessível 177.85.98.2:587
+21/01/16 13:21 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+21/01/16 13:22 - INFO: INICIANDO TRANSMISSOR....
+21/01/16 13:22 - INFO: INICIANDO O SERVIDOR (POP)
+21/01/16 13:22 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+21/01/16 13:22 - INFO: INICIANDO O SERVIDOR (SMTP)
+21/01/16 13:22 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+21/01/16 13:22 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+21/01/16 13:22 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+21/01/16 13:22 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+21/01/16 13:22 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+21/01/16 13:22 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+21/01/16 13:24 - INFO: RECEBENDO MENSAGEM MOVIMENTO 57 - LOJA ORIGEM :1
+21/01/16 13:24 - INFO: --> MENSAGEM RECEBIDA COM SUCESSO
+21/01/16 13:24 - EXCLUINDO MSG DO SERVIDOR : 1
+21/01/16 13:24 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 55. Você esta tentando receber o pacote de numero : 57. O recebimento foi CANCELADO
+21/01/16 13:25 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 57. Você esta tentando receber o pacote de numero : 55. O recebimento foi CANCELADO
+21/01/16 13:31 - INFO: RECEBENDO MENSAGEM MOVIMENTO 58 - LOJA ORIGEM :1
+21/01/16 13:31 - INFO: --> MENSAGEM RECEBIDA COM SUCESSO
+21/01/16 13:31 - EXCLUINDO MSG DO SERVIDOR : 1
+21/01/16 13:31 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 13:31 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 13:35 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 13:37 - INFO: RECEBENDO MENSAGEM MOVIMENTO 59 - LOJA ORIGEM :1
+21/01/16 13:37 - INFO: --> MENSAGEM RECEBIDA COM SUCESSO
+21/01/16 13:37 - EXCLUINDO MSG DO SERVIDOR : 1
+21/01/16 13:38 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 57. Você esta tentando receber o pacote de numero : 59. O recebimento foi CANCELADO
+21/01/16 13:38 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 57. Você esta tentando receber o pacote de numero : 59. O recebimento foi CANCELADO
+21/01/16 13:38 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 57. Você esta tentando receber o pacote de numero : 59. O recebimento foi CANCELADO
+21/01/16 13:38 - INFO: Pacote fora da sequência.O ultimo pacote recebido da loja: [1]  foi a sequencia : 57. Você esta tentando receber o pacote de numero : 59. O recebimento foi CANCELADO
+21/01/16 13:39 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 13:39 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 13:40 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 13:42 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 13:43 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 13:45 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+21/01/16 13:45 - INFO: INICIANDO TRANSMISSOR....
+21/01/16 13:45 - INFO: INICIANDO O SERVIDOR (POP)
+21/01/16 13:45 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+21/01/16 13:45 - INFO: INICIANDO O SERVIDOR (SMTP)
+21/01/16 13:45 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+21/01/16 13:45 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+21/01/16 13:45 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+21/01/16 13:45 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+21/01/16 13:45 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+21/01/16 13:45 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+21/01/16 13:45 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 13:46 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 13:49 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 13:51 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+21/01/16 13:51 - INFO: INICIANDO TRANSMISSOR....
+21/01/16 13:52 - INFO: INICIANDO O SERVIDOR (POP)
+21/01/16 13:52 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+21/01/16 13:52 - INFO: INICIANDO O SERVIDOR (SMTP)
+21/01/16 13:52 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+21/01/16 13:52 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+21/01/16 13:52 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+21/01/16 13:52 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+21/01/16 13:52 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+21/01/16 13:52 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+21/01/16 13:52 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 13:56 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+21/01/16 13:56 - INFO: INICIANDO TRANSMISSOR....
+21/01/16 13:56 - INFO: INICIANDO O SERVIDOR (POP)
+21/01/16 13:56 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+21/01/16 13:56 - INFO: INICIANDO O SERVIDOR (SMTP)
+21/01/16 13:56 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+21/01/16 13:56 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+21/01/16 13:56 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+21/01/16 13:56 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+21/01/16 13:56 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+21/01/16 13:56 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+21/01/16 13:57 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 13:57 - ERRO : Column name 'codigo' appears more than once in the result column list.
+21/01/16 14:00 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+21/01/16 14:00 - INFO: INICIANDO TRANSMISSOR....
+21/01/16 14:00 - INFO: INICIANDO O SERVIDOR (POP)
+21/01/16 14:00 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+21/01/16 14:00 - INFO: INICIANDO O SERVIDOR (SMTP)
+21/01/16 14:00 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+21/01/16 14:00 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+21/01/16 14:00 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+21/01/16 14:00 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+21/01/16 14:00 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+21/01/16 14:00 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+21/01/16 14:00 - ERRO : Column name 'codigo' appears more than once in the result column list.    em System.Data.Common.DbDataAdapter.UpdatedRowStatusErrors(RowUpdatedEventArgs rowUpdatedEvent, BatchCommandInfo[] batchCommands, Int32 commandCount)
+   em System.Data.Common.DbDataAdapter.UpdatedRowStatus(RowUpdatedEventArgs rowUpdatedEvent, BatchCommandInfo[] batchCommands, Int32 commandCount)
+   em System.Data.Common.DbDataAdapter.Update(DataRow[] dataRows, DataTableMapping tableMapping)
+   em System.Data.Common.DbDataAdapter.UpdateFromDataTable(DataTable dataTable, DataTableMapping tableMapping)
+   em System.Data.Common.DbDataAdapter.Update(DataTable dataTable)
+   em TransmissorDAO.DAOTRX.DataSetEditavel_Gravar(DataSet ds, SqlDataAdapter da, String cNomePK, Int32 nValorPK) na C:\DTI\Transmissor\DAO\DAOTRX.cs:linha 216
+21/01/16 14:01 - ERRO : Column name 'codigo' appears more than once in the result column list.    em System.Data.Common.DbDataAdapter.UpdatedRowStatusErrors(RowUpdatedEventArgs rowUpdatedEvent, BatchCommandInfo[] batchCommands, Int32 commandCount)
+   em System.Data.Common.DbDataAdapter.UpdatedRowStatus(RowUpdatedEventArgs rowUpdatedEvent, BatchCommandInfo[] batchCommands, Int32 commandCount)
+   em System.Data.Common.DbDataAdapter.Update(DataRow[] dataRows, DataTableMapping tableMapping)
+   em System.Data.Common.DbDataAdapter.UpdateFromDataTable(DataTable dataTable, DataTableMapping tableMapping)
+   em System.Data.Common.DbDataAdapter.Update(DataTable dataTable)
+   em TransmissorDAO.DAOTRX.DataSetEditavel_Gravar(DataSet ds, SqlDataAdapter da, String cNomePK, Int32 nValorPK) na C:\DTI\Transmissor\DAO\DAOTRX.cs:linha 216
+21/01/16 14:02 - ERRO: 
+21/01/16 14:05 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+21/01/16 14:06 - INFO: INICIANDO TRANSMISSOR....
+21/01/16 14:06 - INFO: INICIANDO O SERVIDOR (POP)
+21/01/16 14:06 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+21/01/16 14:06 - INFO: INICIANDO O SERVIDOR (SMTP)
+21/01/16 14:06 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+21/01/16 14:06 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+21/01/16 14:06 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+21/01/16 14:06 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+21/01/16 14:06 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+21/01/16 14:06 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+21/01/16 14:06 - ERRO : Column name 'codigo' appears more than once in the result column list.    em System.Data.Common.DbDataAdapter.UpdatedRowStatusErrors(RowUpdatedEventArgs rowUpdatedEvent, BatchCommandInfo[] batchCommands, Int32 commandCount)
+   em System.Data.Common.DbDataAdapter.UpdatedRowStatus(RowUpdatedEventArgs rowUpdatedEvent, BatchCommandInfo[] batchCommands, Int32 commandCount)
+   em System.Data.Common.DbDataAdapter.Update(DataRow[] dataRows, DataTableMapping tableMapping)
+   em System.Data.Common.DbDataAdapter.UpdateFromDataTable(DataTable dataTable, DataTableMapping tableMapping)
+   em System.Data.Common.DbDataAdapter.Update(DataTable dataTable)
+   em TransmissorDAO.DAOTRX.DataSetEditavel_Gravar(DataSet ds, SqlDataAdapter da, String cNomePK, Int32 nValorPK) na C:\DTI\Transmissor\DAO\DAOTRX.cs:linha 216
+21/01/16 14:07 - ERRO: 
+21/01/16 14:07 - ERRO: 
+21/01/16 14:07 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+21/01/16 14:11 - INFO: INICIANDO TRANSMISSOR....
+21/01/16 14:11 - INFO: INICIANDO O SERVIDOR (POP)
+21/01/16 14:11 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+21/01/16 14:11 - INFO: INICIANDO O SERVIDOR (SMTP)
+21/01/16 14:11 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+21/01/16 14:11 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+21/01/16 14:11 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+21/01/16 14:11 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+21/01/16 14:11 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+21/01/16 14:11 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+21/01/16 14:11 - ERRO : Column name 'codigo' appears more than once in the result column list.    em System.Data.Common.DbDataAdapter.UpdatedRowStatusErrors(RowUpdatedEventArgs rowUpdatedEvent, BatchCommandInfo[] batchCommands, Int32 commandCount)
+   em System.Data.Common.DbDataAdapter.UpdatedRowStatus(RowUpdatedEventArgs rowUpdatedEvent, BatchCommandInfo[] batchCommands, Int32 commandCount)
+   em System.Data.Common.DbDataAdapter.Update(DataRow[] dataRows, DataTableMapping tableMapping)
+   em System.Data.Common.DbDataAdapter.UpdateFromDataTable(DataTable dataTable, DataTableMapping tableMapping)
+   em System.Data.Common.DbDataAdapter.Update(DataTable dataTable)
+   em TransmissorDAO.DAOTRX.DataSetEditavel_Gravar(DataSet ds, SqlDataAdapter da, String cNomePK, Int32 nValorPK) na C:\DTI\Transmissor\DAO\DAOTRX.cs:linha 218
+INSERT INTO [usuario] ([codigo], [sigla], [nome], [bloqueio], [senha], [caixa], [codvenda], [Acesso_Sistema], [Gerente], [Loja_trabalho], [Nascimento], [Acesso_Caixa], [ultimamodificacao],[codigo]) VALUES (@p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13,@codigo)
+21/01/16 14:13 - ERRO : Column name 'codigo' appears more than once in the result column list.    em System.Data.Common.DbDataAdapter.UpdatedRowStatusErrors(RowUpdatedEventArgs rowUpdatedEvent, BatchCommandInfo[] batchCommands, Int32 commandCount)
+   em System.Data.Common.DbDataAdapter.UpdatedRowStatus(RowUpdatedEventArgs rowUpdatedEvent, BatchCommandInfo[] batchCommands, Int32 commandCount)
+   em System.Data.Common.DbDataAdapter.Update(DataRow[] dataRows, DataTableMapping tableMapping)
+   em System.Data.Common.DbDataAdapter.UpdateFromDataTable(DataTable dataTable, DataTableMapping tableMapping)
+   em System.Data.Common.DbDataAdapter.Update(DataTable dataTable)
+   em TransmissorDAO.DAOTRX.DataSetEditavel_Gravar(DataSet ds, SqlDataAdapter da, String cNomePK, Int32 nValorPK) na C:\DTI\Transmissor\DAO\DAOTRX.cs:linha 218
+INSERT INTO [usuario] ([codigo], [sigla], [nome], [bloqueio], [senha], [caixa], [codvenda], [Acesso_Sistema], [Gerente], [Loja_trabalho], [Nascimento], [Acesso_Caixa], [ultimamodificacao],[codigo]) VALUES (@p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13,@codigo)
+21/01/16 14:18 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+21/01/16 14:18 - INFO: INICIANDO TRANSMISSOR....
+21/01/16 14:19 - INFO: INICIANDO O SERVIDOR (POP)
+21/01/16 14:19 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+21/01/16 14:19 - INFO: INICIANDO O SERVIDOR (SMTP)
+21/01/16 14:19 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+21/01/16 14:19 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+21/01/16 14:19 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+21/01/16 14:19 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+21/01/16 14:19 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+21/01/16 14:19 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+21/01/16 14:26 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:26 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:26 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:27 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:27 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:27 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:27 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 14:27 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:27 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:28 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:28 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:28 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:28 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:28 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:28 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:28 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:28 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:28 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:37 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:37 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:42 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:43 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:43 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 14:43 - ERRO: Host:mail.dinnamus.com.br:587 - Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente 177.85.98.2:587
+21/01/16 16:08 - INFO: RECEBENDO MENSAGEM MOVIMENTO 60 - LOJA ORIGEM :1
+21/01/16 16:08 - INFO: --> MENSAGEM RECEBIDA COM SUCESSO
+21/01/16 16:08 - EXCLUINDO MSG DO SERVIDOR : 1
+21/01/16 16:08 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:08 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.code.Receber.Receptor_ReceberMovimentoAutomaticamento(Int16 nCodigoLoja) na C:\DTI\Transmissor\Transmissor\code\Receber.cs:linha 28
+21/01/16 16:08 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:08 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.code.Receber.Receptor_ReceberMovimentoAutomaticamento(Int16 nCodigoLoja) na C:\DTI\Transmissor\Transmissor\code\Receber.cs:linha 28
+21/01/16 16:08 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:08 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:08 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.EnvioAutomatico.VerificarMensagens() na C:\DTI\Transmissor\Transmissor\code\EnvioAutomatico.cs:linha 161
+21/01/16 16:08 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:08 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.code.Receber.Receptor_ReceberMovimentoAutomaticamento(Int16 nCodigoLoja) na C:\DTI\Transmissor\Transmissor\code\Receber.cs:linha 28
+21/01/16 16:08 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:08 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.code.Receber.Receptor_ReceberMovimentoAutomaticamento(Int16 nCodigoLoja) na C:\DTI\Transmissor\Transmissor\code\Receber.cs:linha 28
+21/01/16 16:08 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:08 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.code.Receber.Receptor_ReceberMovimentoAutomaticamento(Int16 nCodigoLoja) na C:\DTI\Transmissor\Transmissor\code\Receber.cs:linha 28
+21/01/16 16:09 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:09 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.code.Receber.Receptor_ReceberMovimentoAutomaticamento(Int16 nCodigoLoja) na C:\DTI\Transmissor\Transmissor\code\Receber.cs:linha 28
+21/01/16 16:09 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:09 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.code.Receber.Receptor_ReceberMovimentoAutomaticamento(Int16 nCodigoLoja) na C:\DTI\Transmissor\Transmissor\code\Receber.cs:linha 28
+21/01/16 16:09 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:09 - ERRO : Transmissor
+Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual) na C:\DTI\Transmissor\Transmissor\code\SincronizarTabelas\Recepcao\ReceberMetodosBasicos.cs:linha 202
+21/01/16 16:09 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:09 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:09 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.EnvioAutomatico.VerificarMensagens() na C:\DTI\Transmissor\Transmissor\code\EnvioAutomatico.cs:linha 161
+21/01/16 16:09 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:09 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.code.Receber.Receptor_ReceberMovimentoAutomaticamento(Int16 nCodigoLoja) na C:\DTI\Transmissor\Transmissor\code\Receber.cs:linha 28
+21/01/16 16:09 - ERRO : Já existe um DataReader aberto associado a este Command que deve ser fechado primeiro.
+21/01/16 16:09 - ERRO : Já existe um DataReader aberto associado a este Command que deve ser fechado primeiro.
+21/01/16 16:09 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.EnvioAutomatico.VerificarMensagens() na C:\DTI\Transmissor\Transmissor\code\EnvioAutomatico.cs:linha 161
+21/01/16 16:09 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:09 - ERRO : Transmissor
+Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual) na C:\DTI\Transmissor\Transmissor\code\SincronizarTabelas\Recepcao\ReceberMetodosBasicos.cs:linha 202
+21/01/16 16:09 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:09 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.code.Receber.Receptor_ReceberMovimentoAutomaticamento(Int16 nCodigoLoja) na C:\DTI\Transmissor\Transmissor\code\Receber.cs:linha 28
+21/01/16 16:09 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:09 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.code.Receber.Receptor_ReceberMovimentoAutomaticamento(Int16 nCodigoLoja) na C:\DTI\Transmissor\Transmissor\code\Receber.cs:linha 28
+21/01/16 16:09 - ERRO : ExecuteReader requer que o comando tenha uma transação quando a conexão atribuída ao comando estiver em uma transação local pendente. A propriedade Transaction do comando não foi inicializada.
+21/01/16 16:09 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.code.Receber.Receptor_ReceberMovimentoAutomaticamento(Int16 nCodigoLoja) na C:\DTI\Transmissor\Transmissor\code\Receber.cs:linha 28
+21/01/16 16:10 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+21/01/16 16:12 - INFO: INICIANDO TRANSMISSOR....
+21/01/16 16:12 - INFO: INICIANDO O SERVIDOR (POP)
+21/01/16 16:12 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+21/01/16 16:12 - INFO: INICIANDO O SERVIDOR (SMTP)
+21/01/16 16:12 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+21/01/16 16:12 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+21/01/16 16:12 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+21/01/16 16:12 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+21/01/16 16:12 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+21/01/16 16:12 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+21/01/16 16:15 - INFO: RECEBENDO MENSAGEM MOVIMENTO 61 - LOJA ORIGEM :1
+21/01/16 16:15 - INFO: --> MENSAGEM RECEBIDA COM SUCESSO
+21/01/16 16:15 - EXCLUINDO MSG DO SERVIDOR : 1
+21/01/16 16:15 - ERRO : System.Data
+Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[]. -    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataRow.set_Item(DataColumn column, Object value)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual) na C:\DTI\Transmissor\Transmissor\code\SincronizarTabelas\Recepcao\ReceberMetodosBasicos.cs:linha 204
+21/01/16 16:15 - ERRO : System.Data
+Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[]. -    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataRow.set_Item(DataColumn column, Object value)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual) na C:\DTI\Transmissor\Transmissor\code\SincronizarTabelas\Recepcao\ReceberMetodosBasicos.cs:linha 204
+21/01/16 16:15 - ERRO : System.Data
+Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[]. -    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataRow.set_Item(DataColumn column, Object value)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual) na C:\DTI\Transmissor\Transmissor\code\SincronizarTabelas\Recepcao\ReceberMetodosBasicos.cs:linha 204
+21/01/16 16:15 - ERRO : System.Data
+Tipo de valor incompatível com tipo de colunaNão foi possível armazenar <> na coluna FOTO. O tipo esperado é Byte[]. -    em System.Data.DataColumn.set_Item(Int32 record, Object value)
+   em System.Data.DataRow.set_Item(DataColumn column, Object value)
+   em Transmissor.code.SincronizarTabelas.Recepcao.ReceberMetodosBasicos.Sincronismo_ProcessarArquivosRecebidos_Acao(List`1 clLista, String cNomeArquivoEnvio, Int16 nCodigoLojaAtual) na C:\DTI\Transmissor\Transmissor\code\SincronizarTabelas\Recepcao\ReceberMetodosBasicos.cs:linha 204
+21/01/16 16:16 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR
+21/01/16 17:13 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:13 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:14 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:14 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:15 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:15 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:15 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:16 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:16 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:17 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:17 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:18 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:18 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:51 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:54 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:54 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:55 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:55 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:56 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:56 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:57 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:57 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 17:57 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 18:03 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 18:04 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 18:04 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 18:04 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 18:05 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 18:05 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 18:06 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 18:38 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 19:10 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 11:14 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 11:14 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 11:15 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 11:15 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 11:16 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+21/01/16 11:16 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587

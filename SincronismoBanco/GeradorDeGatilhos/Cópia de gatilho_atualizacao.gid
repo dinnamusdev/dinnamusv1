@@ -1,0 +1,67 @@
+CREATE TRIGGER Gatilho_Atualizacao_?Tabela? on ?Tabela?
+for Update
+
+as
+
+SET   NOCOUNT ON
+BEGIN TRAN
+IF (SELECT count(*) from inserted)>0
+BEGIN
+	DECLARE @ValorChavePrimaria varchar(150)
+	DECLARE @NomeCampoChavePrimaria varchar(255)
+	DECLARE @sql_insert_Valores varchar(8000)
+	DECLARE @CodigoTabelaSincronismo int
+	DECLARE @sql varchar(8000), @coluna varchar(100),@tipocoluna varchar(20), @posicao int,@ValorIns varchar(100)
+
+	SET  @sql_insert_Valores=''	
+	SET @NomeCampoChavePrimaria='?ChavePrimaria?'
+
+	SELECT @CodigoTabelaSincronismo=Codigo from teste..Sincronismo_Tabelas where NomeTabela='?Tabela?'
+
+
+	
+	SELECT ?campos? into #tmp_inserted from inserted	
+	DECLARE lista cursor local for
+	SELECT column_name , data_type, ordinal_position from INFORMATION_SCHEMA.columns where table_name='?Tabela?'	
+	OPEN lista	
+	FETCH NEXT FROM lista into @coluna,@tipocoluna,@posicao
+
+	WHILE @@FETCH_STATUS=0
+	BEGIN	
+
+		
+		if @tipocoluna='varchar' or @tipocoluna='nvarchar' or @tipocoluna='datetime' or @tipocoluna='char'  or @tipocoluna='nchar' 
+		   set @ValorIns=' '''''''' + replace(cast(' + @coluna +' as varchar),char(39),'''') + '''''''' '
+		else
+		   set @ValorIns=' cast(' + @coluna +' as varchar) '
+		
+		if  @coluna = @NomeCampoChavePrimaria	
+		   set @ValorChavePrimaria= ' + '''+ @coluna  + '''+ ''='' + CASE WHEN cast(' + @coluna +' as varchar) IS NULL THEN ''NULL'' ELSE ' + @ValorIns + ' END'	
+		else	
+		   begin   
+
+		    if len(@sql_insert_Valores)>0
+
+		       set @sql_insert_Valores=@sql_insert_Valores + '+'+  ''',''' +  '+'
+
+	
+		    set @sql_insert_Valores=@sql_insert_Valores+  '  '''+ @coluna  + '''+ ''='' + CASE WHEN cast(' + @coluna +' as varchar) IS NULL THEN ''NULL'' ELSE ' +  @ValorIns + ' END'	
+ 		   end
+ 
+		
+	
+		FETCH NEXT FROM lista
+		INTO  @coluna,@tipocoluna,@posicao
+	
+	end
+	close lista
+	deallocate lista
+
+
+	set @sql ='insert teste..Sincronismo_TransacoesRealizadas(IdentificadorDeProcesso,CodigoTabela,ComandoSQL) (select 0,'+  CAST(@CodigoTabelaSincronismo AS VARCHAR) +', ''UPDATE ?Tabela? SET '' + ' + @sql_insert_Valores + ' + '' where '' '+ @ValorChavePrimaria +' InstrucaoSQL from #tmp_inserted)' 
+					
+	exec(@sql)
+
+	DROP TABLE #tmp_inserted	
+	COMMIT TRAN
+end

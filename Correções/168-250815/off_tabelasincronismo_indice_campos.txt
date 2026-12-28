@@ -1,0 +1,10 @@
+1$$IDX_cadproduto_PK_Codigo$$Codigo$$
+2$$IDX_cadproduto_NomeLoja$$Nome$$
+4$$IDX_itensgradeproduto_Codigo$$Codigo$$
+5$$IDX_itensgradeproduto_CodBarraint$$CodBarraint$$
+6$$IDX_itensgradeproduto_CodBarraForn$$CodBarraForn$$
+7$$IDX_itensgradeproduto_Referencia$$Referencia$$
+8$$IDX_Pagtoorc_Controlecx$$controlecx$$
+9$$IDX_Pagtoorc_Codigo$$codigo$$
+10$$IDX_Itensorc_codigo$$codigo$$
+11$$IDX_Parcorc_codigo$$codigo$$

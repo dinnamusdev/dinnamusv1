@@ -1,0 +1,39 @@
+1$$1$$Nome$$cadproduto$$nome$$texto$$textfield$$200$$$$$$$$
+2$$1$$Unidade$$cadproduto$$unidade$$texto$$textfield$$10$$$$$$$$
+3$$1$$Estoque Minimo$$cadproduto$$minimo$$numero$$textfield$$6$$$$$$$$
+4$$1$$Estoque Maximo$$cadproduto$$maximo$$numero$$textfield$$6$$$$$$$$
+5$$1$$Grupo$$cadproduto$$grupo$$numero$$dbcombo$$$$$$select codigo,descricao from grupo order by descricao  $$codigo$$descricao
+6$$1$$Subgrupo$$cadproduto$$subgrupo$$numero$$dbcombo$$$$$$select  sg.descricao + ' - (' + cast(sg.codigo as varchar) +')' nome , sg.codigo valor from grupo g , subgrupo sg where g.chaveunica=sg.codgrupo and g.codigo=<dep:grupo> order by g.descricao, sg.descricao$$valor$$nome
+7$$1$$Linha$$cadproduto$$linha$$numero$$dbcombo$$$$$$select codigo,descricao from linha order by descricao$$codigo$$descricao
+8$$1$$Fabricante$$cadproduto$$fabricante$$numero$$dbcombo$$$$$$select codigo,nome from fabricante order by nome$$codigo$$nome
+9$$1$$Cod Grade$$cadproduto$$codgrade$$numero$$dbcombo$$$$$$select codigo,descricao from grade order by descricao$$codigo$$descricao
+10$$1$$Situação Trib Pis$$cadproduto$$pis_cst$$numero$$dbcombo$$$$$$select id codigo, '('+ cast(id as varchar) +') - ' + descricao nome from NFE_pis_cst$$codigo$$nome
+11$$1$$Situação Trib Cofins$$cadproduto$$cofins_cst$$numero$$dbcombo$$$$$$select id codigo, '('+ cast(id as varchar)+') - ' + descricao nome from NFE_cofins_cst$$codigo$$nome
+12$$1$$Situação Trib IPI$$cadproduto$$SituacaoTributariaIPI$$numero$$dbcombo$$$$$$select codigo, '('+ codigo+') - ' + nome nome from NFE_PROD_SituacaoIPI$$codigo$$nome
+13$$1$$Percentual de IPI$$cadproduto$$Percentualipi$$numero$$textfield$$3$$$$$$$$
+14$$1$$Codigo Enq IPI$$cadproduto$$cEnq$$texto$$textfield$$3$$$$$$$$
+15$$1$$Percentual de Icms$$cadproduto$$Percentualdeicms$$numero$$textfield$$3$$$$$$$$
+16$$1$$Codigo NCM$$cadproduto$$Codigonbn$$texto$$textfield$$8$$$$$$$$
+17$$1$$Codigo CEST$$cadproduto$$cest$$texto$$textfield$$8$$$$$$$$
+18$$1$$Origem do produto$$cadproduto$$Origemdoproduto$$texto$$dbcombo$$$$$$select codigo,nome from NFE_Prod_OrigemProduto$$codigo$$nome
+20$$1$$Regime tributário$$cadproduto$$regimetributario$$numero$$dbcombo$$$$$$select * from NFE_PROD_RegimeTributacao where codigo in (select (case when isnull(regimetributario,0)=3 then 1 else isnull(regimetributario,0) end)  from lojas where codigo=<dep:loja>)$$codigo$$nome
+21$$1$$Situação Trib. ICMS$$cadproduto$$Fiscal_STFaturamento$$numero$$dbcombo$$$$$$select codigo,codigo+' - '+nome nome from NFE_PROD_SituacaoTributaria where CodigoRegimeTributario=<dep:regimetributario>$$codigo$$nome
+22$$1$$Grade$$cad$$grade$$booleano$$checkbox$$$$$$$$$$
+23$$1$$Desc. permitido de$$$$DescPermitidoDe$$data$$textfield$$$$99/99/9999$$$$$$
+24$$1$$Codigo Aliquota ICMS$$$$Codaliquota$$numero$$textfield$$4$$$$$$$$
+25$$1$$Loja$$$$loja$$numero$$dbcombo$$$$$$select codigo,nome from lojas order by nome$$codigo$$nome
+26$$1$$Cor$$$$cor$$booleano$$checkbox$$$$$$$$$$
+27$$1$$Fracionado$$$$francionado$$booleano$$checkbox$$$$$$$$$$
+28$$1$$Validade$$$$Validade$$numero$$textfield$$10$$$$$$$$
+29$$1$$Produto bloquado$$$$bloqueado$$booleano$$checkbox$$$$$$$$$$
+30$$1$$Localização$$$$Localizacao$$texto$$textfield$$20$$$$$$$$
+31$$1$$Controle de Lote$$$$lote$$booleano$$checkbox$$$$$$$$$$
+32$$1$$Bloquear venda estoque Negativo$$$$bloquearnegativo$$booleano$$checkbox$$$$$$$$$$
+33$$1$$Estoque Ideal$$$$EstoqueIdeal$$numero$$textfield$$6$$$$$$$$
+34$$1$$Margem de lucro$$$$margemdelucro$$numero$$textfield$$6$$$$$$$$
+35$$1$$Comissão adicional$$$$comissaoadicional$$numero$$textfield$$6$$$$$$$$
+36$$1$$Preco Custo$$$$ultimopreco$$numero$$textfield$$10$$$$$$$$
+37$$1$$Preco compra$$$$Precodecompra$$numero$$textfield$$10$$$$$$$$
+38$$1$$Utilizar desconto promocional$$$$PermitirDesconto$$booleano$$checkbox$$$$$$$$$$
+39$$1$$Perc Desconto permitido$$$$DescPermitido$$numero$$textfield$$10$$$$$$$$
+40$$1$$Desc Permitido até$$$$DescPermitidoA$$data$$textfield$$$$99/99/9999$$$$$$

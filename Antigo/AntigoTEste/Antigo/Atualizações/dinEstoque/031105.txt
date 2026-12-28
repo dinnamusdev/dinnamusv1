@@ -1,0 +1,17 @@
+Modulo;
+
+Cadastro de Produtos
+		Detalhes
+			Padronização dos valores dos campos
+				DataCadastro date()
+				%Margem de Lucro  (0)
+				%Comissão Adicional  (0)
+				Preço de Custo  (0)
+				Preço de Compra  (0)
+				Estoque Minimo  (0)
+				Estoque Maximo  (0)
+				Estoque Ideal (0)
+				
+				
+
+	

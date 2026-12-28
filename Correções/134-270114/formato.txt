@@ -1,0 +1,9 @@
+8.0
+7
+1       SQLCHAR       0       10      ";"                        1     codigo        Latin1_General_CI_AS
+2       SQLCHAR       0       5       ";"                        2     ex            Latin1_General_CI_AS
+3       SQLCHAR       0       5       ";"                        3     tabela        Latin1_General_CI_AS
+4       SQLCHAR       0       500     ";"                        4     descricao     Latin1_General_CI_AS
+5       SQLCHAR       0       10      ";"                        5     aliqNac       Latin1_General_CI_AS
+6       SQLCHAR       0       10      ";"                        6     aliqImp       Latin1_General_CI_AS
+7       SQLCHAR       0       20      "\r\n"                     7     versao        Latin1_General_CI_AS

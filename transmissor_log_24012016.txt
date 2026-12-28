@@ -1,0 +1,146 @@
+24/01/16 09:59 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 09:59 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 09:59 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:00 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:00 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:00 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:01 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:01 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:01 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:02 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:02 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:02 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:03 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:03 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:03 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:04 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:04 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:04 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:05 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:05 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:05 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+24/01/16 10:23 - ERRO : Já existe um DataReader aberto associado a este Command que deve ser fechado primeiro.
+24/01/16 10:23 - ERRO: Referência de objeto não definida para uma instância de um objeto. -    em Transmissor.EnvioAutomatico.VerificarMensagens() na C:\DTI\Transmissor\Transmissor\code\EnvioAutomatico.cs:linha 161
+24/01/16 10:23 - ERRO: Não é possível encontrar a tabela 0. -    em System.Data.DataTableCollection.get_Item(Int32 index)
+   em Transmissor.frmReceber.AtualizarGrid_Movimento_Pendente() na C:\DTI\Transmissor\Transmissor\frmReceber.cs:linha 69
+24/01/16 10:27 - INFO: INICIANDO TRANSMISSOR....
+24/01/16 10:28 - ERRO: Não foi possível iniciar Servidor de Recepção(POP) : 
+Server did not accept user credentials
+24/01/16 10:28 - INFO: INICIANDO O SERVIDOR (POP)
+24/01/16 10:28 - ERRO: Server did not accept user credentials
+24/01/16 10:28 - INFO: INICIANDO O SERVIDOR (SMTP)
+24/01/16 10:28 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+24/01/16 10:28 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+24/01/16 10:28 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+24/01/16 10:28 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+24/01/16 10:28 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+24/01/16 10:28 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+24/01/16 10:28 - ERRO: Server did not accept user credentials
+24/01/16 10:28 - ERRO: Server did not accept user credentials
+24/01/16 10:29 - ERRO: Server did not accept user credentials
+24/01/16 10:29 - ERRO: Server did not accept user credentials
+24/01/16 10:29 - ERRO: Server did not accept user credentials
+24/01/16 10:29 - ERRO: Server did not accept user credentials
+24/01/16 10:29 - ERRO: Server did not accept user credentials
+24/01/16 10:29 - ERRO: Server did not accept user credentials
+24/01/16 10:30 - ERRO: Server did not accept user credentials
+24/01/16 10:30 - ERRO: Server did not accept user credentials
+24/01/16 10:30 - ERRO: Server did not accept user credentials
+24/01/16 10:30 - ERRO: Server did not accept user credentials
+24/01/16 10:30 - ERRO: Server did not accept user credentials
+24/01/16 10:30 - ERRO: Server did not accept user credentials
+24/01/16 10:30 - ERRO: Server did not accept user credentials
+24/01/16 10:30 - ERRO: Server did not accept user credentials
+24/01/16 10:31 - ERRO: Server did not accept user credentials
+24/01/16 10:31 - ERRO: Server did not accept user credentials
+24/01/16 10:31 - ERRO: Server did not accept user credentials
+24/01/16 10:31 - ERRO: Server did not accept user credentials
+24/01/16 10:31 - ERRO: Server did not accept user credentials
+24/01/16 10:31 - ERRO: Server did not accept user credentials
+24/01/16 10:31 - ERRO: Server did not accept user credentials
+24/01/16 10:31 - ERRO: Server did not accept user credentials
+24/01/16 10:32 - ERRO: Server did not accept user credentials
+24/01/16 10:32 - ERRO: Server did not accept user credentials
+24/01/16 10:32 - ERRO: Server did not accept user credentials
+24/01/16 10:32 - ERRO: Server did not accept user credentials
+24/01/16 10:32 - ERRO: Server did not accept user credentials
+24/01/16 10:32 - ERRO: Server did not accept user credentials
+24/01/16 10:32 - ERRO: Server did not accept user credentials
+24/01/16 10:32 - ERRO: Server did not accept user credentials
+24/01/16 10:33 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+24/01/16 10:33 - ERRO: Server did not accept user credentials
+24/01/16 10:34 - ERRO: Server did not accept user credentials
+24/01/16 10:34 - ERRO: Server did not accept user credentials
+24/01/16 10:34 - ERRO: Server did not accept user credentials
+24/01/16 10:34 - ERRO: Server did not accept user credentials
+24/01/16 10:35 - ERRO: Server did not accept user credentials
+24/01/16 10:35 - ERRO: Server did not accept user credentials
+24/01/16 10:35 - ERRO: Server did not accept user credentials
+24/01/16 10:35 - ERRO: Server did not accept user credentials
+24/01/16 10:35 - ERRO: Server did not accept user credentials
+24/01/16 10:35 - ERRO: Server did not accept user credentials
+24/01/16 10:35 - ERRO: Server did not accept user credentials
+24/01/16 10:35 - ERRO: Server did not accept user credentials
+24/01/16 10:36 - ERRO: Server did not accept user credentials
+24/01/16 10:36 - ERRO: Server did not accept user credentials
+24/01/16 10:36 - ERRO: Server did not accept user credentials
+24/01/16 10:36 - ERRO: Server did not accept user credentials
+24/01/16 10:36 - ERRO: Server did not accept user credentials
+24/01/16 10:36 - ERRO: Server did not accept user credentials
+24/01/16 10:36 - ERRO: Server did not accept user credentials
+24/01/16 10:37 - ERRO: Server did not accept user credentials
+24/01/16 10:37 - ERRO: Server did not accept user credentials
+24/01/16 10:37 - ERRO: Server did not accept user credentials
+24/01/16 10:38 - ERRO: Server did not accept user credentials
+24/01/16 10:38 - ERRO: Server did not accept user credentials
+24/01/16 10:38 - ERRO: Server did not accept user credentials
+24/01/16 10:38 - ERRO: Server did not accept user credentials
+24/01/16 10:38 - ERRO: Server did not accept user credentials
+24/01/16 10:38 - ERRO: Server did not accept user credentials
+24/01/16 10:38 - ERRO: Server did not accept user credentials
+24/01/16 10:38 - ERRO: Server did not accept user credentials
+24/01/16 10:39 - ERRO: Server did not accept user credentials
+24/01/16 10:39 - ERRO: Server did not accept user credentials
+24/01/16 10:39 - ERRO: Server did not accept user credentials
+24/01/16 10:39 - ERRO: Server did not accept user credentials
+24/01/16 10:39 - ERRO: Server did not accept user credentials
+24/01/16 10:39 - ERRO: Server did not accept user credentials
+24/01/16 10:40 - ERRO: Server did not accept user credentials
+24/01/16 10:40 - ERRO: Server did not accept user credentials
+24/01/16 10:40 - ERRO: Server did not accept user credentials
+24/01/16 10:40 - ERRO: Server did not accept user credentials
+24/01/16 10:40 - ERRO: Server did not accept user credentials
+24/01/16 10:40 - ERRO: Server did not accept user credentials
+24/01/16 10:40 - ERRO: Server did not accept user credentials
+24/01/16 10:40 - ERRO: Server did not accept user credentials
+24/01/16 10:40 - ERRO: Server did not accept user credentials
+24/01/16 10:40 - ERRO: Server did not accept user credentials
+24/01/16 10:41 - ERRO: Server did not accept user credentials
+24/01/16 10:41 - ERRO: Server did not accept user credentials
+24/01/16 10:41 - ERRO: Server did not accept user credentials
+24/01/16 10:41 - ERRO: Server did not accept user credentials
+24/01/16 10:41 - ERRO: Server did not accept user credentials
+24/01/16 10:41 - ERRO: Server did not accept user credentials
+24/01/16 10:41 - ERRO: Server did not accept user credentials
+24/01/16 10:41 - ERRO: Server did not accept user credentials
+24/01/16 10:41 - ERRO: Server did not accept user credentials
+24/01/16 10:42 - ERRO: Server did not accept user credentials
+24/01/16 10:42 - ERRO: Server did not accept user credentials
+24/01/16 10:42 - ERRO: Server did not accept user credentials
+24/01/16 10:42 - ERRO: Server did not accept user credentials
+24/01/16 10:42 - ERRO: Server did not accept user credentials
+24/01/16 10:42 - ERRO: Server did not accept user credentials
+24/01/16 10:42 - ERRO: Server did not accept user credentials
+24/01/16 10:42 - ERRO: Server did not accept user credentials
+24/01/16 10:42 - ERRO: Server did not accept user credentials
+24/01/16 10:43 - ERRO: Server did not accept user credentials
+24/01/16 10:43 - ERRO: Server did not accept user credentials
+24/01/16 10:43 - ERRO: Server did not accept user credentials
+24/01/16 10:43 - ERRO: Server did not accept user credentials
+24/01/16 10:43 - ERRO: Server did not accept user credentials
+24/01/16 10:43 - ERRO: Server did not accept user credentials
+24/01/16 10:43 - ERRO: Server did not accept user credentials
+24/01/16 10:43 - ERRO: Server did not accept user credentials
+24/01/16 10:43 - INFO: TRANSMISSOR ENCERRADO PELO OPERADOR

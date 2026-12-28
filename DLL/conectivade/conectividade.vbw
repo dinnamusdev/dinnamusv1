@@ -1,0 +1,10 @@
+smtp = 88, 116, 575, 416, C
+frmTransferindo = 22, 29, 399, 329, C, 110, 145, 597, 445, C
+frmEnviarEmail = 175, 175, 971, 641, Z, 88, 116, 575, 416, C
+Module1 = 0, 0, 487, 300, C
+frmReceberEmail = 44, 58, 454, 544, C, 22, 29, 432, 515, C
+APIs = 110, 145, 630, 631, C
+CSHFileOp = 0, 0, 0, 0, C
+CGZipFiles = 44, 58, 564, 544, C
+ZIPModule = 66, 87, 586, 573, C
+CGUnzipFiles = 0, 0, 0, 0, C

@@ -1,0 +1,1 @@
+70$$10$$select *  from NFE_PROD_ICMS_SN_102  where CodigoNFEProduto=:CodigoNFEProduto and csosn='500'$$ICMSSN500$$det$$CodigoNFEProduto$$2016-08-24 12:42:09

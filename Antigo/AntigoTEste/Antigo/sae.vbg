@@ -1,0 +1,8 @@
+VBGROUP 5.0
+Project=sae.vbp
+Project=Estoque\DinEstoque.vbp
+Project=Financeiro\DinFinanceiro.vbp
+Project=Vendas\DinVendas.vbp
+Project=Cadastro\DinCadastro.vbp
+StartupProject=CheckOut\DinCheckOut.vbp
+Project=CheckOut_OFF\DinCheckOut.vbp

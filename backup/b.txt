@@ -1,0 +1,73 @@
+ORÇAMENTO
+Codigo 13211  Vendedor VENDA NAO COMISSIONADA
+Data  17/08/2007 18:45:39
+------------------------------------------------
+Descricao        QT    Preco     Desc      Total
+------------------------------------------------
+PEDRA XADREZ XALINGO
+7890000060721      1    68,00     6,80     61,00
+MEIA UMBRO INVIS.U1251 BCA 39-43
+7890000044752      1     8,75     1,75      7,00
+LUVA FOCO MKS
+7890000064262      1    98,00     9,80     88,00
+------------------------------------------------
+          Desc Itens Vend                  18,35
+         Total Itens Vend                 156,00
+------------------------------------------------
+           Desconto                         0,00
+           Valor Liq.                     156,00
+------------------------------------------------
+FORMAS DE PAGTO
+       1.1  Avista                        156,00
+------------------------------------------------
+Caixa: 1 - CAIXA
+Operador: VENDA NAO COMISSIONADA
+Dinnamus Tecnologia ( Exija seu CUPOM FISCAL )
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

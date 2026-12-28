@@ -1,0 +1,17 @@
+DTI Informatica
+DinnamuS 1.0
+
+BLV 29/03/06
+
+Correções dos modulos:
+	1.Estoque 
+		1.1 Cadastro de Produtos
+			Inclusao do botao "Ref.Adicionais" e da busca pelas "Ref.Adicionais"
+			Inclusão do Modulo de Cadastro de Referencias Adicionais	
+		   
+
+PROCEDIMENTO DE ATUALIZAÇÃO
+
+
+1º)  Executar SCRIPT.SQL
+2º)  Copiar os executaveis dinEstoque.exe

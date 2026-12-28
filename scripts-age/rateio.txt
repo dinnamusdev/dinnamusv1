@@ -1,0 +1,265 @@
+
+
+--- ajuste da base
+
+/*
+
+if(select count(*) from INFORMATION_SCHEMA.COLUMNS 
+	where lower(column_name)='rateio' and 
+	lower(table_name)='filial')=0 
+begin	
+	alter table filial add rateio bit null
+end
+
+if(select count(*) from INFORMATION_SCHEMA.COLUMNS 
+	where lower(column_name)='preferencialmente' and 
+	lower(table_name)='filial')=0 
+begin	
+	alter table filial add preferencialmente bit null
+end
+
+
+
+update filial set rateio=1
+update filial set preferencialmente = 1 where codigofilial in  (select max(codigofilial) from filial)
+
+select * from filial
+
+*/
+
+-- script rateio
+
+alter procedure RateioItens
+ @codigoVenda as bigint
+ as 
+
+
+if(select count(*) from tempdb..sysobjects  where lower(name) like '#rateio%')>0 
+begin	
+	
+	drop table #rateio
+end
+
+CREATE TABLE #rateio(idunico INT, quantidade bigint not null, codigofilial int not null)
+
+declare @filialNaoPreferencial as int 
+declare @filialPreferencial as int
+declare @codprod as bigint
+declare @quantidade as bigint
+declare @estoque as money
+declare @rateio_estoque_item as int
+declare @idunico as bigint
+declare @usarPreferencial as bit
+select @filialPreferencial=codigofilial from filial where isnull(preferencialmente,0)=1 and isnull(rateio,0)=1
+
+select @filialNaoPreferencial=codigofilial from filial where isnull(preferencialmente,0)=0 and isnull(rateio,0)=1
+
+
+declare lista cursor for
+select i.codprod, e.estoque 
+from dadosorc d , itensorc i, estoquefilial e
+where d.codigo=i.codigo	and d.codigo=@codigoVenda and e.codigoproduto=i.codprod
+and e.codigofilial=@filialPreferencial 
+group by i.codprod,e.estoque
+
+
+open lista
+
+while 1=1
+begin
+	fetch next from lista
+	into @codprod,@estoque
+	
+	if @@fetch_status<>0
+		break	
+
+	set @rateio_estoque_item =0
+
+	declare lista_itensorc cursor for
+	select idunico,quantidade from itensorc where codigo=@codigoVenda and codprod=@codprod
+	
+	open lista_itensorc
+
+	while 1=1
+	begin
+
+		fetch next from lista_itensorc
+		INTO @idunico,@quantidade
+
+		if @@fetch_status <>0
+			break
+
+		
+		if @quantidade > 0 
+		begin
+		
+
+			if @quantidade > @estoque 
+			begin		   
+			    set @rateio_estoque_item = @estoque	
+			    	 
+			    insert into #rateio(idunico,quantidade,codigofilial) values (@idunico,@quantidade - @estoque,@filialNaoPreferencial)	
+			end
+			else
+			begin
+	
+			   set @rateio_estoque_item = @quantidade		
+			    
+			end
+	
+			   
+			set @estoque = @estoque - @rateio_estoque_item
+			if @rateio_estoque_item>0
+			begin
+			  insert into #rateio(idunico,quantidade,codigofilial) values (@idunico,@rateio_estoque_item,@filialPreferencial)	
+			end
+			
+		end
+	end
+	close lista_itensorc
+	deallocate lista_itensorc
+
+
+end
+
+close lista
+deallocate lista
+
+select * from #rateio
+
+ 
+
+--- caso não seja necessario rateio encerra
+if (select count(*) from #rateio where codigofilial not in (select codigofilial from filial where preferencialmente=1 and rateio=1 ) )=0
+begin
+	print 'não é necesario realizar rateio'
+	return
+end
+
+
+
+----- criar dadosorc
+
+delete from dadosorc where codigovenda=@codigovenda
+
+declare @filial as int
+declare @data as datetime
+declare @loja as int
+declare @novo_dadosorc_codigo as bigint
+declare @novo_itensorc_idunico as bigint
+declare @novo_pagtoorc_codigo as bigint
+declare @idunico_rateio as bigint
+declare @estoque_rateio as money
+declare @valor_pagtoorc as money
+
+
+declare lista_rateio_por_filial cursor for 
+select distinct codigofilial from #rateio
+
+open lista_rateio_por_filial
+
+while 1=1 
+begin
+	
+	fetch next from lista_rateio_por_filial
+	into @filial 
+	
+	if @@fetch_status<>0
+	begin
+		break
+	end
+
+	print @filial
+
+	select @loja=codigoloja from filial where codigofilial=@filial
+	
+	exec GerarCodigoTabela 'dadosorc',@loja,@novo_dadosorc_codigo   output
+	
+	insert into dadosorc (  codigo, [codigocotacao], [codigoorcamento], [codigovenda], [codmov], [nomemov], [tipomov], data, [valor], [feito], [codvendedor], [vendedor], [codoperador], [operador], [cliente], [hora], [codcliente], [desconto], [percdesc], [totalbruto], [innomeorc],  [recebido], [cupomfiscal], [ENTREGA], loja, [INICIOCUPOM], [liberado], [codcaixa], [ObjetoCaixa], [ControleCx], [Filial], [VendaCondicional], [obs], [Gaveta], [COO], [caucao], [CodigoGerenteManteveReserva], [SetorEntrega_Resp], [SetorEntrega_Conf], [SetorEntrega_Entregador], [SetorEntrega_DataHoraEntrega], [ImpressoCotacao], [ImpressoVenda], [faturada], [marcarfaturada], [codigodocfaturado], [TotalProdutos], [TotalNota], [ValorIcms], [BaseCalcValorIcms], [ValorIcmsSubst], [BaseCalcValorIcmsSubst], [frete], [seguro], [outrasdesp], [valoripi], [nota_nome], [nota_endereco], [nota_bairro], [nota_cidade], [nota_uf], [nota_cep], [nota_dadosadicionais], [nota_dataentrega], [nota_dataemissao], [nota_numero], [nota_CFOP], [FRACAO], [ultimamodificacao], [TotaNotal], [Entrega_nome], [Entrega_cpf], [Entrega_rg], [Entrega_Endereco], [Entrega_bairro], [Entrega_cep], [Entrega_fone], [Entrega_cidade], [Entrega_uf], [valortotalnotafiscal], [dinheiro], [troco], [pontuacaovenda], [pontuacaoatual], [pontuacaoresgate], [codigocartaofidelidade], [numerocomanda], [pdv], [EstoqueOK], [codigorevenda], [codigoprocessamento], [acrescimo], [acrescimopercentual] ,  [descatacado] )
+	SELECT @novo_dadosorc_codigo  codigo, [codigocotacao], [codigoorcamento], @codigovenda [codigovenda], [codmov], [nomemov], [tipomov], data, [valor], [feito], [codvendedor], [vendedor], [codoperador], [operador], [cliente], [hora], [codcliente], [desconto], [percdesc], [totalbruto], [innomeorc], 'G' [recebido], [cupomfiscal], [ENTREGA], @loja loja, [INICIOCUPOM], [liberado], [codcaixa], [ObjetoCaixa], [ControleCx],@filial [Filial], [VendaCondicional], [obs], [Gaveta], [COO], [caucao], [CodigoGerenteManteveReserva], [SetorEntrega_Resp], [SetorEntrega_Conf], [SetorEntrega_Entregador], [SetorEntrega_DataHoraEntrega], [ImpressoCotacao], [ImpressoVenda], [faturada], [marcarfaturada], [codigodocfaturado], [TotalProdutos], [TotalNota], [ValorIcms], [BaseCalcValorIcms], [ValorIcmsSubst], [BaseCalcValorIcmsSubst], [frete], [seguro], [outrasdesp], [valoripi], [nota_nome], [nota_endereco], [nota_bairro], [nota_cidade], [nota_uf], [nota_cep], [nota_dadosadicionais], [nota_dataentrega], [nota_dataemissao], [nota_numero], [nota_CFOP], [FRACAO], [ultimamodificacao], [TotaNotal], [Entrega_nome], [Entrega_cpf], [Entrega_rg], [Entrega_Endereco], [Entrega_bairro], [Entrega_cep], [Entrega_fone], [Entrega_cidade], [Entrega_uf], [valortotalnotafiscal], [dinheiro], [troco], [pontuacaovenda], [pontuacaoatual], [pontuacaoresgate], [codigocartaofidelidade], [numerocomanda], [pdv], [EstoqueOK], [codigorevenda], [codigoprocessamento], [acrescimo], [acrescimopercentual],  [descatacado] FROM [dadosorc] where codigo=@codigoVenda
+	
+	declare lista_rateio cursor for
+	select i.idunico,r.quantidade
+		from itensorc i, #rateio r 
+		where i.codigo=@codigoVenda and i.idunico=r.idunico and r.codigofilial=@filial
+
+	open lista_rateio
+	
+	while 1=1
+	begin
+		fetch next from lista_rateio
+		into @idunico_rateio,@estoque_rateio
+
+		if @@fetch_status<>0
+		begin
+			break
+		end
+			
+		exec GerarCodigoTabela 'itensorc',@loja,@novo_itensorc_idunico   output
+		
+
+		insert into itensorc( [idunico],  [codigo], [codprod], [descricao], [codmov], [nomemov], [tipomov], [data],  [quantidade], [preco],  [total], [codcor], [codtam], [ref], [descp], [descv], [tipodesc], [precooriginal], [nomecor], [icms], [unidade], [loja], [vendedor], [nomevendedor], [docgerado], [st], [aliquota], [codaliquota], [descrateio], [IMPRESSO], [LIQUIDO], [CUSTO], [nome_impresso], [tabela], [permitidodesconto], [custo_av], [custo_ap], [lucro_av], [lucro_ap], [perc_desc_autorizado], [comissao], [Condicional_Marcado_Exclusao], [EstoqueOK], [ComissaoVendedor], [DataComissao], [idLote], [DescontoLiberado], [SEQ], [PercIPI], [ValorIPI], [SituacaoTributariaDesc], [ValorIcms], [BaseCalcValorIcms], [ValorIcmsSubst], [BaseCalcValorIcmsSubst], [ultimamodificacao], [valortotalnotafiscal], [dadosencomenda], [previsaoentrega], [dataconclusaoservico], [dataEntrega], [obsentrega], [situacaoencomenda], [obsconclusao], [encomenda_encerrada], [encomenda_dataencerrada], [em_execucao_encomenda], [data_inicio_execucao], [FRACIONADO], [situacao_def_consig], [codigo_recebimento_revenda], [codigo_processamento_revenda], [codigorevenda], [codigoprocessamento], [ncm], [codvendedor], [sequenciaoriginal], [codigooriginal], [naosinc], [qtconf], [precoatacadoitem], [descatacadoitem])
+		SELECT @novo_itensorc_idunico [idunico], @novo_dadosorc_codigo  [codigo], [codprod], [descricao], [codmov], [nomemov], [tipomov], [data], @estoque_rateio [quantidade], [preco],  
+				round(@estoque_rateio * preco ,2) -  round((quantidade*preco) * (case when liquido=total then 0 else liquido end)/(case when (quantidade*preco)=0 then 1 else (quantidade*preco) end),2)  [total], 
+				[codcor], [codtam], [ref], 
+				 (case when liquido=total then 0 else liquido end)/(case when (quantidade*preco)=0 then 1 else (quantidade*preco) end) [descp], 
+				round((quantidade*preco) *  (case when liquido=total then 0 else liquido end)/(case when (quantidade*preco)=0 then 1 else (quantidade*preco) end),2) [descv], 
+				[tipodesc], [precooriginal], [nomecor], [icms], [unidade], [loja], [vendedor], [nomevendedor], [docgerado], [st], [aliquota], [codaliquota], [descrateio], [IMPRESSO], [LIQUIDO], [CUSTO], [nome_impresso], [tabela], [permitidodesconto], [custo_av], [custo_ap], [lucro_av], [lucro_ap], [perc_desc_autorizado], [comissao], [Condicional_Marcado_Exclusao], [EstoqueOK], [ComissaoVendedor], [DataComissao], [idLote], [DescontoLiberado], [SEQ], [PercIPI], [ValorIPI], [SituacaoTributariaDesc], [ValorIcms], [BaseCalcValorIcms], [ValorIcmsSubst], [BaseCalcValorIcmsSubst], [ultimamodificacao], [valortotalnotafiscal], [dadosencomenda], [previsaoentrega], [dataconclusaoservico], [dataEntrega], [obsentrega], [situacaoencomenda], [obsconclusao], [encomenda_encerrada], [encomenda_dataencerrada], [em_execucao_encomenda], [data_inicio_execucao], [FRACIONADO], [situacao_def_consig], [codigo_recebimento_revenda], [codigo_processamento_revenda], [codigorevenda], [codigoprocessamento], [ncm], [codvendedor], [sequenciaoriginal], [codigooriginal], [naosinc], [qtconf], [precoatacadoitem], [descatacadoitem] FROM [itensorc] where idunico=@idunico_rateio
+
+	end
+	close lista_rateio
+	deallocate lista_rateio
+
+	select @valor_pagtoorc =sum(total) from itensorc where codigo=@novo_dadosorc_codigo
+		
+	exec GerarCodigoTabela 'pagtoorc',@loja,@novo_pagtoorc_codigo  output
+	 
+	insert into pagtoorc (idunico,codigo,codforma,forma,grupoforma,destino,loja,idforma,parcelas,geradorparcelas,valor) values
+	(@novo_pagtoorc_codigo,@novo_dadosorc_codigo,'1','1.1','.DINHEIRO','Caixa',@loja,'1',1,'S',@valor_pagtoorc)
+
+	
+	
+	
+
+end
+close lista_rateio_por_filial
+deallocate lista_rateio_por_filial
+
+--- processar estoque na filial
+declare @codigo_venda_filial as bigint
+ 
+ 
+select @codigo_venda_filial=codigo 
+	from dadosorc 
+	where codigovenda=@codigovenda and filial=@filialPreferencial
+ 
+
+if  isnull(@codigo_venda_filial,0)>0
+begin
+	declare @dadosmoviestoque_codigo bigint 	
+	
+	exec GerarDadosMoviEstoque 1 ,@codigo_venda_filial,@filialPreferencial,@dadosmoviestoque_codigo output
+	
+	declare lista_items cursor for
+	select codprod,quantidade from itensorc where codigo=@codigo_venda_filial
+
+	open lista_items
+
+	while 1=1
+	begin
+		fetch next from lista_items
+		into @codprod,@quantidade
+		if @@fetch_status<>0
+		begin
+			break
+		end
+
+		exec GerarItensMovEstoque @codprod, @quantidade,@dadosmoviestoque_codigo
+
+		exec MovimentarEstoque @codprod,@filialPreferencial,@quantidade,'S'
+	end
+	close lista_items
+	deallocate lista_items
+	
+
+end

@@ -1,0 +1,2 @@
+10/10/15 10:59 - ERRO : Não foi possível localizar o arquivo 'C:\DTI\Transmissor\Transmissor\bin\Release\cnxdinnamus.cnx'.
+10/10/15 10:59 - ERRO : A propriedade ConnectionString não foi inicializada.

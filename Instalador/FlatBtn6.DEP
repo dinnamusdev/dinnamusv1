@@ -1,0 +1,19 @@
+[Version]
+Version=3.3.0.0
+
+[FlatBtn6.ocx <0009>]
+Dest=$(WinSysPath)
+Date=18/01/99
+Time=21:17
+Version=3.3.0.0
+CABFilename=FlatBtn6.CAB
+CABDefaultURL=http://freespace.virgin.net/steve.robbins/devpower/flatbttn/FlatBtn6.CAB
+CABINFFile=FlatBtn6.INF
+Uses1=MSVBVM60.DLL
+Uses2=OLEAUT32.DLL
+Uses3=olepro32.dll
+Uses4=asycfilt.dll
+Uses5=stdole2.tlb
+Uses6=COMCAT.DLL
+Uses7=DEVPOWER.HLP
+Uses8=msstkprp.dll

@@ -1,0 +1,4 @@
+ParRelatorios
+Saldocaixa
+Auditoria
+NotaEmEdicao

@@ -1,0 +1,9 @@
+Line 14: Class MSComDlg.CommonDialog of control dlgCommonDialog was not a loaded control class.
+Line 21: Class MSComctlLib.StatusBar of control sbStatusBar was not a loaded control class.
+Line 17: The property name _ExtentX in dlgCommonDialog is invalid.
+Line 18: The property name _ExtentY in dlgCommonDialog is invalid.
+Line 19: The property name _Version in dlgCommonDialog is invalid.
+Line 28: The property name _ExtentX in sbStatusBar is invalid.
+Line 29: The property name _ExtentY in sbStatusBar is invalid.
+Line 30: The property name _Version in sbStatusBar is invalid.
+Line 49: The property name Panels in sbStatusBar is invalid.

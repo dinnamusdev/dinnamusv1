@@ -1,0 +1,37 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: teste2 - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\DOCUME~1\Julius\CONFIG~1\Temp\RSP2E.tmp" with contents
+[
+/nologo /MLd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_MBCS" /FR"Output/" /Fo"Output/" /Fd"Output/" /FD /GZ /c 
+"C:\ECF\Connect\P\Distribuição\Kit Versão 1.01\Connect P\Exemplos\Visual C\exemplo.cpp"
+]
+Creating command line "cl.exe @C:\DOCUME~1\Julius\CONFIG~1\Temp\RSP2E.tmp" 
+Creating temporary file "C:\DOCUME~1\Julius\CONFIG~1\Temp\RSP2F.tmp" with contents
+[
+kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /nologo /subsystem:windows /incremental:yes /pdb:"Output/Visual C.pdb" /debug /machine:I386 /out:"Visual C.exe" /pdbtype:sept 
+".\Output\exemplo.obj"
+".\Output\exemplo.res"
+"..\..\ConnectP.lib"
+]
+Creating command line "link.exe @C:\DOCUME~1\Julius\CONFIG~1\Temp\RSP2F.tmp"
+<h3>Output Window</h3>
+Compiling...
+exemplo.cpp
+Linking...
+Creating command line "bscmake.exe /nologo /o"Output/Visual C.bsc"  ".\Output\exemplo.sbr""
+Creating browse info file...
+<h3>Output Window</h3>
+
+
+
+<h3>Results</h3>
+Visual C.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

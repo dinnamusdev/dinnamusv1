@@ -1,0 +1,78 @@
+33$$10$$SELECT 	(case when (SELECT  COUNT(*) FROM NFE_PROD P INNER JOIN NFE_CFOP C ON C.CODIGO=P.CFOP where p.codigonfe=ide.codigonfe AND C.nome like 'DEVOLU%' )=0 then '1' else '4' end ) finNFE,
+IDE.uffatorgerador uf,left(IDE.numeronotasistema,8) NumeroNotaApp,
+IDE.serie,IDE.NumeroNotaFiscal NumeroNota,IDE.emissao,IDE.DataSaida,IDE.HoraSaida,IDE.TipoOperacao,IDE.MunicipioFatorGerador, 
+IDE.TipoImpressoDanfe, IDE.TipoEmissaoNFE, IDE.DigitoVerificador,IDE.TipoAmbiente,IDE.ProcessoEmissao,IDE.versaoprocessoemissao 
+verProcEmissao,IDE.FinalidadeEmissao ,IDE.infCPL,IDE.NaturezaOperacao,IDE.idPagamento,IDE.UFEmbarq,IDE.xLocEmbarq,
+(CASE WHEN DEST.PAIS <> '1058' THEN '3' ELSE ( CASE WHEN RTRIM(IDE.uffatorgerador) = RTRIM(UF.CODIGO) THEN '1' ELSE '2' END ) END) IDDEST 
+FROM NFE_IDE IDE 
+	INNER JOIN NFE_DEST DEST ON IDE.CODIGONFE=DEST.CODIGONFE 
+	INNER JOIN CEP_UF UF ON UF.NOME=DEST.UF 
+where IDE.CodigoNFe=:CodigoNFe$$ide$$$$$$2013-08-02 19:19:59
+34$$10$$SELECT     emit.CNPJ, emit.RazaoSocial, emit.NomeFantasia, emit.IE, emit.IEST, emit.IM, emit.CNAE, emit.RegimeTributario, emit.Endereco, emit.Numero, 
+                      emit.Complemento, emit.Bairro, emit.CEP, emit.CodigoPais, emit.CodigoMunicipio, emit.Fone, emit.UF, NFE_Pais.Nome AS nomepais, 
+                      CEP_MUNICIPIO.MUNICIPIO AS NOMEMUNICIPIO
+FROM         NFE_Emit emit INNER JOIN
+                      NFE_Pais ON emit.CodigoPais = NFE_Pais.Codigo INNER JOIN
+                      CEP_MUNICIPIO ON emit.CodigoMunicipio = CEP_MUNICIPIO.CODIGO
+where emit.codigoNFE=:codigoNFe$$emit$$$$$$2011-03-02 11:22:13
+35$$10$$SELECT case when dest.tipodocID ='CNPJ' then dest.identificacao else '' end  CNPJ,
+case when dest.tipodocID ='CPF'  then dest.identificacao else '' end CPF,
+case when dest.tipodocID ='PASS' then dest.identificacao else '' end  idEstrangeiro,
+ dest.ISuframa, dest.email,dest.RazaoSocial, dest.NomeFantasia,
+(case when dest.tipodocID ='CNPJ' THEN (case when isnull(dest.isentoicms,0)=1  THEN '' ELSE dest.IE END) ELSE '' END) IE,
+(case when dest.tipodocID ='CNPJ' THEN (case when isnull(dest.isentoicms,0)=1  THEN '2' ELSE '1' END) ELSE '9' END) indIEDest,
+dest.IEST, dest.IM, dest.CNAE, dest.logradouro Endereco, dest.Numero, 
+dest.Complemento, dest.Bairro, dest.CEP, dest.pais CodigoPais, 
+dest.municipio CodigoMunicipio, dest.Fone, dest.UF, NFE_Pais.Nome AS nomepais,
+CEP_MUNICIPIO.MUNICIPIO AS NOMEMUNICIPIO 
+	FROM NFE_dest dest 
+		INNER JOIN NFE_Pais ON dest.Pais = NFE_Pais.Codigo 
+		INNER JOIN CEP_MUNICIPIO ON dest.Municipio = CEP_MUNICIPIO.CODIGO 
+	where dest.codigoNFE=:codigoNFE$$dest$$$$$$2014-01-27 16:02:52
+36$$10$$select
+CodigoNFEProduto, item,CodigoProduto, ncm,EAN, Nome, EXTtIPI, CFOP, UnComercial, QtdComercial, ValorUnitComercial, Total, UnTributaval, QtdTributaval,ValorUnitTributario,desconto
+from nfe_prod where CodigoNFE=:CodigoNFE$$det$$$$$$2012-05-31 18:37:02
+37$$10$$SELECT     ChaveDeAcesso, VersaoDoLayOut
+FROM         Nfe_IDE
+where codigoNFE=:CodigoNFE$$infNFe$$$$$$2011-03-02 14:47:31
+38$$10$$select *, '00' CST from NFE_PROD_ICMS_00 where CodigoNFEProduto=:CodigoNFEProduto$$ICMS00$$det$$CodigoNFEProduto$$2011-04-28 16:10:29
+39$$10$$select * from NFE_IDE_TOTAIS WHERE CODIGONFE=:CodigoNFE$$total$$$$$$2011-03-18 12:41:39
+40$$10$$select SignatureValue,SignatureValue  from NFE_IDE  WHERE CODIGONFE=:CodigoNFE$$Signature$$$$$$2011-03-22 12:25:29
+41$$10$$select *, '10' CST from NFE_PROD_ICMS_10 where CodigoNFEProduto=:CodigoNFEProduto$$ICMS10$$det$$CodigoNFEProduto$$2011-04-28 16:11:15
+42$$10$$select *, '20' CST from NFE_PROD_ICMS_20 where CodigoNFEProduto=:CodigoNFEProduto$$ICMS20$$det$$CodigoNFEProduto$$2011-04-28 16:11:18
+43$$10$$select *, '30' CST from NFE_PROD_ICMS_30 where CodigoNFEProduto=:CodigoNFEProduto$$ICMS30$$det$$CodigoNFEProduto$$2011-04-28 16:11:21
+44$$10$$select *  from NFE_PROD_ICMS_40_41_50 where CodigoNFEProduto=:CodigoNFEProduto$$ICMS40$$det$$CodigoNFEProduto$$2011-04-28 16:11:07
+45$$10$$select *, '51' CST from NFE_PROD_ICMS_51 where CodigoNFEProduto=:CodigoNFEProduto$$ICMS51$$det$$CodigoNFEProduto$$2011-04-28 16:11:23
+46$$10$$select *, '60' CST from NFE_PROD_ICMS_60  where CodigoNFEProduto=:CodigoNFEProduto$$ICMS60$$det$$CodigoNFEProduto$$2011-04-28 16:11:25
+47$$10$$select *, '70' CST from NFE_PROD_ICMS_70  where CodigoNFEProduto=:CodigoNFEProduto$$ICMS70$$det$$CodigoNFEProduto$$2011-04-28 16:11:27
+48$$10$$select *, '90' CST from NFE_PROD_ICMS_90  where CodigoNFEProduto=:CodigoNFEProduto$$ICMS90$$det$$CodigoNFEProduto$$2011-04-28 16:11:28
+49$$10$$SELECT nt.ModalidadeFrete
+from nfe_transp nt	
+where nt.codigoNFE=:codigoNFE$$transp$$$$$$2011-05-11 15:30:20
+50$$10$$SELECT
+	case when f.tipo ='J' then f.cpf else '' end  CNPJ,
+	case when f.tipo ='F'  then f.cpf else '' end CPF, 
+	f.nome,
+	(case when f.tipo ='J' THEN (case when isnull(f.isentoicms,0)=1  THEN 'ISENTO' ELSE f.rg END) ELSE '' END) IE,
+	f.endereco,
+	f.cidade,
+	f.uf
+
+from fornecedores f
+	inner join nfe_transp nt
+		on nt.CodigoTransp=f.codigo
+where nt.codigoNFE=:codigoNFE and transportadora=1$$transporta$$$$$$2011-05-11 15:38:43
+51$$10$$SELECT * FROM NFE_VOL
+WHERE CODIGONFE=:CODIGONFE$$vol$$$$$$2011-05-11 15:50:59
+52$$10$$select *, '101' CSOSN   from NFE_PROD_ICMS_SN_101  where CodigoNFEProduto=:CodigoNFEProduto$$ICMSSN101$$det$$CodigoNFEProduto$$2011-05-17 10:18:23
+53$$10$$select *  from NFE_PROD_ICMS_SN_102  where CodigoNFEProduto=:CodigoNFEProduto$$ICMSSN102$$det$$CodigoNFEProduto$$2011-05-16 14:24:33
+54$$10$$SELECT infCPL
+FROM NFE_IDE 
+where CodigoNFe=:CodigoNFe$$infAdic$$$$$$2011-05-17 11:09:13
+55$$10$$select * from Nfe_prod_ipi where CodigoNFEProduto=:CodigoNFEProduto and cst in ('00','49','50','99')$$IPI$$det$$CodigoNFEProduto$$2011-05-30 04:17:01
+56$$10$$SELECT UFEmbarq,xLocEmbarq
+FROM NFE_IDE 
+where CodigoNFe=:CodigoNFe$$exporta$$$$$$2013-05-08 10:30:30
+57$$10$$select *, '900' CSOSN   from NFE_PROD_ICMS_SN_900  where CodigoNFEProduto=:CodigoNFEProduto$$ICMSSN900$$det$$CodigoNFEProduto$$2014-11-28 08:08:29
+58$$10$$select vTotTrib from nfe_prod where  CodigoNFEProduto=:CodigoNFEProduto$$imposto$$det$$CodigoNFEProduto$$2014-11-28 08:08:29
+59$$10$$select * from NFE_DOC_FISCAL_REF where codigonfe=:codigonfe$$NFref$$$$$$2014-11-28 08:08:29

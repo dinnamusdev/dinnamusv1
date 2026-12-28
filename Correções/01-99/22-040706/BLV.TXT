@@ -1,0 +1,11 @@
+
+Venda Condicional
+
+	Modulo de Vendas
+		Orçamento( Inclusão da Funçao Venda Condicional)
+
+	Modulo de Cadastro
+		Formas de Pagamento (Inclusão do destino ***CONDICIONAL***)
+
+
+	Atualizar DinVendas.exe, DinCadastro.exe

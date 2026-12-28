@@ -1,0 +1,51 @@
+CREATE TRIGGER  Gatilho_Exclusao_?Tabela? on ?Tabela?
+for delete as
+
+SET   NOCOUNT ON
+IF (select count(*) from master..sysdatabases where name='?Repositorio?')>0
+BEGIN
+IF (SELECT count(*) from deleted)>0
+BEGIN
+	DECLARE @ValorChavePrimaria varchar(150)
+	DECLARE @NomeCampoChavePrimaria varchar(255)
+	DECLARE @sql_insert_Valores varchar(4000)
+	DECLARE @CodigoTabelaSincronismo int
+	DECLARE @sql varchar(8000), @coluna varchar(100),@tipocoluna varchar(20), @posicao int,@ValorIns varchar(100)
+
+	SET  @sql_insert_Valores=''	
+	SET @NomeCampoChavePrimaria='?ChavePrimaria?'
+
+	SELECT @CodigoTabelaSincronismo=Codigo from ?Repositorio?..Sincronismo_Tabelas where NomeTabela='?Tabela?'
+
+
+	
+	SELECT ?ChavePrimaria? into #tmp_deleted from deleted
+	DECLARE lista cursor local for
+	SELECT column_name , data_type, ordinal_position from INFORMATION_SCHEMA.columns where table_name='?Tabela?' and column_name=@NomeCampoChavePrimaria	
+	OPEN lista	
+	FETCH NEXT FROM lista into @coluna,@tipocoluna,@posicao
+
+	WHILE @@FETCH_STATUS=0
+	BEGIN			
+		if @tipocoluna='varchar' or @tipocoluna='nvarchar' or @tipocoluna='datetime'
+		   set @ValorIns=' '''''''' + replace(cast(' + @coluna +' as varchar),char(39),'''') + '''''''' '
+		else
+		   set @ValorIns=' cast(' + @coluna +' as varchar) '		
+
+		   set @ValorChavePrimaria= ' + '''+ @coluna  + '''+ ''='' + CASE WHEN cast(' + @coluna +' as varchar) IS NULL THEN ''NULL'' ELSE ' + @ValorIns + ' END'			
+	
+		FETCH NEXT FROM lista
+		INTO  @coluna,@tipocoluna,@posicao
+	
+	end
+	close lista
+	deallocate lista	
+	set @sql ='insert ?Repositorio?..Sincronismo_TransacoesRealizadas(IdentificadorDeProcesso,CodigoTabela,ComandoSQL) (select 0,'+  CAST(@CodigoTabelaSincronismo AS VARCHAR) +', ''DELETE ?Tabela? WHERE '' '+ @ValorChavePrimaria +' InstrucaoSQL from #tmp_deleted)' 					
+	exec(@sql)
+	if @@ERROR<>0
+	   ROLLBACK
+	DROP TABLE #tmp_deleted
+	COMMIT TRAN
+end
+end
+

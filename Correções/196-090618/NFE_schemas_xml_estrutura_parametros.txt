@@ -1,0 +1,4 @@
+295$$11$$A00$$xmlns$$$$C$$http://www.portalfiscal.inf.br/nfe$$2018-06-12 17:06:10
+296$$11$$H01$$nItem$$ITEM$$C$$$$2018-06-12 17:06:10
+297$$11$$A01$$Id$$chavedeacesso$$C$$$$2018-06-12 17:06:10
+298$$11$$A01$$versao$$versaodolayout$$$$$$2018-06-12 17:06:10

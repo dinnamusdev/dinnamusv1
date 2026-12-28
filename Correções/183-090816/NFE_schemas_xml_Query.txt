@@ -1,0 +1,15 @@
+35$$10$$SELECT case when dest.tipodocID ='CNPJ' then dest.identificacao else '' end  CNPJ,
+case when dest.tipodocID ='CPF'  then dest.identificacao else '' end CPF,
+case when dest.tipodocID ='PASS' then dest.identificacao else '' end  idEstrangeiro,
+ dest.ISuframa, dest.email,dest.RazaoSocial, dest.NomeFantasia,
+(case when dest.tipodocID ='CNPJ' or patindex('%ie%',isnull(dest.IE,''))>0 THEN (case when isnull(dest.isentoicms,0)=1  THEN '' ELSE dest.IE END) ELSE '' END) IE,
+(case when dest.tipodocID ='CNPJ' or patindex('%ie%',isnull(dest.IE,''))>0 THEN (case when isnull(dest.isentoicms,0)=1  THEN '2' ELSE '1' END) ELSE '9' END) indIEDest,
+dest.IEST, dest.IM, dest.CNAE, dest.logradouro Endereco, dest.Numero, 
+dest.Complemento, dest.Bairro, dest.CEP, dest.pais CodigoPais, 
+dest.municipio CodigoMunicipio, dest.Fone, dest.UF, NFE_Pais.Nome AS nomepais,
+CEP_MUNICIPIO.MUNICIPIO AS NOMEMUNICIPIO 
+	FROM NFE_dest dest 
+		INNER JOIN NFE_Pais ON dest.Pais = NFE_Pais.Codigo 
+		INNER JOIN CEP_MUNICIPIO ON dest.Municipio = CEP_MUNICIPIO.CODIGO 
+	where dest.codigoNFE=:codigoNFE$$dest$$$$$$2014-01-27 16:02:52
+

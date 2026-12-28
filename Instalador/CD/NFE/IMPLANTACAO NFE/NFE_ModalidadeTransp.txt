@@ -1,0 +1,4 @@
+0;Por conta do emitente;
+1;Por conta do destinatario/remetente;
+2;Por conta de terceiros;
+9;Sem Frete;1

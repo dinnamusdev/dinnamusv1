@@ -1,0 +1,17 @@
+*===============================================================================*
+*                                                                               *
+*                          SWEDA INFORMATICA LTDA                               *
+*                              MAIO DE 2007                                     *
+*                                                                               *
+*===============================================================================*
+*                                                                               *
+* ARQUIVO LEIA-ME INFORMATIVO SOBRE AS VERSOES DO SIMULADOR CONNECT/SIM         *
+*                                                                               *
+*                                                                               *
+* VERSAO 1.05                                                                   *
+* - SIMULA IMPRESSORA IF ST100 E IF ST1000                                      *
+*                                                                               *
+* VERSAO 2.00                                                                   *
+* - SIMULA IMPRESSORA IF ST120 E IF ST200                                       *
+*                                                                               *
+*===============================================================================*

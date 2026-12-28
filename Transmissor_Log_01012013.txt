@@ -1,0 +1,81 @@
+O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/13 19:45:27O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 19:46:25 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 19:46:33 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 19:47:09 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 19:47:11 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 19:49:10 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 19:49:12 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 19:55:57 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 19:55:59 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:00:17 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:00:20 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:10:35 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:10:41 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:13:32 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:14:23 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:14:39 O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+01/01/2013 20:14:51 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:18:13 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:19:01 O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+01/01/2013 20:20:26 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:20:28 O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+01/01/2013 20:21:43 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:21:45 O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+01/01/2013 20:21:52 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:21:55 O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+01/01/2013 20:22:14 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:22:17 O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+01/01/2013 20:23:29 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:23:32 O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+01/01/2013 20:48:07 O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:51:45 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:52:06 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+01/01/2013 20:53:01 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:53:18 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+01/01/2013 20:53:59 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 20:54:17 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+01/01/2013 21:04:49 INFO: Servidor POP iniciado com sucesso
+01/01/2013 21:04:54 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 21:06:33 INFO: Servidor POP iniciado com sucesso
+01/01/2013 21:06:37 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 21:08:20 INFO: Servidor POP iniciado com sucesso
+01/01/2013 21:08:25 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 21:12:08 INFO: Servidor POP iniciado com sucesso
+01/01/2013 21:12:12 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 21:12:42 INFO: Servidor POP iniciado com sucesso
+01/01/2013 21:12:46 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 21:27:49 INFO: Servidor POP iniciado com sucesso
+01/01/2013 21:27:54 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 21:49:42 INFO: Servidor POP iniciado com sucesso
+01/01/2013 21:49:47 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 21:51:34 INFO: Servidor POP iniciado com sucesso
+01/01/2013 21:51:38 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 22:11:38 INFO: Servidor POP iniciado com sucesso
+01/01/2013 22:11:42 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 22:18:38 INFO: Servidor POP iniciado com sucesso
+01/01/2013 22:18:43 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 22:22:05 INFO: Servidor POP iniciado com sucesso
+01/01/2013 22:22:09 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 22:28:42 INFO: Servidor POP iniciado com sucesso
+01/01/2013 22:28:47 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 22:31:33 INFO: Servidor POP iniciado com sucesso
+01/01/2013 22:31:38 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 22:37:14 INFO: Servidor POP iniciado com sucesso
+01/01/2013 22:37:18 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 22:41:19 INFO: Servidor POP iniciado com sucesso
+01/01/2013 22:41:23 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 22:43:31 INFO: Servidor POP iniciado com sucesso
+01/01/2013 22:43:33 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 23:17:48 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+01/01/2013 23:18:04 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida
+01/01/2013 23:52:59 INFO: Servidor POP iniciado com sucesso
+01/01/2013 23:53:02 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 23:53:43 INFO: Servidor POP iniciado com sucesso
+01/01/2013 23:53:46 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 23:54:21 INFO: Servidor POP iniciado com sucesso
+01/01/2013 23:54:24 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 23:55:07 INFO: Servidor POP iniciado com sucesso
+01/01/2013 23:55:09 INFO: Servidor SMTP iniciado com sucesso
+01/01/2013 23:56:01 INFO: Servidor POP iniciado com sucesso
+01/01/2013 23:56:04 INFO: Servidor SMTP iniciado com sucesso

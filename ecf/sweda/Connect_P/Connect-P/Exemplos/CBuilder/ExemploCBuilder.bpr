@@ -1,0 +1,203 @@
+# ---------------------------------------------------------------------------
+!if !$d(BCB)
+BCB = $(MAKEDIR)\..
+!endif
+
+# ---------------------------------------------------------------------------
+# IDE SECTION
+# ---------------------------------------------------------------------------
+# The following section of the project makefile is managed by the BCB IDE.
+# It is recommended to use the IDE to change any of the values in this
+# section.
+# ---------------------------------------------------------------------------
+
+VERSION = BCB.03
+# ---------------------------------------------------------------------------
+PROJECT = ExemploCBuilder.exe
+OBJFILES = output\ExemploCBuilder.obj output\Exemplo.obj output\OpcoesSintegra.obj
+RESFILES = ExemploCBuilder.res
+DEFFILE =
+RESDEPEN = $(RESFILES) Exemplo.dfm OpcoesSintegra.dfm
+LIBFILES = SWTECF.lib
+LIBRARIES = bcbsmp35.lib VCLX35.lib VCL35.lib
+SPARELIBS = VCL35.lib VCLX35.lib bcbsmp35.lib
+PACKAGES = VCLX35.bpi VCL35.bpi VCLSMP35.bpi bcbsmp35.bpi
+# ---------------------------------------------------------------------------
+PATHCPP = .;
+PATHASM = .;
+PATHPAS = .;
+PATHRC = .;
+DEBUGLIBPATH = $(BCB)\lib\debug
+RELEASELIBPATH = $(BCB)\lib\release
+# ---------------------------------------------------------------------------
+CFLAG1 = -Od -w-par -w-inl -r- -k -y -v -vi- -c -b- -Vx
+CFLAG2 = -I$(BCB)\projects;$(BCB)\include;$(BCB)\include\vcl
+CFLAG3 = -w-csu -wamb -Tkh30000
+PFLAGS = -N2output -N0output \
+  -U$(BCB)\projects;$(BCB)\lib\debug;$(BCB)\lib\obj;$(BCB)\lib;$(RELEASELIBPATH) \
+  -I$(BCB)\projects;$(BCB)\include;$(BCB)\include\vcl -$Y -$W -$O- -v -JPHN -M
+RFLAGS = -i$(BCB)\projects;$(BCB)\include;$(BCB)\include\vcl
+AFLAGS = /i$(BCB)\projects /i$(BCB)\include /i$(BCB)\include\vcl /mx /w2 /zi /dUSEPACKAGES
+LFLAGS = -L$(BCB)\projects;$(BCB)\lib\debug;$(BCB)\lib\obj;$(BCB)\lib;$(RELEASELIBPATH) \
+  -D"Impressora Fiscal  Sweda" -H:0x300000 -Sc:0x8000 -aa -Tpe -x -Gn -Gl -Gi -v
+IFLAGS =
+# ---------------------------------------------------------------------------
+ALLOBJ = c0w32.obj sysinit.obj $(OBJFILES)
+ALLRES = $(RESFILES)
+ALLLIB = $(LIBFILES) $(LIBRARIES) import32.lib cp32mt.lib
+# ---------------------------------------------------------------------------
+!ifdef IDEOPTIONS
+
+[Version Info]
+IncludeVerInfo=1
+AutoIncBuild=0
+MajorVer=1
+MinorVer=0
+Release=0
+Build=0
+Debug=0
+PreRelease=0
+Special=0
+Private=0
+DLL=0
+Locale=1046
+CodePage=1252
+
+[Version Info Keys]
+CompanyName=
+FileDescription=
+FileVersion=1.0.0.0
+InternalName=
+LegalCopyright=
+LegalTrademarks=
+OriginalFilename=
+ProductName=
+ProductVersion=1.0.0.0
+Comments=
+
+[Excluded Packages]
+C:\Arquivos de programas\Borland\CBuilder3\Lib\DCLUSR35.bpl=User's Components
+
+[HistoryLists\hlIncludePath]
+Count=7
+Item0=$(BCB)\projects;$(BCB)\include;$(BCB)\include\vcl
+Item1=..\..\..\..\..\..\..\..\arquivos de programas\borland\cbuilder3\projects;$(BCB)\include;$(BCB)\include\vcl
+Item2=$(BCB)\include;$(BCB)\include\vcl
+Item3=$(BCB)\include;$(BCB)\include\vcl;..\..\firmware
+Item4=..\..\..\..\ecf\mfd\lib\cbuilder3;$(BCB)\include;$(BCB)\include\vcl;\ecf\mfd\firmware
+Item5=..\..\..\..\ecf\mfd\lib\cbuilder3;$(BCB)\include;$(BCB)\include\vcl
+Item6=..\..\arquivos de programas\borland\cbuilder3\projects\pdf417;..\..\arquivos de programas\borland\cbuilder3\projects;pdf417;$(BCB)\include;$(BCB)\include\vcl
+
+[HistoryLists\hlLibraryPath]
+Count=8
+Item0=$(BCB)\projects;$(BCB)\lib\debug;$(BCB)\lib\obj;$(BCB)\lib
+Item1=..\..\..\..\..\..\..\..\arquivos de programas\borland\cbuilder3\projects;$(BCB)\lib\debug;$(BCB)\lib\obj;$(BCB)\lib
+Item2=$(BCB)\lib\debug;$(BCB)\lib\obj;$(BCB)\lib
+Item3=..\..\..\..\..\..\..\..\arquivos de programas\borland\cbuilder3\examples\controls\source;..\..\..\..\..\..\..\..\arquivos de programas\borland\cbuilder3\lib;$(BCB)\lib\debug;$(BCB)\lib\obj;$(BCB)\lib
+Item4=..\..\firmware;$(BCB)\lib\obj;$(BCB)\lib
+Item5=$(BCB)\lib\obj;$(BCB)\lib
+Item6=..\examples\controls\source;..\..\..\..\ecf\mfd\lib\cbuilder3;$(BCB)\lib\obj;$(BCB)\lib
+Item7=..\..\arquivos de programas\borland\cbuilder3\projects\pdf417;..\..\arquivos de programas\borland\cbuilder3\projects;pdf417;$(BCB)\lib\obj;$(BCB)\lib
+
+[HistoryLists\hlDebugSourcePath]
+Count=1
+Item0=$(BCB)\source\vcl
+
+[HistoryLists\hlConditionals]
+Count=3
+Item0=USEPACKAGES
+Item1=_RTLDLL;USEPACKAGES
+Item2=_RTLDLL
+
+[HistoryLists\hlIntOutputDir]
+Count=1
+Item0=output
+
+[HistoryLists\hlHostApplication]
+Count=2
+Item0=C:\ECF\MFD\LIB\CBuilder3\CBuilder.exe
+Item1=C:\ECF\MFD\LIB\CBuilder3\Sample\CBuilder.exe
+
+[Debugging]
+DebugSourceDirs=$(BCB)\source\vcl
+
+[Parameters]
+RunParams=
+HostApplication=C:\ECF\MFD\LIB\CBuilder3\CBuilder.exe
+
+!endif
+
+# ---------------------------------------------------------------------------
+# MAKE SECTION
+# ---------------------------------------------------------------------------
+# This section of the project file is not used by the BCB IDE.  It is for
+# the benefit of building from the command-line using the MAKE utility.
+# ---------------------------------------------------------------------------
+
+.autodepend
+# ---------------------------------------------------------------------------
+!if !$d(BCC32)
+BCC32 = bcc32
+!endif
+
+!if !$d(DCC32)
+DCC32 = dcc32
+!endif
+
+!if !$d(TASM32)
+TASM32 = tasm32
+!endif
+
+!if !$d(LINKER)
+LINKER = ilink32
+!endif
+
+!if !$d(BRCC32)
+BRCC32 = brcc32
+!endif
+# ---------------------------------------------------------------------------
+!if $d(PATHCPP)
+.PATH.CPP = $(PATHCPP)
+.PATH.C   = $(PATHCPP)
+!endif
+
+!if $d(PATHPAS)
+.PATH.PAS = $(PATHPAS)
+!endif
+
+!if $d(PATHASM)
+.PATH.ASM = $(PATHASM)
+!endif
+
+!if $d(PATHRC)
+.PATH.RC  = $(PATHRC)
+!endif
+# ---------------------------------------------------------------------------
+$(PROJECT): $(OBJFILES) $(RESDEPEN) $(DEFFILE)
+    $(BCB)\BIN\$(LINKER) @&&!
+    $(LFLAGS) +
+    $(ALLOBJ), +
+    $(PROJECT),, +
+    $(ALLLIB), +
+    $(DEFFILE), +
+    $(ALLRES)
+!
+# ---------------------------------------------------------------------------
+.pas.hpp:
+    $(BCB)\BIN\$(DCC32) $(PFLAGS) {$< }
+
+.pas.obj:
+    $(BCB)\BIN\$(DCC32) $(PFLAGS) {$< }
+
+.cpp.obj:
+    $(BCB)\BIN\$(BCC32) $(CFLAG1) $(CFLAG2) $(CFLAG3) -n$(@D) {$< }
+
+.c.obj:
+    $(BCB)\BIN\$(BCC32) $(CFLAG1) $(CFLAG2) $(CFLAG3) -n$(@D) {$< }
+
+.asm.obj:
+    $(BCB)\BIN\$(TASM32) $(AFLAGS) $<, $@
+
+.rc.res:
+    $(BCB)\BIN\$(BRCC32) $(RFLAGS) -fo$@ $<
+# ---------------------------------------------------------------------------

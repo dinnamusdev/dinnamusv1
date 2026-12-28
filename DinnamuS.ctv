@@ -1,0 +1,86 @@
+V.1.19.5.4
+
+  1. Mudança de Preco nas telas (Cotação/Orçamento/Venda) somente com senha
+  2. Limitação do Desconto nas Telas de (Cotação/Orçamento/Venda) . Liberado com senha.
+
+
+V.1.22.5.04
+
+  1. Cadastro de produtos, campos novos criados ( Nome Impresso, Estoque Maximo, Fabricante )
+  2. Cadastro de Fabricantes
+
+v.1.23.5.04
+
+  1. Impressão do Resumo de Caixa - Sem uso do gerenciador de relatórios
+
+v.1.25.5.04
+
+  1.Inclusão de Uma pagina no Cadastro de Produto para mudança de Preco
+  2.Reformulação da pagina de Fornecedores do Cadastro de produtos
+  3.Criação da Rotina de Conversão (Clientes/Fornecedores/Produtos) Shop 7
+
+v.1.28.5.04
+  1.Cadastro de Loja
+    Inclusão de Opção para Liberar Cliente na tela de Cotação 
+    Inclusão de Opção para Liberar reabertura de nota na tela de Cotação   
+    Inclusão de opçao para imprimir a nota em order alfa.
+    Inclusão de Opção para imprimir os dados da loja na nota	
+	
+  2.Cotação 
+    Mudança de Tabela de Preço para todos os itens.	
+    Bloqueio dos Campos de Desconto na Tela de Cotação (opcional)
+    Inclusão da coluna (TB-Tabela) na grade de itens escolhidos para imformar a tabela utilizada no item		
+    	
+V.1.31.5.04
+  1. Abertura de Caixa
+	Possibilita a abertura de mais de um caixa
+  2. Orçamento/Venda 
+	Manten o codigo de venda para cada nota digitada pelo caixa.
+  3. Cadastro de Usuários
+	Dados Complementares sobre operadores de Caixa e codigo de venda
+	 				
+v.1.4.6.04
+  1. Cadastro de Loja
+	Opção de Imprimir diferentes identicadores do produto na nota
+  2. Orçamento/Cotação/Venda
+	Possibilita a ordenação ,[Alt+P] ou clique na coluna produto, do itens da lista 	   
+	
+v.1.11.7.04
+  1. Mudanças na Interface de sistema
+	Nova interface para o DinnamuS
+
+  2. Criação do usuário gerente
+	O sistema possibilita que um usuário seja um gerente e tenha acesso total ao sistema
+
+  3. Acesso de Gerentes aos Caixas
+	O sistema possibilita que um gerente possa acessar e manipular um caixa
+
+  4. Criação do Módulo Check-Out
+	Novo módulo de vendas
+
+  5. Vendedores possibilitados a consultar suas vendas
+	Os vendedores podem ter a possibilidade de fazer o acompanhamento de suas vendas
+
+  6. Criado o Módulo promoções
+	Novo módulo com a finalidade de gerenciar promoções
+
+  7. Vendas Multi-Lojas
+	Aprimoramento domódulo de Vendas Unificadas para trabalhar com cotações de várias lojas cadastradas no sistema
+
+  8. Controle Multi-Lojas
+	O sistema gerencia diferenciadamente as vendas geradas no domódulo de Vendas Unificadas.
+
+  9. Controle de comissões de Vendedores Multi-Lojas
+	O sistema gerencia diferenciadamente as as comições de vendedores geradas no domódulo de Vendas Unificadas.
+
+v.1.16.8.04
+  1. Criação do Módulo Agenda
+	Nova módulo do DinnamuS com a funcionalidade de uma agenda fara os funcionários
+
+  2. Nova consulta de clientes
+	Uma nova tela para consulta rápida de cliente
+
+
+   				      Fernando Zoe
+				     Fábio Meiguins
+			       Potencial.Desenvolvimento

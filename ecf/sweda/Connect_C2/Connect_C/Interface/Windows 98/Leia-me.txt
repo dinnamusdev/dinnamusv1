@@ -1,0 +1,3 @@
+Em alguns casos o Wiondows 98 requer a msvcp60.dll.
+
+Copie e cole no C:\Windows\System.

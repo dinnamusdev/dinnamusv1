@@ -1,0 +1,21 @@
+00;1;Tributada integralmente
+10;1;Tributada e com cobranáa do ICMS por substituiá∆o tribut†ria
+101;2;Tributada pelo Simples Nacional com permiss∆o de crÇdito
+102;2;Tributada pelo Simples Nacional sem permiss∆o de crÇdito
+103;2;Isená∆o do ICMS no Simples Nacional para faixa de receita bruta
+20;1;Com reduá∆o de base de c†lculo
+201;2;Tributada pelo Simples Nacional com permiss∆o de crÇdito e com cobranáa do ICMS por substituiá∆o tribut†ria
+202;2;Tributada pelo Simples Nacional sem permiss∆o de crÇdito e com cobranáa do ICMS por substituiá∆o tribut†ria
+203;2;Isená∆o do ICMS no Simples Nacional para faixa de receita bruta e com cobranáa do ICMS por substituiá∆o tribut†ria
+30;1;Isenta ou n∆o tributada e com cobranáa do ICMS por substituiá∆otribut†ria
+300;2;Imune
+40;1;Isenta
+400;2;N∆o tributada pelo Simples Nacional
+41;1;N∆o Tributada
+50;1;Suspens∆o
+500;2;ICMS cobrado anteriormente por substituiá∆o tribut†ria (substitu°do) ou por antecipaá∆o
+51;1;Diferimento
+60;1;ICMS cobrado anteriormente por substituiá∆o tribut†ria
+70;1;Com reduá∆o de base de c†lculo e cobranáa do ICMS por substituiá∆o tribut†ria
+90;1;Outras
+900;2;Outros

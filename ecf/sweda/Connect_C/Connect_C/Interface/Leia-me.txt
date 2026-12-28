@@ -1,0 +1,14 @@
+Versão 5.0.0.14, arquivos necessários:
+
+CONVECF.dll
+Swmfd.dll
+RSA.BIN
+
+Opcionais:
+
+CONVECF95.dll : Utilizar com o Windows 95(renomear para CONVECF.DLL).
+CONVECF98.dll : Utilizar com o Windows 98(renomear para CONVECF.DLL).
+CONVECF.lib: Aplicativos desenvolvidos na liguagem C.
+
+Ambos arquivos devem se localizar na pasta do executavel
+(que contém a chamada da CONVECF.DLL) ou no System32(Win XP +) ou System Windows 98/95.

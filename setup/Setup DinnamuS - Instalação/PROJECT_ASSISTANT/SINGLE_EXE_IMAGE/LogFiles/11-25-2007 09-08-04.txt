@@ -1,0 +1,299 @@
+================= Logging started at 11/25/2007 09:08:04 ==================
+Created release folders
+AdminExecuteSequence table successfully built
+AdminUISequence table successfully built
+AdvtExecuteSequence table successfully built
+AdvtUISequence table successfully built
+InstallExecuteSequence table successfully built
+InstallUISequence table successfully built
+Directory table successfully built
+Feature table successfully built
+FeatureComponents table successfully built
+Component table successfully built
+Loading File table
+Building File table
+Merging modules...
+Merging Microsoft Component Category Manager Library: C:\Arquivos de programas\Arquivos comuns\Merge Modules\COMCAT.MSM
+Merging Crystal Reports 8.5 - Export Rich Text Format: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReport85_ExportRTF.msm
+Merging Crystal Reports 8.5 SP 3: C:\Arquivos de programas\Macrovision\IS12\Objects\CrystalReports85SP.Msm
+Merging Crystal Reports 8.5 - ActiveX Control: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ActiveXControl.msm
+Merging Crystal Reports 8.5 - Automation Server: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_AutomationServer.msm
+Merging Crystal Reports 8.5 - Charts: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_Charts.msm
+Merging Crystal Reports 8.5 - Common ODBC Module: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_CommonODBCModule.msm
+Merging Crystal Reports 8.5 - Text Object: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_Crpaig80.msm
+Merging Crystal Reports 8.5 - Crystal Report Engine Interface: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_Crpre32.msm
+Merging Crystal Reports 8.5 - Crystal Dictionaries: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_Dictionaries.msm
+Merging Crystal Reports 8.5 - Direct Access - Microsoft SQL Server 6.x: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_DrctAcc_SQLServer.msm
+Merging Crystal Reports 8.5 - Engine API: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_EngineAPI.msm
+Merging Crystal Reports 8.5 - Export Report Definition Format: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExpRprtDefFormat.msm
+Merging Crystal Reports 8.5 - Export Crystal Reports Format: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportCRFormat.msm
+Merging Crystal Reports - Export CSV Format: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportCSVFormat.msm
+Merging Crystal Reports 8.5 - Export DIF Format: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportDIFFormat.msm
+Merging Crystal Reports - Export Excel Format: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportExcelFormat.msm
+Merging Crystal Reports 8.5 - Export HTML Format: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportHTMLFormat.msm
+Merging Crystal Reports - Export Lotus 1-2-3 Format: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportLotus123.msm
+Merging Crystal Reports 8.5 - Export ODBC: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportODBC.msm
+Merging Crystal Reports 8.5 - Export PDF Format: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportPDFFormat.msm
+Merging Crystal Reports - Export Record Format: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportRecordFormat.msm
+Merging Crystal Reports - Export Text Format: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportTextFormat.msm
+Merging Crystal Reports - Export to Application: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportToApp.msm
+Merging Crystal Reports 8.5 - Export to Disk: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportToDisk.msm
+Merging Crystal Reports - Export to MAPI: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportToMAPI.msm
+Merging Crystal Reports 8.5 - Export XML Format: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExportXMLFormat.msm
+Merging Crystal Reports 8.5 - Export to Word format: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ExporttoWord.msm
+Merging Crystal Reports 8.5 - HTML: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_HTML.msm
+Merging Crystal Reports 8.5 - Imploder: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_Imploder.msm
+Merging Crystal Reports 8.5 - ODBC - Microsoft SQL Server: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_ODBC_MsSqlServer.msm
+Merging Crystal Reports 8.5 - OleDb - ADO: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_OleDb_ADO.msm
+Merging Crystal Reports 8.5 - Page Ranged Export: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_PageRangedExport.msm
+Merging Crystal Reports 8.5 - SQL Designer Files: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_SQL_Designer_Files.msm
+Merging Crystal Reports 8.5 - Charting and Auxillary Charting: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_Sscsdk_Pg32conv.msm
+Merging Crystal Reports 8.5 - User Function Libraries: C:\Arquivos de programas\Macrovision\IS12\Modules\i386\CrystalReports85_UserFuncLib.msm
+Merging MDAC 2.7 Sp1 (English): C:\Arquivos de programas\Macrovision\IS12\Objects\MDAC27ENU.msm
+Merging MFCDLL Shared Library - Retail Version: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MFC42.MSM
+Merging Visual Basic Virtual Machine: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSVBVM60.MSM
+Merging Microsoft (R) C++ Runtime Library: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSVCIRT.MSM
+Merging Microsoft (R) C++ Runtime Library: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSVCP60.MSM
+Merging Microsoft (R) C Runtime Library: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSVCRT.MSM
+Merging Microsoft OLE 2.40  for Windows NT(TM) and Windows 95(TM) Operating Systems: C:\Arquivos de programas\Arquivos comuns\Merge Modules\OLEAUT32.MSM
+Merging modules...
+Merging Microsoft Common Controls 2 ActiveX Control DLL: C:\Arquivos de programas\Arquivos comuns\Merge Modules\COMCT232.MSM
+Merging Microsoft Common Controls 3 ActiveX Control DLL: C:\Arquivos de programas\Arquivos comuns\Merge Modules\COMCT332.MSM
+Merging DBGrid32 OLE Control DLL: C:\Arquivos de programas\Arquivos comuns\Merge Modules\DBGRID32.MSM
+Merging DBList: C:\Arquivos de programas\Arquivos comuns\Merge Modules\DBLIST32.MSM
+Merging MCI OLE Control DLL: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MCI32.MSM
+Merging Microsoft ADO Data Control: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSADODC.MSM
+Merging Microsoft Data Binding Collection Object DLL: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSBIND.MSM
+Merging Microsoft Chart ActiveX Control: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSCHRT20.MSM
+Merging Microsoft Common Controls 2 ActiveX Control DLL: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSCOMCT2.MSM
+Merging Windows Common Controls ActiveX Control DLL: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSCOMCTL.MSM
+Merging MSDatGrd.OCX: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSDATGRD.MSM
+Merging MSDatLst: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSDATLST.MSM
+Merging Microsoft Data Report Runtime DLL - Version 6.0: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSDBRPTR.MSM
+Merging MSMask: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSMASK32.MSM
+Merging Microsoft Standard Data Formating Object DLL: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSSTDFMT.MSM
+Merging Microsoft Winsock Control DLL: C:\Arquivos de programas\Arquivos comuns\Merge Modules\MSWINSCK.MSM
+Merging PicClip: C:\Arquivos de programas\Arquivos comuns\Merge Modules\PICCLP32.MSM
+Merging TABCTL32 OLE Control DLL: C:\Arquivos de programas\Arquivos comuns\Merge Modules\TABCTL32.MSM
+Merging Microsoft Rich Textbox Control Library (version 6.: C:\Arquivos de programas\Arquivos comuns\Merge Modules\richtx32_x86.msm
+File table successfully built
+Building MsiFileHash table
+MsiFileHash table successfully built
+Class table successfully built
+Extension table successfully built
+ODBCDataSource table successfully built
+ODBCDriver table successfully built
+ISSQLScriptFile table successfully built
+ISSQLScriptReplace table successfully built
+ISSQLConnectionScript table successfully built
+ISSQLConnection table successfully built
+ISSQLConnectionDBServer table successfully built
+ISSQLRequirement table successfully built
+ISPalmApp table successfully built
+ISPalmAppFile table successfully built
+ISComPlusProxy table successfully built
+ISComPlusApplication table successfully built
+ISComCatalogCollection table successfully built
+ISComCatalogCollectionObjects table successfully built
+ISComCatalogObject table successfully built
+ISComCatalogAttribute table successfully built
+ISComPlusApplicationDLL table successfully built
+ISComPlusServerFile table successfully built
+ISComPlusProxyFile table successfully built
+ISComPlusServerDepFile table successfully built
+ISComPlusProxyDepFile table successfully built
+ISXmlFile table successfully built
+ISXmlElement table successfully built
+ISXmlElementAttrib table successfully built
+ActionText table successfully built
+Condition table successfully built
+AppId table successfully built
+AppSearch table successfully built
+Property table successfully built
+BBControl table successfully built
+Billboard table successfully built
+Binary table successfully built
+BindImage table successfully built
+CCPSearch table successfully built
+CompLocator table successfully built
+Complus table successfully built
+ControlCondition table successfully built
+ControlEvent table successfully built
+CreateFolder table successfully built
+CustomAction table successfully built
+DrLocator table successfully built
+DuplicateFile table successfully built
+Environment table successfully built
+Error table successfully built
+EventMapping table successfully built
+FileSFPCatalog table successfully built
+Font table successfully built
+IniFile table successfully built
+IniLocator table successfully built
+ISCEApp table successfully built
+ISCEDir table successfully built
+ISCEFileExt table successfully built
+ISCEInstall table successfully built
+ISCEOtherAppCABs table successfully built
+ISCERegistry table successfully built
+ISCESetupFile table successfully built
+ISCEShtCut table successfully built
+ISComponentExtended table successfully built
+ISDRMFile table successfully built
+ISIISCommon table successfully built
+ISIISMetaData table successfully built
+ISObjectProperty table successfully built
+IsolatedComponent table successfully built
+ISSelfReg table successfully built
+ISSQLDBMetaData table successfully built
+ISSQLScriptError table successfully built
+ISVRoot table successfully built
+ISVRootAppMaps table successfully built
+Verb table successfully built
+ISWebSite table successfully built
+ISXmlLocator table successfully built
+LaunchCondition table successfully built
+LockPermissions table successfully built
+MIME table successfully built
+MoveFile table successfully built
+MsiAssembly table successfully built
+MsiAssemblyName table successfully built
+MsiDigitalCertificate table successfully built
+MsiDigitalSignature table successfully built
+MsiDriverPackages table successfully built
+MsiPatchCertificate table successfully built
+ODBCAttribute table successfully built
+ODBCSourceAttribute table successfully built
+ODBCTranslator table successfully built
+PatchPackage table successfully built
+ProgId table successfully built
+PublishComponent table successfully built
+Registry table successfully built
+RegLocator table successfully built
+RemoveFile table successfully built
+RemoveIniFile table successfully built
+RemoveRegistry table successfully built
+ReserveCost table successfully built
+SelfReg table successfully built
+ServiceControl table successfully built
+ServiceInstall table successfully built
+SFPCatalog table successfully built
+Shortcut table successfully built
+Signature table successfully built
+TextStyle table successfully built
+TypeLib table successfully built
+UIText table successfully built
+Upgrade table successfully built
+ISIISWebServiceExtension table successfully built
+ISIISAppPool table successfully built
+ISFileManifests table successfully built
+ISCustomActionReference table successfully built
+ModuleExclusion table successfully built
+ModuleDependency table successfully built
+ModuleSignature table successfully built
+ISSetupTypeFeatures table successfully built
+ISSetupType table successfully built
+ModuleComponents table successfully built
+ISRequiredFeature table successfully built
+ISFeatureExtended table successfully built
+ISDFLInfo table successfully built
+ISBillBoard table successfully built
+ISAlias table successfully built
+HelpFileToNamespace table successfully built
+HelpFile table successfully built
+HelpFilter table successfully built
+HelpFilterToNamespace table successfully built
+HelpPlugin table successfully built
+HelpNamespace table successfully built
+HHNameSpaceToFile table successfully built
+HHNameSpaceToFilter table successfully built
+HHContent table successfully built
+HHFilter table successfully built
+HHNameSpace table successfully built
+_Validation table successfully built
+Searching project for extract-at-build components...
+Validating Custom Action sequencing
+Embedding manifest SetupExe.Invoker.manifest into setup.exe
+Dialog AdminChangeFolder for language Portuguese (Brazil) built
+Dialog AdminNetworkLocation for language Portuguese (Brazil) built
+Dialog AdminWelcome for language Portuguese (Brazil) built
+Dialog CancelSetup for language Portuguese (Brazil) built
+Dialog CustomSetupTips for language Portuguese (Brazil) built
+Dialog CustomerInformation for language Portuguese (Brazil) built
+Dialog DatabaseFolder for language Portuguese (Brazil) built
+Dialog DestinationFolder for language Portuguese (Brazil) built
+Dialog DiskSpaceRequirements for language Portuguese (Brazil) built
+Dialog FilesInUse for language Portuguese (Brazil) built
+Dialog InstallWelcome for language Portuguese (Brazil) built
+Dialog LicenseAgreement for language Portuguese (Brazil) built
+Dialog MaintenanceType for language Portuguese (Brazil) built
+Dialog MaintenanceWelcome for language Portuguese (Brazil) built
+Dialog MsiRMFilesInUse for language Portuguese (Brazil) built
+Dialog OutOfSpace for language Portuguese (Brazil) built
+Dialog PatchWelcome for language Portuguese (Brazil) built
+Dialog ReadyToRemove for language Portuguese (Brazil) built
+Dialog SQLBrowse for language Portuguese (Brazil) built
+Dialog SQLLogin for language Portuguese (Brazil) built
+Dialog SetupCompleteError for language Portuguese (Brazil) built
+Dialog SetupCompleteSuccess for language Portuguese (Brazil) built
+Dialog SetupError for language Portuguese (Brazil) built
+Dialog SetupInterrupted for language Portuguese (Brazil) built
+Dialog SetupProgress for language Portuguese (Brazil) built
+Dialog SetupResume for language Portuguese (Brazil) built
+Dialog SetupType for language Portuguese (Brazil) built
+Dialog SplashBitmap for language Portuguese (Brazil) built
+Resolving strings...
+ISDEV : warning -3028: The string ID "IDS_ACTIONTEXT_CreatingIISRoots" was not found in the string table. It is referenced in the table:"ActionText" in column:"Description".
+ISDEV : warning -3028: The string ID "IDS_ACTIONTEXT_RemovingIISRoots" was not found in the string table. It is referenced in the table:"ActionText" in column:"Description".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_EXTRACTDONE" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_CREATEVROOT" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_CREATEVROOTS" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_EXTRACT" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_EXTRACTDONE" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_REMOVESITE" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_REMOVEVROOT" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_REMOVEVROOTS" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_ROLLBACKVROOTS" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_EXTRACTDONE" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_CREATEAPPPOOLS" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_CREATEAPPPOOL" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_CREATEWEBSERVICEEXTENSION" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_CREATEWEBSERVICEEXTENSIONS" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_REMOVEAPPPOOL" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_REMOVEAPPPOOLS" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_REMOVEWEBSERVICEEXTENSION" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_REMOVEWEBSERVICEEXTENSIONS" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_ROLLBACKAPPPOOLS" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_PROGMSG_IIS_ROLLBACKWEBSERVICEEXTENSIONS" was not found in the string table. It is referenced in the table:"Property" in column:"Value".
+ISDEV : warning -3028: The string ID "IDS_ERROR_128" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_129" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_2331" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_130" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_131" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_27502" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_27503" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_27504" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_27505" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_27506" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_27507" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_27551" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_27552" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_27553" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+ISDEV : warning -3028: The string ID "IDS_ERROR_27554" was not found in the string table. It is referenced in the table:"Error" in column:"Message".
+Language Portuguese (Brazil) built
+Building CAB files...
+Data1.cab built
+Files built
+Media table successfully built
+Performing Upgrading and Patching Validation
+Setup.exe created
+---------------------------------------------------------------------------------------------------------------------------------
+Windows validation is disabled. To enable Windows validation: on the Tools menu, click Options and select the Validation tab.
+You can use the Windows(R) Vista Quality Validation Suite (plus InstallShield ICEs) to determine whether your product meets Windows Vista Quality Program installation standards.
+For more information, see KB article <file:http://support.installshield.com/kb/view.asp?articleid=Q112118>.
+---------------------------------------------------------------------------------------------------------------------------------
+Automatic update notification disabled
+PROJECT_ASSISTANT\SINGLE_EXE_IMAGE - 0 error(s), 37 warning(s)
+================= Logging stopped at 11/25/2007 09:09:11 ==================
+Log file has been created: <file:H:\DinnamuS\setup\Setup DinnamuS - Instalação\PROJECT_ASSISTANT\SINGLE_EXE_IMAGE\LogFiles\11-25-2007 09-08-04.txt>
+

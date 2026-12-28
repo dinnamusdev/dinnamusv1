@@ -1,0 +1,5 @@
+Modulo: Orçamento/Venda
+
+Detalhes: Correção do sub grdDataGrid_KeyUp. 
+	  Geração do numero das parcelas e das datas de vencimento corrigidas.
+	  

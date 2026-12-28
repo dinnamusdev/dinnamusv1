@@ -1,0 +1,5 @@
+Modulo : RelVendasCliente/ResumoFormaPagamento
+
+Detalhes: Atualização do eventos form_load() 
+	  Correção do parametros passado a funcoes
+	  VerificaAcesso("RelCurvaABC")	

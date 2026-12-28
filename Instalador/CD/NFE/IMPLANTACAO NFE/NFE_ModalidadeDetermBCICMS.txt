@@ -1,0 +1,4 @@
+0;Margem Valor Agregado (%) - Fab/Imp
+1;Pauta (valor)
+2;Pre‡o Tabelado M ximo (valor)- Farm
+3;Valor da Opera‡Æo - Servi‡o

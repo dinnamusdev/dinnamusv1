@@ -1,0 +1,6 @@
+0;Pre‡o tabelado ou m ximo sugerido
+1;Lista Negativa (valor)
+2;Lista Positiva (valor)
+3;Lista Neutra (valor)
+4;Margem Valor Agregado (%)
+5;Pauta (valor)

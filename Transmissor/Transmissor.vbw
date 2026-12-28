@@ -1,0 +1,17 @@
+frmPrincipal = 154, 203, 910, 689, C, 44, 58, 564, 544, C
+Consultas = 44, 58, 541, 544, C
+FuncoesDiversas = 22, 29, 615, 515, C
+frmConfig = 154, 203, 910, 689, C, 132, 174, 725, 660, C
+APIs = 88, 116, 464, 492, C
+frmProgresso = 132, 174, 615, 660, C, 88, 116, 571, 602, C
+Transmissor = 88, 116, 571, 602, 
+frmEnviar = 0, 0, 593, 486, C, 22, 29, 834, 515, C
+Transmissor_Integracao = 154, 203, 637, 689, 
+CSHFileOp = 0, 0, 0, 0, C
+frmMensagem = 0, 0, 0, 0, C, 66, 87, 549, 573, C
+frmReceber = 154, 203, 637, 689, C, 110, 145, 593, 631, C
+receptor = 22, 29, 505, 515, Z
+frmServidoresPOP = 154, 203, 637, 689, C, 132, 174, 615, 660, C
+frmServidoresSMTP = 0, 0, 0, 0, C, 0, 0, 475, 486, C
+frmLogAtividades = 22, 29, 497, 515, C, 0, 0, 475, 486, C
+LOG = 0, 0, 0, 0, C

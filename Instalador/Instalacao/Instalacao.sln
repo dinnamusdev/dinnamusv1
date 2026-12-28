@@ -1,0 +1,15 @@
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{73393D18-DAC4-11D1-88FC-0000F8064EBB}") = "Instalação", "Instalacao.wip", "{E2C7BF76-262F-11D9-ACBA-9920CEDA0F3E}"
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(LocalDeployment) = postSolution
+		StartupProject = {00000000-0000-0000-0000-000000000000}
+	EndGlobalSection
+	GlobalSection(BuildOrder) = postSolution
+		0 = {E2C7BF76-262F-11D9-ACBA-9920CEDA0F3E}
+	EndGlobalSection
+EndGlobal

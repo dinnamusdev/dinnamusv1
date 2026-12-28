@@ -1,0 +1,19 @@
+SET QUOTED_IDENTIFIER ON 
+GO
+SET ANSI_NULLS ON 
+GO
+
+ALTER  proc GerarDataPadraoYYYY_MM_DD 
+
+@data varchar(10) output
+
+as 
+
+set @data = cast(year(getdate()) as varchar) +'-'+ cast(month(getdate()) as varchar) + '-' + cast(day(getdate()) as varchar)
+
+GO
+SET QUOTED_IDENTIFIER OFF 
+GO
+SET ANSI_NULLS ON 
+GO
+

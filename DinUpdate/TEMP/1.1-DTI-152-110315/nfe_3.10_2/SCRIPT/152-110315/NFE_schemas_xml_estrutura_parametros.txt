@@ -1,0 +1,4 @@
+53$$10$$A00$$xmlns$$$$C$$http://www.portalfiscal.inf.br/nfe$$2015-03-11 12:56:41
+55$$10$$H01$$nItem$$ITEM$$C$$$$2015-03-11 12:56:57
+57$$10$$A01$$Id$$chavedeacesso$$C$$$$2015-03-11 12:57:15
+58$$10$$A01$$versao$$versaodolayout$$$$$$2015-03-11 12:57:28

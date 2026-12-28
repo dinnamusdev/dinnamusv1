@@ -1,0 +1,6 @@
+modulo: Cadastro de Caixa
+
+Detalhes: Exclusão do campos caixas.id do form.
+	  Adaptação do codigo para o campo caixa.codigo
+	  tratamento do foco entre os campos
+	  tratamento das funcoes de inclusão/exclusão.

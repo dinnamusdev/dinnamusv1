@@ -1,0 +1,13 @@
+Metodos_Auxiliares = 22, 22, 654, 658, C
+c_Grid_Colunas = 88, 88, 720, 724, C
+c_Grid_Busca = 110, 110, 742, 746, C
+c_Grid = 132, 132, 764, 768, C
+Module1 = 176, 176, 808, 812, C
+frm_c_Grid = 22, 22, 786, 390, C, 198, 198, 830, 834, C
+TESTE_UNIT = 22, 22, 786, 390, C
+CapturaValores = 154, 154, 782, 790, 
+frmCapturaValores = 154, 154, 914, 522, Z, 357, 303, 985, 939, C
+Module2 = 110, 110, 870, 478, C
+frmCapturarCheques = 242, 242, 1163, 878, C, 0, 0, 628, 636, C
+CapturarCheques = 264, 264, 892, 900, 
+Module3 = 44, 44, 672, 680, C

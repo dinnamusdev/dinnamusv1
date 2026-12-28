@@ -1,0 +1,63 @@
+1$$Filial$$CodigoFilial$$$$$$$$$$1$$$$$$
+2$$Lojas$$Codigo$$$$$$$$$$1$$$$$$
+3$$usuario$$Codigo$$$$$$$$$$1$$$$$$
+4$$AcessoUsuario$$chaveunica$$$$$$$$$$1$$$$$$
+5$$vendedor$$CHAVEUNICA$$$$$$$$$$1$$$$$$
+6$$planodecontas$$codigo$$$$$$$$$$1$$$$$$
+7$$cadproduto$$ChaveUnica$$$$$$$$$$1$$$$$$
+8$$itensgradeproduto$$ChaveUnica$$$$$$$$$$1$$$$$$
+9$$Itensgradeproduto_busca_extra$$id$$$$$$$$$$1$$$$$$
+10$$EstoqueFilial$$id$$$$$$$$$$1$$$$$$
+11$$Tabeladepreco$$ChaveUnica$$$$$$$$$$1$$$$$$
+12$$itenstabelapreco$$ChaveUnica$$$$$$$$$$1$$$$$$
+13$$grupo$$chaveunica$$$$$$$$$$1$$$$$$
+14$$fabricante$$Codigo$$$$$$$$$$1$$$$$$
+15$$Fornecedores$$idunico$$$$$$$$$$1$$$$$$
+16$$cores$$idunico$$$$$$$$$$1$$$$$$
+17$$grade$$chaveunica$$$$$$$$$$1$$$$$$
+18$$itenstabgrade$$chaveunica$$$$$$$$$$1$$$$$$
+19$$aliquotas$$ChavePrimaria$$$$$$$$$$1$$$$$$
+20$$forneceproduto$$chaveunica$$$$$$$$$$1$$$$$$
+21$$clientes$$IdUnico$$$$$$$$$$1$$$$$$
+22$$dadosorc$$Codigo$$$$$$$$$$$$1$$$$
+23$$itensorc$$Idunico$$Codigo$$dadosorc$$Codigo$$$$$$1$$$$
+24$$pagtoorc$$Idunico$$Codigo$$dadosorc$$Codigo$$$$$$1$$$$
+25$$parcorc$$Idunico$$Codigo$$dadosorc$$Codigo$$$$$$1$$$$
+26$$itensdevolvidos$$Idunico$$Codigo$$dadosorc$$Codigo$$$$$$1$$$$
+27$$caixa$$Codigo$$$$$$$$$$$$1$$$$2010-10-26 12:01:03
+28$$abrircaixa$$Codigo$$$$$$$$$$$$1$$$$2010-10-26 12:01:04
+30$$dadosmoviestoque$$codigo$$$$$$$$$$$$1$$$$
+31$$itensmovestoque$$chaveunica$$$$$$$$$$$$1$$$$
+32$$off_ConfiguracaoEstacao$$CodigoPdv$$$$$$$$$$$$1$$$$
+33$$off_HistoricoSincronismo$$id$$$$$$$$$$$$1$$$$2010-10-18 14:20:51
+34$$off_tabelasincronismo$$ID$$$$$$$$$$$$$$$$2010-10-18 15:31:48
+35$$tiposdepagamentos$$chaveunica$$$$$$$$$$1$$$$$$
+36$$TabparcPagto$$idunico$$$$$$$$$$1$$$$$$
+37$$SequencialTabelas$$id$$$$$$$$1$$$$$$$$2010-10-18 15:32:26
+38$$auditoria$$codigo$$$$$$$$1$$$$$$$$
+39$$caixas$$codigo$$$$$$$$$$$$1$$$$
+40$$saldocaixa$$codigo$$$$$$$$$$$$$$$$
+41$$PagtoServico$$idunico$$$$$$$$$$$$1$$$$
+42$$TipoMovEstoque$$ChavePrimaria$$$$$$$$$$1$$$$$$
+43$$condicoesdevenda$$id$$$$$$$$$$1$$$$$$
+44$$off_dadosultimavenda$$CodigoUltimaVenda$$$$$$$$$$$$$$$$2010-10-18 15:31:59
+45$$off_HistoricoSincronismoEnvio $$id$$$$$$$$$$$$1$$$$2010-10-18 14:20:47
+46$$off_impressoras$$CodigoImpressora$$$$$$$$$$$$1$$$$
+47$$off_finalidadecomprovantes$$CodigoTipoComprovante$$$$$$$$$$1$$$$$$
+48$$vendascartao$$idunico$$$$$$$$$$$$1$$$$
+49$$ParcVendaCartao$$CodigoID$$$$vendascartao$$idunico$$$$$$1$$$$
+50$$areceber$$Codigo$$$$$$$$$$$$1$$$$
+51$$baixarec$$Codigo$$$$areceber$$codigo$$$$$$1$$$$
+52$$cheques$$chaveid$$$$$$$$$$$$1$$$$
+53$$movisituCH$$chaveunica$$$$cheques$$chaveid$$$$$$1$$$$
+54$$Cartoes$$IDCARTAO$$$$$$$$$$1$$$$$$
+55$$ConfiguradorLayout_Header$$CodigoLayout$$$$$$$$$$1$$$$$$
+56$$ConfiguradorLayout_Detail_Grid$$id$$$$$$$$$$1$$$$$$
+57$$off_publicidade$$id$$$$$$$$$$1$$$$$$
+58$$DeOlhoNoImposto$$id$$$$$$$$$$1$$$$$$
+60$$off_troca$$id$$$$$$$$$$$$1$$$$
+61$$off_trocaitens$$idunico$$codigo$$off_troca$$id$$$$$$1$$$$
+62$$chequesorcamento$$chaveid$$$$$$$$$$$$1$$$$
+59$$licenca_aplicacao$$idcontrato$$$$$$$$$$1$$$$$$
+63$$off_dadosultimavenda_prevenda$$ID$$CodigoUltimaVenda$$off_dadosultimavenda$$CodigoUltimaVenda$$$$$$$$$$
+64$$off_modeloimpressoranaofiscal$$id$$$$$$$$$$1$$$$$$

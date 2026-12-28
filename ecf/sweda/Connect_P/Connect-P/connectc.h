@@ -1,0 +1,64 @@
+#ifndef __CONNECTC_H__
+#define __CONNECTC_H__
+
+extern "C"  int ECF_AbrePortaSerial();
+extern "C"  int ECF_FechaPortaSerial();
+extern "C"  int ECF_LeituraX();
+extern "C"  int ECF_AbreCupomMFD(char *CNPJ_CPF, char *Nome, char *Endereco);
+extern "C"  int ECF_CancelaCupomMFD(char *CGC_CPF, char *Nome, char *Endereco);
+extern "C"  int ECF_VendeItem(char *Codigo, char *Descricao, char *Aliquota, char *TipoQuant, char *Quantidade, int CasasDec, char *ValorUnit, char *TipoDesc, char *ValorDesc);
+extern "C"  int ECF_RetornoImpressora(int ACK, int ST1, int ST2);
+extern "C"  int ECF_RetornoImpressoraMFD(int ACK, int ST1, int ST2, int ST3);
+extern "C"  int ECF_VerificaIndiceAliquotaIss(char *IndiceAliq);
+extern "C"  int ECF_VerificaAliquotaIss(char *AliquotasIss);
+extern "C"  int ECF_RetornoAliquotas(char *Aliquotas);
+extern "C"  int ECF_NumeroCaixa(char *NumeroCaixa);
+extern "C"  int ECF_VersaoFirmware(char *VersaoFirmware);
+extern "C"  int ECF_ReducaoZ(char *Data, char *Hora);
+extern "C"  int ECF_NumeroCupom(char *NumCupom);
+extern "C"  int ECF_AumentaDescricaoItem(char *Nome);
+extern "C"  int ECF_VerificaFormasPagamento(char *FormaPag);
+extern "C"  int ECF_CancelaItemGenerico(char *NumeroItem);
+extern "C"  int ECF_TerminaFechamentoCupom(char *Mensagem);
+extern "C"  int ECF_IniciaFechamentoCupom(char *AcresDesc, char *TipoAcresDesc, char *ValAcresDesc);
+extern "C"  int ECF_EfetuaFormaPagamento(char *FormaPag, char *ValorFPag);
+extern "C"  int ECF_LeituraMemoriaFiscalData(char *DataInic, char *DataFim);
+extern "C"  int ECF_LeituraMemoriaFiscalReducao(char *CRZInic, char *CRZFim);
+extern "C"  int ECF_LeituraMemoriaFiscalSerialData(char *DataInic, char *DataFin);
+extern "C"  int ECF_LeituraMemoriaFiscalSerialReducao(char *CRZInic, char *CRZFim);
+extern "C"  int ECF_ProgramaAliquota(char *Aliquota, int Vinculo);
+extern "C"  int ECF_AbreComprovanteNaoFiscalVinculado(char *FormaPag, char *Valor, char *NumeroCupom);
+extern "C"  int ECF_RecebimentoNaoFiscal(char *IndiceTotal, char *ValorReceb, char *FormaPag);
+extern "C"  int ECF_UsaComprovanteNaoFiscalVinculado(char *Texto);
+extern "C"  int ECF_Suprimento(char *Valor, char *FormaPag);
+extern "C"  int ECF_Sangria(char *Valor);
+extern "C"  int ECF_DataHoraImpressora(char *Data, char *Hora);
+extern "C"  int ECF_VerificaEstadoImpressora(int ACK, int ST1, int ST2);
+extern "C"  int ECF_DataMovimento(char *DataMovim);
+extern "C"  int ECF_VerificaTruncamento(char *TRUNCA);
+extern "C"  int ECF_VendaBruta(char *VBruta);
+extern "C"  int ECF_GrandeTotal(char *GrandeTotal);
+extern "C"  int ECF_AcionaGaveta();
+extern "C"  int ECF_NomeiaTotalizadorNaoSujeitoIcms(int Indice, char *Totaliz);
+extern "C"  int ECF_VerificaRecebimentoNaoFiscal(char *Recebim);
+extern "C"  int ECF_FechaComprovanteNaoFiscalVinculado();
+extern "C"  int ECF_ProgramaHorarioVerao();
+extern "C"  int ECF_RelatorioGerencial(char *Texto);
+extern "C"  int ECF_FechaRelatorioGerencial();
+extern "C"  int ECF_NumeroSerieMFD(char *NumeroSerie);
+extern "C"  int ECF_NumeroReducoes(char *CRZ);
+extern "C"  int ECF_Cancelamentos(char *Cancelamentos);
+extern "C"  int ECF_Descontos(char *ValorDesc);
+extern "C"  int ECF_VerificaTotalizadoresParciais(char *Totaliz);
+extern "C"  int ECF_RetornaRegistradoresNaoFiscais(char *Valores);
+extern "C"  int ECF_RetornaRegistradoresFiscais(char *Valores);
+extern "C"  int ECF_LerAliquotasComIndice(char *TipoIndAliq);
+extern "C"  int ECF_ProgramaMoedaPlural(char *MoedaPlural);
+extern "C"  int ECF_ProgramaMoedaSingular(char *MoedaSingular);
+extern "C"  int ECF_VerificaStatusCheque(int StatusCheq);
+extern "C"  int ECF_ImprimeChequeMFD(char *NumeroBan, char *Valor, char *Nominal, char *Cidade, char *Data, char *Mensagem, char *ImpVerso, char *Linhas);
+extern "C"  int ECF_LeituraChequeMFD(char *CodigoCMC7);
+extern "C"  int ECF_ProgramaFormaPagamentoMFD(char *FormaPag, char *OperaTef);
+extern "C"  int ECF_Autenticacao();
+
+#endif

@@ -1,0 +1,5 @@
+ParRelatorios
+Saldocaixa
+Auditoria
+NotaEmEdicao
+Sequencial

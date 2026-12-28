@@ -1,0 +1,16 @@
+DTI Informatica
+DinnamuS 1.0
+
+BLV 07/04/06
+
+Atualização
+	1 VENDAS
+		Mudanca do nome da view TOTAL_VENDEDOR para DETALHES_FINAL_TOTAL_VENDEDOR
+
+
+				
+			
+PROCEDIMENTO DE ATUALIZAÇÃO
+
+
+1º)  Executar SCRIPT.SQL

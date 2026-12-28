@@ -1,0 +1,1 @@
+Provider=SQLOLEDB.1;Password=SA;Persist Security Info=True;User ID=SA;Initial Catalog=PRINCIPAL;Data Source=MATRIZfo=True;User ID=sa;Initial Catalog=PRINCIPAL;Data Source=matriz

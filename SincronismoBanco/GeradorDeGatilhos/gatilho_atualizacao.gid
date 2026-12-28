@@ -1,0 +1,82 @@
+CREATE TRIGGER Gatilho_Atualizacao_?Tabela? on ?Tabela?
+for Update
+
+as
+
+SET   NOCOUNT ON
+IF (select count(*) from master..sysdatabases where name='?Repositorio?')>0
+BEGIN
+IF (SELECT count(*) from inserted)>0
+BEGIN
+    DECLARE @ValorChavePrimaria varchar(150)
+    DECLARE @NomeCampoChavePrimaria varchar(255)
+    DECLARE @sql_insert_Valores varchar(8000)
+    DECLARE @sql_insert_Valores2 varchar(8000)
+    DECLARE @sql_insert_Valores3 varchar(8000)
+    DECLARE @sql_insert_Valores4 varchar(8000)
+    DECLARE @Separador varchar(50)	
+    DECLARE @CodigoTabelaSincronismo int
+    DECLARE @sql varchar(8000), @coluna varchar(100),@tipocoluna varchar(20), @posicao int,@ValorIns varchar(100)
+    SET  @sql_insert_Valores='' 
+    SET  @sql_insert_Valores2='' 
+    SET  @sql_insert_Valores3=''
+    SET  @sql_insert_Valores4=''
+    SET @NomeCampoChavePrimaria='?ChavePrimaria?'
+    SET @Separador =''	
+    SELECT @CodigoTabelaSincronismo=Codigo from ?Repositorio?..Sincronismo_Tabelas where NomeTabela='?Tabela?'    
+    DECLARE @cSQL nvarchar(2000)
+    DECLARE lista cursor local for
+    SELECT column_name , data_type, ordinal_position from INFORMATION_SCHEMA.columns where table_name='?Tabela?' and not data_type in ('text','ntext','image','uniqueidentifier') 
+    OPEN lista  
+    FETCH NEXT FROM lista into @coluna,@tipocoluna,@posicao
+    DECLARE @TEXTO VARCHAR(1000) ---- NOVO
+	
+    WHILE @@FETCH_STATUS=0
+    BEGIN          
+
+        if @tipocoluna='varchar' or @tipocoluna='nvarchar' or @tipocoluna='datetime' or @tipocoluna='char'  or @tipocoluna='nchar' or @tipocoluna='smalldatetime' 
+           set @ValorIns=' '''''''' + replace(cast(' + @coluna +' as varchar),char(39),'''') + '''''''' '
+        else
+           set @ValorIns=' cast(' + @coluna +' as varchar) '       
+
+        if  @coluna = @NomeCampoChavePrimaria   
+            set @ValorChavePrimaria= ' + '''+ @coluna  + '''+ ''='' + CASE WHEN cast(' + @coluna +' as varchar(1000)) IS NULL THEN ''NULL'' ELSE ' + @ValorIns + ' END'    
+        else    
+           begin   	
+	     set @texto='  '''+ @coluna  + '''+ ''='' + CASE WHEN cast(' + @coluna +' as varchar) IS NULL THEN ''NULL'' ELSE ' +  @ValorIns + ' END'  		     		    
+             if len(@sql_insert_Valores)>0
+	       begin
+                set @Separador=' + '','' + '              
+	       end
+	     else
+		begin	
+                   set @Separador=''              
+		end
+		
+	      if len(@sql_insert_Valores+@texto) <7500
+                set @sql_insert_Valores=@sql_insert_Valores+@Separador+@texto
+	      else
+   	        if len(@sql_insert_Valores2+@texto) < 7500
+                   set @sql_insert_Valores2=@sql_insert_Valores2+@Separador+@texto
+	        else 
+        	   if len(@sql_insert_Valores3+@texto) < 7500
+		       set @sql_insert_Valores3=@sql_insert_Valores3+@Separador+@texto    	    
+		   else
+		       set @sql_insert_Valores4=@sql_insert_Valores4+@Separador+@texto    	    
+ 	    
+           end
+        FETCH NEXT FROM lista
+        INTO  @coluna,@tipocoluna,@posicao   
+    end
+    close lista
+    deallocate lista
+    SELECT * into #tmp_inserted from ?Tabela? where ?ChavePrimaria? in (select ?ChavePrimaria? from inserted)	
+    DECLARE @CODIGOTABELA VARCHAR(10)
+    SET @CODIGOTABELA=CAST(@CodigoTabelaSincronismo AS VARCHAR)	
+    exec('insert ?Repositorio?..Sincronismo_TransacoesRealizadas(IdentificadorDeProcesso,CodigoTabela,ComandoSQL) (select 0,'+ @CODIGOTABELA  +', ''UPDATE ?Tabela? SET '' + ' + @sql_insert_Valores + @sql_insert_Valores2+@sql_insert_Valores3 + @sql_insert_Valores4  + ' + '' where '' '+ @ValorChavePrimaria +' InstrucaoSQL  from #tmp_inserted)') 
+    IF @@ERROR<>0
+	ROLLBACK 	
+
+    DROP TABLE #tmp_inserted    
+end
+end

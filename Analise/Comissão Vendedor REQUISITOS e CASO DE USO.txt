@@ -1,0 +1,17 @@
+COMISSÃO DE VENDEDOR
+
+Requisitos/Casos de Uso
+
+Req.1
+	Definição de Perfil de Comissionamento.
+
+Req.2
+	O Perfil de comissionamento pode ser aplicado ao modulos de venda ( CheckOut, Venda, Orçamento, OS ).
+
+Req.3
+	O perfil de comissionamento tera os percentuais de comissão para o grupos de produtos e/ou grupo de 
+	Serviços.
+
+
+
+	

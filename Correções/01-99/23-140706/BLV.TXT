@@ -1,0 +1,9 @@
+
+Relatorio de Movimentações do Caixa
+
+	Modulo de Vendas
+		Controle de Caixa
+		(Relatorio de Caixa) - Acrescimo do campo saldo
+		Stored procedure - AtualizaSaldoCaixa
+
+	Atualizar DinVendas.exe

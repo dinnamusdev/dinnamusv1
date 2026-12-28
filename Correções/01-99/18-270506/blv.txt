@@ -1,0 +1,9 @@
+Registrar Compra
+	Pedido/Nota
+	
+	Padronização da Forma de Pagamento nos moldes da venda.
+	Transacionalidade
+	Ativação da somatoria na digitação dos campos (Frete,ICM sub,Seguro, Out.Desp etc.)
+	Inclusão da Funções EXTORNO DE COMPRA.
+	
+	Atualiza DinEstoque.exe

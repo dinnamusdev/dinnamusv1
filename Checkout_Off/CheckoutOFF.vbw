@@ -1,0 +1,10 @@
+off_CheckOut = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+off_frmCargaCheckout = 88, 88, 655, 327, , 0, 0, 276, 476, C
+frmListarCaixasAberto = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+off_frmLogin = 176, 176, 452, 652, , 0, 0, 0, 0, C
+off_frmAbrirCaixa = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+Module3 = 44, 44, 320, 520, Z
+Module1 = 220, 220, 496, 696, 
+Module2 = 22, 22, 298, 498, 
+Module4 = 0, 0, 0, 0, C
+sub_main = 154, 154, 430, 630, 

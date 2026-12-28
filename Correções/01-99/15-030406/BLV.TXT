@@ -1,0 +1,19 @@
+DTI Informatica
+DinnamuS 1.0
+
+BLV 03/04/06
+
+Atualização
+	1 FINANCEIRO
+		INclusao do relatorio de Liquidez do Crediario
+	2 CADASTRO
+		Inclusao do perfil de acesso para os relatorio de liquidez
+
+
+				
+			
+PROCEDIMENTO DE ATUALIZAÇÃO
+
+
+1º)  Executar SCRIPT.SQL
+2º) Copias os Arquivos  DinFinanceiro.exe

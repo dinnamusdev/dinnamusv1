@@ -1,0 +1,100 @@
+CHAVE ACESSO : 35130704825829000184550010000006551002590606
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 26130701471608000167550010000043681000006426
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 29130703013449000182550010000045121002311190
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 26130717228207000110550010000004831037006092
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 35130760571296000122550010000145671003825560
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 22130706636005000191550010000009061004640320
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 26130724138414000140550010000023341000023358
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 26130706788788000200550020000005361000000652
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130706212588000123550010000009911000015133
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 15130705012057000124550010000030781009499933
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 15130705012057000124550010000030791005111318
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 26130714233921000109550010000001661686040205
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 42130703824830000121550010000051061414777778
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130704612824000173550010000011301100000630
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 35130796222781000138550010000198591102341590
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 35130747254545000198550010003394721004081335
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 42130783602896000106550010000755421185696845
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 42130783602896000106550010000747311185610676
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 35130860072402000123550010000096141000096140
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130718309666000515550030000271841300271843
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130718309666000515550030000271821300271822
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130718309666000515550030000271831300271838
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130718309666000515550030000270751300270753
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 42130782981812000120550010002019321121625360
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 42130782981812000120550010002022441313266985
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130718309666000515550030000270241300270240
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 35130700867760000109550010000030881010051200
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 32130710912561000110550010000426591500863523
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130718309666000515550030000272291300272290
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130718309666000515550030000272301300272305
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130718309666000515550030000272311300272310
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 33130708895390000117550010000405411644652381
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130717245051000186550030000755721300755720
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130717245051000186550030000755731300755735
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130817245051000186550030000763761300763761
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130817245051000186550030000764461300764462
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130717245051000186550030000755281300755284
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 31130717245051000186550030000753031300753036
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 29130704504429001149550030000022921651488624
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 42130702575998000188550030000704391001165501
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 42130702575998000188550030000704511001165492
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 35130743672716000300550010001002431001002431
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 32130710912561000110550010000420651485422651
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 42130784683887000230550020001845041208354490
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 35130796222781000138550010000195711102316097
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 35130702120411000146550010000319261000497116
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 35130705964823000231550010000021591400721819
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 29130701933349000149550010003140681119225713
+---->MOTIVO  : Rejeicao: Solicitacao fora de prazo, a NF-e nao esta mais disponivel para download
+CHAVE ACESSO : 23130814233921000109550010000001721006990740 *************** ------ ***********
+---->MOTIVO  : Rejeicao: Chave de Acesso com digito verificador invalido
+CHAVE ACESSO : 23130804301856000158570010000250831447005516
+---->MOTIVO  : Rejeicao: Chave de Acesso invalida (modelo diferente de 55)

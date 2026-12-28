@@ -1,0 +1,2 @@
+17/01/2013 13:29:13 ERRO: O(s) servidores de recepção(pop) não estão respondendo. A Recepção está interrompida
+17/01/2013 13:29:16 ERRO: O(s) servidores de envio(smtp) não estão respondendo. A Transmissão está interrompida

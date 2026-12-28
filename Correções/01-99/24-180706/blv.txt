@@ -1,0 +1,17 @@
+DTI Informatica
+DinnamuS 1.0
+
+BLV 18/07/06
+
+
+Inventario - Multi-Filial
+
+
+	Modulo de Estoque
+		Inventario
+		(Processar/Atualizar) Transacional e multi-filial
+
+Procedimento.
+
+1 ) script.sql
+2 ) Copiar dinEstoque.exe

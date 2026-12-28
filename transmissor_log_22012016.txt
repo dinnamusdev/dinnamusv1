@@ -1,0 +1,778 @@
+22/01/16 13:49 - INFO: INICIANDO TRANSMISSOR....
+22/01/16 13:49 - INFO: INICIANDO O SERVIDOR (POP)
+22/01/16 13:49 - INFO: -->SERVIDOR (POP) INICIADO COM SUCESSO
+22/01/16 13:49 - INFO: INICIANDO O SERVIDOR (SMTP)
+22/01/16 13:49 - INFO: -->SERVIDOR (SMTP) INICIADO COM SUCESSO
+22/01/16 13:49 - INFO: INICIANDO TAREFA DE ENVIO AUTOMATICO(SMTP)
+22/01/16 13:49 - INFO:  -->TAREFA DE ENVIO AUTOMATICO(SMTP) INICIADA COM SUCESSO
+22/01/16 13:49 - INFO: INICIANDO TAREFA DE RECEPÇAO AUTOMATICA(POP)
+22/01/16 13:49 - INFO:  -->TAREFA DE RECEPÇÃO AUTOMATICA(POP) INICIADA COM SUCESSO
+22/01/16 13:49 - INFO: TRANSMISSOR INICIADO COM SUCESSO
+22/01/16 13:50 - ERRO : Não é possível encontrar a tabela 0.    em System.Data.DataTableCollection.get_Item(Int32 index)
+   em SincronizadorDeTabelas.SolicitacaoEnvio.Verificar(Int16 nCodigoLoja) na C:\DTI\Transmissor\Transmissor\code\SincronizarTabelas\Envio\SolicitacaoEnvio.cs:linha 103
+22/01/16 14:15 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 14:16 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 14:21 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 14:28 - ERRO: Server not found
+22/01/16 14:29 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 14:30 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 14:30 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 14:31 - INFO: RECEBENDO MENSAGEM MOVIMENTO 62 - LOJA ORIGEM :1
+22/01/16 14:46 - ERRO: Prepared statement '(@arquivo image)INSERT INTO Transmissor_Receber_Arquivos(ID, Nom' expects parameter @arquivo, which was not supplied. -    em System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection)
+   em System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection)
+   em System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning()
+   em System.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   em System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   em System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async)
+   em System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, DbAsyncResult result)
+   em System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(DbAsyncResult result, String methodName, Boolean sendToPipe)
+   em System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   em Transmissor.code.Receber.Receptor_ReceberArquivo(Int32 nIDregistro, String cNomeModulo, DateTime dDataHoraEnvio, DateTime dDataHoraChegada, Int16 nLojaOrigem, Int16 nLojaDestino, String cNomeArquivo) na C:\DTI\Transmissor\Transmissor\code\Receber.cs:linha 555
+22/01/16 14:46 - ERRO: --> FALHA NO RECEBIMENTO DA MENSAGEM
+22/01/16 14:46 - ERRO: O caminho tem um formato inválido. -    em System.IO.Path.NormalizePath(String path, Boolean fullCheck, Int32 maxPathLength)
+   em System.IO.Path.GetFullPathInternal(String path)
+   em System.IO.File.Delete(String path)
+   em Transmissor.code.Receber.Receptor_VerificarMensagens(Int32 nLojaAtual) na C:\DTI\Transmissor\Transmissor\code\Receber.cs:linha 285
+22/01/16 14:47 - INFO: RECEBENDO MENSAGEM MOVIMENTO 62 - LOJA ORIGEM :1
+22/01/16 14:47 - INFO: --> MENSAGEM RECEBIDA COM SUCESSO
+22/01/16 14:47 - EXCLUINDO MSG DO SERVIDOR : 1
+22/01/16 15:23 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 15:29 - INFO: RECEBENDO MENSAGEM MOVIMENTO 63 - LOJA ORIGEM :1
+22/01/16 15:29 - INFO: --> MENSAGEM RECEBIDA COM SUCESSO
+22/01/16 15:29 - EXCLUINDO MSG DO SERVIDOR : 1
+22/01/16 16:00 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 16:51 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:01 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:01 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:02 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:02 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:03 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:03 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:03 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:04 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:04 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:05 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:05 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:06 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:06 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:06 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:07 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:07 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:08 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 11:08 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 12:47 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 12:49 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 12:50 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 12:50 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 12:51 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 12:51 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 12:52 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 12:52 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 12:52 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 13:11 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 13:42 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 13:42 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 13:43 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 15:24 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 16:03 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 16:04 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 16:04 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 16:30 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 18:39 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:39 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:40 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:40 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:40 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:41 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:41 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:42 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:42 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:43 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:43 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:44 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:44 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:44 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:45 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:45 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:46 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:46 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:47 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:47 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:47 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:48 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 18:48 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:49 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:49 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:50 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:50 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:50 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:51 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:51 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 18:52 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:52 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:53 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:53 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:54 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:54 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:54 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:55 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:55 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:56 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:56 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:57 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 18:57 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:57 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:58 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:58 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 18:59 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 18:59 - ERRO: Host:mail.dinnamus.com.br:587 - Uma operação de soquete foi tentada em uma rede inacessível 177.85.98.2:587
+22/01/16 19:39 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:09 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:10 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:10 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:11 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:11 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:11 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:12 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:12 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:13 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:13 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:14 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:14 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:14 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:15 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:15 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:16 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:16 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:17 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:17 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:17 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:18 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:18 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:19 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:19 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:20 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:20 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:21 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:21 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:21 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:22 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:22 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:23 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:23 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:24 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:24 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:24 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:25 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:25 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:26 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:26 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:27 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:27 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:27 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:28 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:28 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:29 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:29 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:30 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:30 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:30 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:31 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:31 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:32 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:32 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:33 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:33 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:34 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:34 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:34 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:35 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:35 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:36 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:36 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:37 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:37 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:37 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:38 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:38 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:39 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:39 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:40 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:40 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:40 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:41 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:41 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:42 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:42 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:43 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:43 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:43 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:44 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:44 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:45 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:45 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:46 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:46 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:47 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:47 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:47 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:48 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:48 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:49 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:49 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:50 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:50 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:50 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:51 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:51 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:52 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:52 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:53 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:53 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:53 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:54 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:54 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:55 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:55 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:56 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:56 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:56 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:57 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:57 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:58 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:58 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:59 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 20:59 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:00 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:00 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:00 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:01 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:01 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:02 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:02 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:03 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:03 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:03 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:04 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:04 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:05 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:05 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:06 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:06 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:06 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:07 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:07 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:08 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:08 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:09 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:09 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:10 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:10 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:10 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:11 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:11 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:12 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:12 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:13 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:13 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:13 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:14 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:14 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:15 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:15 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:16 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:16 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:16 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:17 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:17 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:18 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:18 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:19 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:19 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:19 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:20 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:20 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:21 - ERRO: Host:mail.dinnamus.com.br:587 - Uma tentativa de conexão falhou porque o componente conectado não respondeu
+corretamente após um período de tempo ou a conexão estabelecida falhou
+porque o host conectado não respondeu 177.85.98.2:587
+22/01/16 21:21 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:21 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:22 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:22 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:22 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:23 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:23 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:23 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:24 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:24 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:24 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:25 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:25 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:25 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:26 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:26 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:26 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:27 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:27 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:27 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:28 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:28 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:28 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:29 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:29 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:29 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:30 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:30 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:30 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:31 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:31 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:31 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:32 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:32 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:32 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:33 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:33 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:33 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:34 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:34 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:34 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:35 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:35 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:35 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:36 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:36 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:37 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:37 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:37 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:38 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido
+22/01/16 21:38 - ERRO: Host:mail.dinnamus.com.br:587 - Este host não é conhecido

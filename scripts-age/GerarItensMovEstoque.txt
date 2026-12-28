@@ -1,0 +1,46 @@
+/*
+
+--select * from itensorc where codigo=109909000376
+
+declare @dados_mov_estoque as bigint
+
+exec GerarDadosMoviEstoque 2,109909000376, @dados_mov_estoque output
+
+exec GerarItensMovEstoque 95170,99,@dados_mov_estoque
+
+
+select * from dadosmoviestoque where codigo=@dados_mov_estoque 
+select * from itensmovestoque where codigo=@dados_mov_estoque 
+
+
+
+*/
+
+
+alter proc GerarItensMovEstoque
+
+@codprod bigint,
+@quantidade money,
+@dadosmoviestoque_codigo bigint output
+
+as
+
+declare @codmov varchar(10)
+declare @tipomov varchar(10)
+declare @nomemov varchar(100)
+declare @loja int
+declare @data varchar(10)
+declare @itensmovestoque_chaveunica bigint
+ 
+exec GerarDataPadraoYYYY_MM_DD @data output
+
+select @codmov =codmov , @nomemov=nomemov,@tipomov=tipomov,@loja=loja from dadosmoviestoque where codigo=@dadosmoviestoque_codigo
+
+exec GerarCodigoTabela 'itensmovestoque',@loja,@itensmovestoque_chaveunica  output
+ 
+insert into itensmovestoque(chaveunica,codigo,codprod,data,quantidade,loja,codmov,nomemov,tipomov) values
+(@itensmovestoque_chaveunica,@dadosmoviestoque_codigo,@codprod,@data,@quantidade,@loja,@codmov,@nomemov,@tipomov)
+
+
+
+

@@ -1,0 +1,12 @@
+VBGROUP 5.0
+Project=sae.vbp
+StartupProject=Estoque\DinEstoque.vbp
+Project=Financeiro\DinFinanceiro.vbp
+Project=Vendas\DinVendas.vbp
+Project=Cadastro\DinCadastro.vbp
+Project=CheckOut\DinCheckOut.vbp
+Project=Principal\DinOutros.vbp
+Project=DLL\DinnamuS_UI.vbp
+Project=DLL\DAO.vbp
+Project=DLL\br_Comissao.vbp
+Project=DLL\VO_Dinnamus.vbp

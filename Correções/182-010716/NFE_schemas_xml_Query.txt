@@ -1,0 +1,18 @@
+69$$10$$
+select  nfe.vBCUFDest,	
+	nfe.pICMSUFDest,	
+	nfe.pICMSInter	,
+	nfe.pICMSInterPart,	
+	nfe.vICMSUFDest	,
+	nfe.vICMSUFRemet,	
+	nfe.vFCPUFDest,	
+	nfe.pFCPUFDest
+	from nfe_prod nfe
+		inner join nfe_dest dest
+			on dest.codigonfe=nfe.codigonfe  
+		inner join nfe_emit emit
+			on emit.codigonfe = dest.codigonfe and emit.codigonfe =nfe.codigonfe		
+	where   dest.tipodocid='CPF' and 
+		isnull(dest.uf,'') <> isnull(emit.uf,'') 
+		and CodigoNFEProduto=:CodigoNFEProduto
+$$ICMSUFDest$$det$$CodigoNFEProduto$$2016-04-28 13:08:39

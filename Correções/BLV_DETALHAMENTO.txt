@@ -1,0 +1,700 @@
+1.
+CRIAÇÃO DO CAMPO CODIGO NA TABELA CAIXA
+
+
+2.
+CORREÇÃO DO CALCULO DO PREÇO SUGERIDO COM BASE NO PRECO DA NOTA/PEDIDO
+
+INCLUSAO DO CAMPO DADOSPED.VALORIPI 
+INCLUSÃO DE CAMPOS NOVOS PARA O MODULO DE TRANSF. E DA TABELA itensmovrec_aux
+
+3. 
+INCLUSAO DO CAMPO CAIXAS.GAVETA
+
+4.
+INCLUSAO DO CAMPO CADPRODUTO.LOCALIZACAO
+
+5.
+INCLUSAO DOS CAMPO DADOSORC.OBS , LOJAS.VIASCOTACAO
+
+6. 
+SCRIPT DE CRIAÇÃO DAS VIEW/TABELA/CAMPOS DO MODULO DE O.S.
+INCLUSAO DE PERFIL DE ACESSO PARA ESTE MOD.
+
+7.
+INCLUSÃO DA TABELA SACADO (CONTAS A PAGAR)
+
+8.
+INCLUSÃO DAS TABELA DO MOD. DE CONF. DE GRID.
+
+9.
+INCLUSAO DE CAMPOS
+	SITUACAOCH.DEVOLUCAO
+	CLIENTES.SALARIO
+	CLIENTE.CPFCONJUGE
+	CLIENTE.CPFCONJUGE
+	CAIXA.NUMERO_DUPLICATA , CAIXA.PARCELA_DUPLICATA 
+	LOJAS (
+		TabelaPrecoPadraoClienteCheckOut
+		ControleLimiteCredito
+		PermitirVendaAbaixoCusto
+		UtilizarDescMaximoGrupoProduto
+	       )
+	BAIXAREC (
+		vencimento	
+		idRecebimento
+		 )
+	ITENSORC / ItensAcrescentados / SERVICOSREALIZADOS (
+		custo_av
+		custo_ap
+		lucro_av
+		lucro_ap
+		perc_desc_autorizado
+	ItensAcrescentados (	
+		LIQUIDO
+		CUSTO
+		)
+	tabeladeservicos (CUSTOS)
+
+	INCLUSAO DE PERFIL  (AGENDA FINANCEIRA)
+	INCLUSÃO DAS TABELA DE DESCONTO POR GRUPO (SERVIÇO/PRODUTO)
+
+	VIEW WV_LUCRATIVIDADE_CUSTO_VENDA_OS
+
+		
+10
+INCLUSÃO DO CAMPO LOJAS.TabelaPrecoPadraoClienteCheckOut
+
+11
+INCLUSÃO DAS TABELA Itensgradeproduto_busca_extra 
+
+12
+INCLUSÃO DE PERFIL DE ACESSO (Autorizar Venda com Crediario em Atraso)
+
+13
+INCLUSÃO DA TABELA BLV_DTI
+ATUALIZACAO DO CAMPO VENCIMENTO NA BAIXA DO CREDIARIO 
+
+14
+INCLUSÃO DO CAMPO TabelaDePreco.TabelaBase
+
+15
+INCLUSÃO DO PERFIL DE ACESSO.(Relatorio de Liquidez do Crediario)
+
+16
+ALTERAÇÃO DA VIEW DETALHES_FINAL_TOTAL_VENDEDOR
+
+
+18
+INCLUSÃO DO CAMPOS
+	PagtoPed (
+		VencimentoInicial
+		NumeroDeParcelas
+		IntervaloEntreParcela )
+	DadosMoviEstoque (NumeroCompra)
+
+19
+INCLUSÃO DOS PERFIL DE ACESSO
+		Autorizar rec. Crediario abaixo do valor sem Juros
+		Liberar Entrada de Estoque - Mov. Estoque
+		Liberar Saida de Estoque - Mov. Estoque
+		Relatorio de Detalhes da Venda
+		Relatorio de Venda por Cliente
+		Autorizado a Baixar documentos do crediario	
+		Autorizar Venda com Crediario em Atraso
+
+20
+INCLUSÃO DOS CAMPOS
+	Lojas.PrecoRegistrarCompra
+
+21
+INCLUSÃO DOS CAMPOS
+	DADOSORC.Filial
+	DadosMoviEstoque.CodigoFilial	
+	Caixas.Filial
+
+INCLUSÃO DA TABELA FILIAL/ESTOQUEFILIAL/CENTROADMINISTRATIVO	
+
+22
+	INCLUSÃO DO CAMPOS
+		PAGTOORC (
+			OBJETOCAIXA
+			CODCAIXA
+			ControleCx
+			Condicional_Marcado_Exclusao
+		DADOSORC.VendaCondicional
+		itensorc (comissao,Condicional_Marcado_Exclusao)
+
+
+23
+INCLUSÃO DA PROCEDURE AtualizaSaldoCaixa
+
+24
+INCLUSÃO DOS CAMPO
+		dadosinvent.filial
+		dadosmoviestoque.codigoinventario
+		
+INCLUSÃO DO PERFIL DE ACESSO
+		Excluir Inventario com itens digitados
+		Inventario - Atualizar estoque
+		Liberar desconto na baixa de duplicatas
+	
+25
+INCLUSÃO DA PROCEDURE PosicaoEstoqueFilial
+
+26
+INCLUSÃO DOS CAMPOS/TABELA NECESSÁRIOS AO MOD. DO PERFIL DE COMISSIONAMENTO
+
+27
+INCLUSÃO DO CAMPO
+	itensorc.EstoqueOK
+
+28
+INCLUSÃO DOS CAMPOS PARA OS MOD.
+	(BIOMETRIA,CONTROLE DE ESTOQUE POR LOTE, E FTP)
+	
+INCLUSÃO DA PROCEDURE vw_ContasAreceber	
+
+29
+INCLUSÃO DO CAMPO Atendimento.FILIAL
+INCLUSÃO DA PROCEDURE ComissaoVendedores
+
+30
+INCLUSÃO DO PERFIL DE ACESSO
+	Eliminar juros no rec.de documentos de cliente
+
+31
+	INCLUSÃO DO CAMPO CAIXA.FILIAL_MOV
+	INCLUSÃO DA PROCEDURE BalanceteCaixa
+	INCLUSÃO DA FUNCAO FormataClassificacaoConta/SomaValoresContaCaixa
+
+33
+INCLUSÃO DAS TABELAS 
+	DadosEtiquetasClientes
+	ItensEtiquetaCliente
+
+34
+INCLUSÃO DOS CAMPOS
+	DADOSTRANSF.LocalEstoqueDestino
+	ITENSMOVTRANS.idLote
+
+35
+INCLUSÃO DA PROCEDURE Estoque
+
+36
+INCLUSÃO DOS CAMPOS
+	itensorc.DescontoLiberado
+	ITENSDEVOLVIDOS.DescontoLiberado
+	lojas.SequenciaBusca
+	lojas(Balanca_InicioCodigo,Balanca_TamanhoCodigo,Balanca_InicioPeso,Balanca_TamanhoPeso)
+
+37
+INCLUSÃO DO PERFIL DE ACESSO
+	Reduzir o desconto do item
+	Excluir cotação
+	Manter cotação na reserva
+	Permitir busca por Nome - Mod. Venda
+	view vw_reserva_item 
+38
+INCLUSÃO DOS CAMPOS
+	lojas (
+		ArquivoComprovanteCotacao
+		ArquivoComprovanteOrcamento
+		ArquivoComprovanteVenda
+		UltimoCampoGridCotOrcVenda
+		)	
+	fornecedores (
+			email
+			homepage
+			obs
+			obs
+		     )	
+39 - Inclusão do perfil de acesso
+	TRoca normal 
+	Troca produto defeituoso
+
+
+40 - Inclusão do campo sequencial do itens vendido/devolvido
+		cotação 
+		orç.
+		venda
+
+41 - 	Inclusao de campos Tab
+	lojas
+		NumeroMaximoItensOrcamento
+		UltimoCampoGridCotOrcVenda
+	Itensorc/Itensdevolvidos
+		SEQ 
+
+	Inclusão do perfil de acesso 
+		Orçamento-Inclusão de itens acima do limite
+	
+	Sequenciamento dos cot/orc via query
+ 
+42 - Inclusão de perfil de acesso
+	Relatório de Entrega
+
+
+43 - Inclusão de perfil de acesso
+	Trocar tabela de preço/item-Vendido
+	Trocar tabela de preço/nota-Vendida
+
+
+44 - Inclusão de perfil de acesso
+	Autorizar venda para qualquer vendedor
+	Inclusao do Campo da Tab. Lojas 
+		SolicitarSenhaVendedor_Telas_Vendas bit
+
+
+45 - Inclusão de perfil de acesso
+	Autorizar a execução do sistema com data anterior a ultima data registrada
+
+
+46 - Controle de acesso concorrente nas telas de cot/orc/venda/unificacao
+	Bloqueia a nota em edição para acesso em outro micros
+
+
+47 - Solicitação de Senha do vendedor na tela de cot/orc/venda p/ abrir e cons. nota
+
+
+48 -  Inclusão de perfil de acesso
+	Cancelar item da nota no checkout
+
+49 -  Inclusão de perfil de acesso
+	Ignorar a senha do venda nas telas de venda
+
+50 - Inclusão de perfil de acesso & Campos novos na tab. dadosorc & Controle de Impressão da cotação
+	DadosOrc
+		.ImpressoCotacao
+		.ImpressoVenda
+	Perfil de Acesso 
+		Possibilita usuário reimprimir nota cotação
+	
+51 - Inclusão de perfil de acesso & Campos novos na tab. lojas
+
+	lojas.ValidarHostGerencial
+
+	Perfil de Acesso
+		Definir host gerencial
+
+52 - Campos novos na tab. lojas & tab. adicionais de espelhamento
+
+	Lojas.GuardarInformacoesNotasExtornadas 
+	Dados_Cancelamento
+	dadosorc_cancelado
+	itensdevolvidos_cancelado
+	itensorc_cancelado
+	pagtoorc_cancelado
+
+53 - Criação de sequencial para as venda & inclusão de campo cad. loja & Tabela Sequencial e Procedure de Sequenciamento
+	
+
+	Lojas.TipoResetSequencialVenda 
+	
+	Tabela Sequencial
+	Stored Procedure GerarNovoSequencialTabela	
+
+
+54 - Permitir ocultar o campo Codigo das tela de venda & inclusão de campo tab. lojas  & Perfil de Acesso
+	
+	lojas.LocalizarVendaPeloCodigo 
+
+	Perfil de Acesso
+		Permitir cons. vendas de mov. anterior ao atual
+	
+	
+
+55 - Criação de Campo no cad. de lojas. para definição do tipo de identificacao do usuario
+	lojas.TipoIdentificacaoVendedor 
+   	lojas.TipoIdentificacaoUsuario 
+	
+56 - Criação do campo no cad de lojas - Filial Padrão de Venda
+	lojas.FilialPadrao 
+
+57 - Criação do campo foto no cadastro de clientes
+	CLIENTES_FOTO
+
+58 - Criacao do campo da tabela cliente
+	clientes.email
+
+59 - Inclusao do Perfil de Acesso
+	Resumo de Formas de Pagamento
+
+60 - Criacao da Tabela de centro de custo do modulo financeiro de contas a pagar
+	apagar_CentroDeCusto
+	apagar_CentroDeCusto_permissao
+
+	inclusao de perfil de acesso
+		Centro de Custos Apagar
+		Centro de Custos Apagar - Permissão de Acesso
+
+61 -  Inclusao dos Campos de frete (fob/cif) na modulo de compras
+
+	DadosPed.TipoFrete 
+
+	dadosped.CredorFrete 
+
+	fornecedores.transportadora
+
+	precofinal.percLucro 
+
+	Perfil de Acesso - Transportadora
+	
+	Alteração da view dbo.Calculo_preco_venda 
+
+62 - Troca de operador de Caixa - Venda
+	Perfil de Acesso  -  TrocarOperadorCx
+
+63 - Inclusao do Perfil de acesso
+	ConsultaGeralCaixa
+
+64 - Inclusao de Campos 
+	Lojas.UsarFracao
+	Dadosorc.Fracao
+	
+65 - Ajuste da view Calculo_preco_venda	
+
+66 - Permissão Fechamento de Caixa
+
+67 - Ajuste da coluna OBS para 2000 caracteres
+
+68 - Ajuste Produto ativado
+	cadproduto.ativado
+	
+	perfil de acesso 
+
+
+69 - Ajuste para Emissão da Nota fiscal 1a
+
+70 -  Exibir dados no Cupom Fiscal
+	Lojas.ExibirDadosComplCF 
+
+71 - Permissao de ajustar ou não o preço na tela de calculo de preço de venda
+	PrecoFinal.Atualizar 
+	ALTER VIEW dbo.Calculo_preco_venda
+
+72 - Campos para integração com o coletor
+	Dadosinvent.CodigoInvColetor 
+
+73 - Inclusão de campo para emissao da nota com troco e dinheiro
+	dadosorc.troco 
+	dadosorc.dinheiro
+
+74 - Inclusão do campo de centro de custo/duplicata nota de entrada
+	PAGTOPED.CCUSTO 
+
+75 - Nota faturada
+
+76 - Personalização do sistema para trabalhar com diferente codigo de barra das Balanças
+
+77 - Comissão Vendedor - Por Faixa
+	[Vendedor_FaixaComissao]
+
+	Procedure CalcularComissaoPorFaixa
+
+78 - Inclusão de Campos
+	cadproduto.produtousaqtetiquetabalanca 
+
+
+79 - Cartão Fidelidade
+
+	clientes.pontuacao 	
+		statuscartao 
+		obsstatuscartao 
+
+	lojas.percentualbonus 
+	      percentualdesconto 
+
+
+	CREATE TABLE [CLIENTES_CARTAO_RESGATE] 
+
+	Perfil de acesso
+		'CARTAO FIDELIDADE - CONSULTAR'
+
+		'CARTAO FIDELIDADE - RESGATE'
+
+		'CARTAO FIDELIDADE - CADASTRO'
+
+		'CARTAO FIDELIDADE - ALTERAR'
+		
+		'CARTAO FIDELIDADE - CANCELAR'
+		
+		'CARTAO FIDELIDADE - ALTERAR PONTUAÇÃO'
+
+80 - Usar preco livre
+
+	Perfil de Acesso
+			'Prod.PrcLivre'
+
+81 -  Criacao de Procedure
+
+	ProdutosNaoContados 
+
+82 - Criacao de campos novo 
+	  alter table cadproduto add tabelasubstituta int null
+	
+	
+	  alter table cadproduto add qtparatabelasubstituta int null
+
+83 - Modulo de transferencia
+
+
+	-- 0 - Normal ( Saida Origem /Entrada Destino de Estoque + Cadastro + Preços )
+	-- 1 - Saida ( Entrada Destino + Cadastro + Preços )
+	-- 2 - Somente Cadastro e preços
+
+
+	  alter table dadostransf add tipotransf int null
+
+84 -  Diversar alterações para o modulo multi-loja
+
+85 - Criacao dos campo linha e coleção do cadproduto
+
+    	 tabelas ( linhas / colecao ) 	
+         alter table cadproduto add linha int null
+         alter table cadproduto add colecao int null
+
+86 - View para o relatorio de movimentacao de estoque para exibir saldos anterior e posterior ao mov
+
+	create view Estoque_SaldoAnterior, Estoque_SaldoPosterior
+
+87 - Perfil de Acesso
+	1.19 -  Transportadoras
+
+88 - Perfil de acesso
+	3.62 -	Bloquear edição nota op. caixa
+
+89 - Perfil de Acesso
+	3.63 Alteração do Saldo inicial de abertura
+
+90 - Campos novos lojas / dadosorc ( numero de comanda ) 
+
+	  alter table lojas add solicitarnumerocomanda bit null
+
+	  alter table dadosorc add numerocomanda varchar(100) null
+
+91 - Script do modulo de encomenda
+	campos
+	perfil de acesso
+
+92 - Limpar desconto do orçamento
+	campos novos
+	perfil de acesso
+
+	LIMPAR DESCONTO DOS ITENS
+	 alter table lojas add ativarlimpezadesconto bit null
+	 alter table dadosorc add pdv int null
+
+93 - Nota fiscal Eletronica
+	campos novos
+	perfil de acesso
+
+
+94 - Contas a pagar
+	Campo conta
+	  alter table apagar add conta varchar(20) null
+
+
+95 - Perfil de Acesso
+	Abrir Gaveta
+	3.66 - Check-Out Abrir-Gavata
+
+
+
+96 - Vencimento preferencial do cliente
+
+	  alter table clientes add vencimento int null
+	  alter table clientes add opcaodevencimento varchar(15) null
+
+97 - ALTERAR FORMA DE PAGAMENTO ORC/VDA
+
+98 - BI DINNAMUS
+
+99 - sENHA DE CLIENTES
+	 alter table clientes add senha varchar(10) null
+
+100 - OBS NA MOVIMENTACAO DE ESTOQUE
+	  alter table dadosmoviestoque add obs varchar(200) null
+
+101 - PERMISSAO DE ACESSO
+
+	Modificar Acrescimo no Checkout
+
+102 - MULTI FILIAL DENTRO DO MESMO BANCO
+
+	 alter table lojas  add multifilial_local int null
+
+103 - PERSONALIZACAO NA NAVEGACAO DO GRID ORCAMENTO (PASSO)
+
+
+104 - CST NA ENTRADA POR COMPRA
+	alter table itensped  add cst varchar(10) null
+
+105- FINALIDADE NO CADASTRO DE PRODUTO
+
+106-  CAD. PRODUTO - BLOQUEIO NO ITEM PRA VENDA SEM ESTOQUE
+     alter table cadproduto  add bloquearnegativo bit null
+
+107 - Cadastro de Lojas 
+	Tipo de TEF
+
+108 - requisicao de mercadoria no orcamento
+
+109 - Produtos similares 
+
+110 - Alteração do relatorio de posicao de estoque
+	SALDO_ESTOQUE
+	SALDO_ESTOQUE_TAMANHOS
+
+111 -Alteracao do Rel Detalhado geral
+	ALTER  FUNCTION QtPedidoDoProduto 
+	ALTER  FUNCTION UltimaQtPedidoDoProduto
+	ALTER  FUNCTION UltimoPrecoPedidoDoProduto 
+	ALTER  FUNCTION ValorPedidoDoProduto 
+	create   FUNCTION UltimaDataPedidoDoProduto 
+	ALTER  VIEW dbo.VendasEComprasPorProduto
+
+112 - alteração do resumo de caixa
+	alter vIEW dbo.DETALHES_FINAL_TOTAL_VENDEDOR
+
+113 - Observacao Nfe
+		NFE_Obs
+
+114 - Produto similares
+	[cadproduto_similar] 
+
+115 - Encomenda
+
+116 - Arredondamento e Truncamento
+	ArredondamentoOuTrucamento 
+
+117 - Alteração NFE 
+	CREATE FUNCTION DeixarSomenteNumeros 
+
+118 - Nota fiscal Consumidor
+
+119 - Alteração da Tipagem dos campos da area de venda
+
+	/*
+
+	  ALTERAR VIA ENTERPRISE A TIPAGEM DOS SEGUINTE CAMPOS . E SOMENTE DEPOIS RODAR ESSE SCRIPT
+	  ---------------------------------------------------------------
+	  CAMPO	   	   	CAMPO		TIPO ATUAL	NOVO TIPO	
+	  ---------------------------------------------------------------
+	  DADOSORC 	   	CODIGO		INT	   	BIGINT
+	  ITENSORC		IDUNICO		INT		BIGINT
+	  PARCORC		IDUNICO 	INT		BIGINT
+	  PAGTOORC		IDUNICO 	INT		BIGINT
+	  ITENSDEVOLVIDOS	IDUNICO 	INT		BIGINT
+	  
+	  ARECEBER		CODIGO  	INT		BIGINT
+	  BAIXAREC		CHAVEUNICA 	INT 
+
+	  CHEQUES		chaveid		INT		BIGINT
+	  MOVISITUCH		chaveunica	INT		BIGINT
+	
+	  VENDASCARTAO		IDUNICO		INT		BIGINT
+	  PARCVENDACARTAO	CodigoId	INT 		BIGINT
+
+	  CAIXA		   	CODIGO		INT		BIGINT
+	  ABRIRCAIXA  	   	CODIGO		INT		BIGINT
+	  SALDOCAIXA	   	CODIGO		INT		BIGINT
+	
+	  DADOSMOVIESTOQUE	CODIGO		INT		BIGINT
+	  ITENSMOVESTOQUE	chaveunica	INT		BIGINT	   
+	*/	
+
+
+120 - Email NFE
+	NFE_XmlTransmitidos
+
+121 - Multa Contas a Pagar
+
+122 - Transmissor
+
+123 - Codigo do PDV para o modo online
+
+124 - NFE Cancelamento por Evento
+
+125 - NFE Carta de Correção
+
+126 - Logo no cadastro de Loja
+
+127 - Alteração do Balancete de Caixa
+
+128 - Quantidade Maxima do Orçamento
+
+129 - Balancete de Caixa - Acrescimo do centro de Custo
+
+130 - INclusao de Campo Acrescimo
+	alter table dadosorc add acrescimo float null	 
+	alter tabl e dadosorc add acrescimopercentual float null
+131 - Inclusao de Campo Terminal de Pesquisa
+	alter table lojas add terminalpesquisa_tabelas varchar(100) null	
+
+132 - Tabela de Licenca da App
+
+133 - Inclusao de Campo - Pasta TEF
+	alter table lojas add tef_pasta_req varchar(100)
+	alter table lojas add tef_pasta_resp varchar(100)
+
+134 - Imposto aproximado na Nota	
+
+135 - TEF no PDV
+
+136 - LICENCA PDV
+
+137 - PRE-VENDA PDV
+
+138 - TROCA PDV
+	PERFIL DE ACESSO 	
+		TROCA - Cancelar troca
+		TROCA - Movimentar Estoque na Tela de Troca
+
+139 - LICENCA APLICACAO
+	AJUSTE DAS TRIGGERS
+	INCLUSAO DA TABELA licenca_aplicacao no sincronismo do pdv
+
+140 - TROCA PDV
+	INCLUSAO DAS TABELAS OFF_TROCA E OFF_TROCAITENS NO SINCRONISMO DO PDV
+
+141 - INCLUSAO DO CAMPO
+	PAGTOORC ACRESCIMO
+
+142 - INCLUSAO DA TABELA CHEQUESORCAMENTO NO SINCRONISMO DO PDV
+      INCLUSAO DE off_dadosultimavenda idcliente 
+			
+
+143- INCLUSAO DE CAMPOS
+
+	alter table off_dadosultimavenda add descontoperc float null
+	alter table off_dadosultimavenda add acrescimo_avulso_vlr float null
+	alter table off_dadosultimavenda add acrescimo_pagto_vlr float null
+	alter table off_dadosultimavenda add vendedor varchar(20) null
+
+
+144 - NFE DEVOLUCAO NO SIMPLES COM IMPOSTO NA NOTA
+
+145 - CRIAÇÃO DA PROCEDURE DetalhesDaVenda para o relatorio de venda detalhadas
+
+146 - INCLUSAO DE CAMPO - COMISSIONAMENTO NO ITENSORC
+	ITENSORC CODVENDEDOR	
+
+		alter table dadosorc add naosinc bit null
+		alter table itensorc add naosinc bit null
+		alter table pagtoorc add naosinc bit null
+		alter table parcorc add naosinc bit null
+		alter table dadosorc add mesclagem_nota bigint null
+		alter table dadosorc add mesclagem_seq varchar(20) null
+		alter table itensorc add codvendedor int null
+		alter table itensorc add sequenciaoriginal varchar(20) null
+		alter table itensorc add codigooriginal bigint null
+
+*/
+
+
+
+147 - INCLUSAO DE CAMPO 
+	ITENSMOVESTOQUE ESTOQUEATUAL
+	ITENSMOVESTOQUE ESTOQUEANTERIOR
+	

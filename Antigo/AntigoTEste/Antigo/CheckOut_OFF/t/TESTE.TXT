@@ -1,0 +1,2 @@
+ÿþ[OLEDB]
+Provider=SQLOLEDB.1;Persist Security Info=False;User ID=SA;Initial Catalog=PRINCIPAL;Data Source=MATRIZ

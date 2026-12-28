@@ -1,0 +1,3107 @@
+VERSION 5.00
+Object = "{67397AA1-7FB1-11D0-B148-00A0C922E820}#6.0#0"; "msadodc.ocx"
+Object = "{C932BA88-4374-101B-A56C-00AA003668DC}#1.1#0"; "msmask32.ocx"
+Object = "{BDC217C8-ED16-11CD-956C-0000C04E4C0A}#1.1#0"; "tabctl32.ocx"
+Object = "{831FDD16-0C5C-11D2-A9FC-0000F8754DA1}#2.0#0"; "mscomctl.ocx"
+Object = "{CDE57A40-8B86-11D0-B3C6-00A0C90AEA82}#1.0#0"; "msdatgrd.ocx"
+Object = "{F0D2F211-CCB0-11D0-A316-00AA00688B10}#1.0#0"; "msdatlst.ocx"
+Object = "{FE0065C0-1B7B-11CF-9D53-00AA003C9CB6}#1.1#0"; "comct232.ocx"
+Begin VB.Form cadlojas 
+   BorderStyle     =   3  'Fixed Dialog
+   Caption         =   "Cadastro de Lojas - Contas"
+   ClientHeight    =   7560
+   ClientLeft      =   4680
+   ClientTop       =   2100
+   ClientWidth     =   9615
+   Icon            =   "CadLojas.frx":0000
+   KeyPreview      =   -1  'True
+   LinkTopic       =   "Form3"
+   MaxButton       =   0   'False
+   MinButton       =   0   'False
+   Moveable        =   0   'False
+   ScaleHeight     =   7560
+   ScaleWidth      =   9615
+   StartUpPosition =   2  'CenterScreen
+   Begin TabDlg.SSTab tabPrincipal 
+      Height          =   4575
+      Left            =   75
+      TabIndex        =   89
+      Top             =   1875
+      Width           =   9345
+      _ExtentX        =   16484
+      _ExtentY        =   8070
+      _Version        =   393216
+      Style           =   1
+      Tabs            =   5
+      TabsPerRow      =   5
+      TabHeight       =   520
+      BeginProperty Font {0BE35203-8F91-11CE-9DE3-00AA004BB851} 
+         Name            =   "MS Sans Serif"
+         Size            =   8.25
+         Charset         =   0
+         Weight          =   400
+         Underline       =   0   'False
+         Italic          =   0   'False
+         Strikethrough   =   0   'False
+      EndProperty
+      TabCaption(0)   =   "Cadastro"
+      TabPicture(0)   =   "CadLojas.frx":1CFA
+      Tab(0).ControlEnabled=   -1  'True
+      Tab(0).Control(0)=   "lblLabels(9)"
+      Tab(0).Control(0).Enabled=   0   'False
+      Tab(0).Control(1)=   "lblLabels(8)"
+      Tab(0).Control(1).Enabled=   0   'False
+      Tab(0).Control(2)=   "lblLabels(5)"
+      Tab(0).Control(2).Enabled=   0   'False
+      Tab(0).Control(3)=   "lblLabels(7)"
+      Tab(0).Control(3).Enabled=   0   'False
+      Tab(0).Control(4)=   "lblLabels(6)"
+      Tab(0).Control(4).Enabled=   0   'False
+      Tab(0).Control(5)=   "lblLabels(4)"
+      Tab(0).Control(5).Enabled=   0   'False
+      Tab(0).Control(6)=   "lblLabels(3)"
+      Tab(0).Control(6).Enabled=   0   'False
+      Tab(0).Control(7)=   "lblLabels(2)"
+      Tab(0).Control(7).Enabled=   0   'False
+      Tab(0).Control(8)=   "lblLabels(1)"
+      Tab(0).Control(8).Enabled=   0   'False
+      Tab(0).Control(9)=   "lblLabels(0)"
+      Tab(0).Control(9).Enabled=   0   'False
+      Tab(0).Control(10)=   "lblLabels(40)"
+      Tab(0).Control(10).Enabled=   0   'False
+      Tab(0).Control(11)=   "lblLabels(41)"
+      Tab(0).Control(11).Enabled=   0   'False
+      Tab(0).Control(12)=   "lblLabels(42)"
+      Tab(0).Control(12).Enabled=   0   'False
+      Tab(0).Control(13)=   "lblLabels(43)"
+      Tab(0).Control(13).Enabled=   0   'False
+      Tab(0).Control(14)=   "lblLabels(44)"
+      Tab(0).Control(14).Enabled=   0   'False
+      Tab(0).Control(15)=   "lblLabels(45)"
+      Tab(0).Control(15).Enabled=   0   'False
+      Tab(0).Control(16)=   "lblLabels(46)"
+      Tab(0).Control(16).Enabled=   0   'False
+      Tab(0).Control(17)=   "lblLabels(10)"
+      Tab(0).Control(17).Enabled=   0   'False
+      Tab(0).Control(18)=   "lblLabels(47)"
+      Tab(0).Control(18).Enabled=   0   'False
+      Tab(0).Control(19)=   "lblLabels(26)"
+      Tab(0).Control(19).Enabled=   0   'False
+      Tab(0).Control(20)=   "lblLabels(27)"
+      Tab(0).Control(20).Enabled=   0   'False
+      Tab(0).Control(21)=   "MaskEdBox1"
+      Tab(0).Control(21).Enabled=   0   'False
+      Tab(0).Control(22)=   "txtFields(8)"
+      Tab(0).Control(22).Enabled=   0   'False
+      Tab(0).Control(23)=   "txtFields(7)"
+      Tab(0).Control(23).Enabled=   0   'False
+      Tab(0).Control(24)=   "txtFields(6)"
+      Tab(0).Control(24).Enabled=   0   'False
+      Tab(0).Control(25)=   "txtFields(5)"
+      Tab(0).Control(25).Enabled=   0   'False
+      Tab(0).Control(26)=   "txtFields(4)"
+      Tab(0).Control(26).Enabled=   0   'False
+      Tab(0).Control(27)=   "txtFields(3)"
+      Tab(0).Control(27).Enabled=   0   'False
+      Tab(0).Control(28)=   "txtFields(2)"
+      Tab(0).Control(28).Enabled=   0   'False
+      Tab(0).Control(29)=   "txtFields(1)"
+      Tab(0).Control(29).Enabled=   0   'False
+      Tab(0).Control(30)=   "txtFields(0)"
+      Tab(0).Control(30).Enabled=   0   'False
+      Tab(0).Control(31)=   "txtFields(21)"
+      Tab(0).Control(31).Enabled=   0   'False
+      Tab(0).Control(32)=   "txtFields(22)"
+      Tab(0).Control(32).Enabled=   0   'False
+      Tab(0).Control(33)=   "txtFields(23)"
+      Tab(0).Control(33).Enabled=   0   'False
+      Tab(0).Control(34)=   "txtFields(24)"
+      Tab(0).Control(34).Enabled=   0   'False
+      Tab(0).Control(35)=   "txtFields(25)"
+      Tab(0).Control(35).Enabled=   0   'False
+      Tab(0).Control(36)=   "txtFields(26)"
+      Tab(0).Control(36).Enabled=   0   'False
+      Tab(0).Control(37)=   "txtFields(27)"
+      Tab(0).Control(37).Enabled=   0   'False
+      Tab(0).Control(38)=   "dcRegimeTributario"
+      Tab(0).Control(38).Enabled=   0   'False
+      Tab(0).Control(39)=   "txtFields(9)"
+      Tab(0).Control(39).Enabled=   0   'False
+      Tab(0).Control(40)=   "txtFields(28)"
+      Tab(0).Control(40).Enabled=   0   'False
+      Tab(0).Control(41)=   "txtFields(34)"
+      Tab(0).Control(41).Enabled=   0   'False
+      Tab(0).Control(42)=   "txtFields(35)"
+      Tab(0).Control(42).Enabled=   0   'False
+      Tab(0).ControlCount=   43
+      TabCaption(1)   =   "Configurações"
+      TabPicture(1)   =   "CadLojas.frx":1D16
+      Tab(1).ControlEnabled=   0   'False
+      Tab(1).Control(0)=   "cmdLimparLogo"
+      Tab(1).Control(1)=   "cmdLogo"
+      Tab(1).Control(2)=   "Frame11"
+      Tab(1).Control(3)=   "dcTipoIdUsuario"
+      Tab(1).Control(4)=   "Frame2"
+      Tab(1).Control(5)=   "txtFields(10)"
+      Tab(1).Control(6)=   "txtFields(11)"
+      Tab(1).Control(7)=   "txtFields(13)"
+      Tab(1).Control(8)=   "MaskEdBox2"
+      Tab(1).Control(9)=   "dcTipoIdVendedor"
+      Tab(1).Control(10)=   "imgLogo"
+      Tab(1).Control(11)=   "lblLabels(32)"
+      Tab(1).Control(12)=   "lblLabels(31)"
+      Tab(1).Control(13)=   "lblLabels(11)"
+      Tab(1).Control(14)=   "lblLabels(12)"
+      Tab(1).Control(15)=   "lblLabels(13)"
+      Tab(1).Control(16)=   "lblLabels(19)"
+      Tab(1).ControlCount=   17
+      TabCaption(2)   =   "Métodos de Trabalho"
+      TabPicture(2)   =   "CadLojas.frx":1D32
+      Tab(2).ControlEnabled=   0   'False
+      Tab(2).Control(0)=   "SSTab1"
+      Tab(2).ControlCount=   1
+      TabCaption(3)   =   "Impressoras"
+      TabPicture(3)   =   "CadLojas.frx":1D4E
+      Tab(3).ControlEnabled=   0   'False
+      Tab(3).Control(0)=   "cbModeloComprovante"
+      Tab(3).Control(1)=   "cbRelatorios"
+      Tab(3).Control(2)=   "cbComprovante"
+      Tab(3).Control(3)=   "cbCarne"
+      Tab(3).Control(4)=   "cbOrcamento"
+      Tab(3).Control(5)=   "cbCotacao"
+      Tab(3).Control(6)=   "btCaptura"
+      Tab(3).Control(7)=   "txPortaCotacao"
+      Tab(3).Control(8)=   "txPortaOrc"
+      Tab(3).Control(9)=   "txPortacarne"
+      Tab(3).Control(10)=   "txPortaComprov"
+      Tab(3).Control(11)=   "txPortaRelatorios"
+      Tab(3).Control(12)=   "Label18"
+      Tab(3).Control(13)=   "Label9"
+      Tab(3).Control(14)=   "Label8"
+      Tab(3).Control(15)=   "Label2"
+      Tab(3).Control(16)=   "Label3"
+      Tab(3).Control(17)=   "Label4"
+      Tab(3).Control(18)=   "Label5"
+      Tab(3).Control(19)=   "Label6"
+      Tab(3).Control(20)=   "Label7"
+      Tab(3).Control(21)=   "Label14"
+      Tab(3).ControlCount=   22
+      TabCaption(4)   =   "Loja Ativa"
+      TabPicture(4)   =   "CadLojas.frx":1D6A
+      Tab(4).ControlEnabled=   0   'False
+      Tab(4).Control(0)=   "lsLoas"
+      Tab(4).Control(1)=   "dcFilial"
+      Tab(4).Control(2)=   "txLojaAtivaAtual"
+      Tab(4).Control(3)=   "btAtivaLoja"
+      Tab(4).Control(4)=   "Label24"
+      Tab(4).Control(5)=   "Label13"
+      Tab(4).Control(6)=   "Label11"
+      Tab(4).Control(7)=   "Label10"
+      Tab(4).Control(8)=   "Label12"
+      Tab(4).ControlCount=   9
+      Begin VB.TextBox txtFields 
+         DataField       =   "cofins_aliquota"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   35
+         Left            =   4020
+         TabIndex        =   22
+         Top             =   4080
+         Width           =   1740
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "pis_aliquota"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   34
+         Left            =   1245
+         TabIndex        =   21
+         Top             =   4080
+         Width           =   1155
+      End
+      Begin VB.CommandButton cmdLimparLogo 
+         Caption         =   "Limpar"
+         Height          =   300
+         Left            =   -66495
+         TabIndex        =   202
+         Top             =   1755
+         Width           =   765
+      End
+      Begin VB.CommandButton cmdLogo 
+         Caption         =   "..."
+         Height          =   300
+         Left            =   -68280
+         TabIndex        =   201
+         Top             =   960
+         Width           =   360
+      End
+      Begin VB.Frame Frame11 
+         Caption         =   "Servidor de Email"
+         Height          =   1005
+         Left            =   -74895
+         TabIndex        =   196
+         Top             =   3480
+         Width           =   9165
+         Begin VB.CheckBox Check27 
+            Caption         =   "Servidor Requer SSL"
+            DataField       =   "SMTP_SSL"
+            DataSource      =   "dtgrupo"
+            Height          =   240
+            Left            =   5520
+            TabIndex        =   37
+            Top             =   705
+            Width           =   2610
+         End
+         Begin VB.CheckBox Check26 
+            Caption         =   "Servidor Requer Autenticação"
+            DataField       =   "SMTP_Autenticar"
+            DataSource      =   "dtgrupo"
+            Height          =   240
+            Left            =   2955
+            TabIndex        =   36
+            Top             =   705
+            Width           =   2610
+         End
+         Begin VB.TextBox Text6 
+            DataField       =   "SMTP_Password"
+            DataSource      =   "dtgrupo"
+            Height          =   315
+            IMEMode         =   3  'DISABLE
+            Left            =   1320
+            MaxLength       =   100
+            PasswordChar    =   "#"
+            TabIndex        =   35
+            Top             =   660
+            Width           =   1560
+         End
+         Begin VB.TextBox Text5 
+            DataField       =   "SMTP_UserName"
+            DataSource      =   "dtgrupo"
+            Height          =   315
+            Left            =   6960
+            MaxLength       =   100
+            TabIndex        =   34
+            Top             =   300
+            Width           =   2115
+         End
+         Begin VB.TextBox Text4 
+            DataField       =   "SMTP_Port"
+            DataSource      =   "dtgrupo"
+            Height          =   315
+            Left            =   5415
+            MaxLength       =   5
+            TabIndex        =   33
+            Top             =   300
+            Width           =   795
+         End
+         Begin VB.TextBox Text3 
+            DataField       =   "SMTP_Servidor"
+            DataSource      =   "dtgrupo"
+            Height          =   315
+            Left            =   1320
+            MaxLength       =   100
+            TabIndex        =   32
+            Top             =   285
+            Width           =   3105
+         End
+         Begin VB.Label Label36 
+            Caption         =   "Senha"
+            Height          =   195
+            Left            =   150
+            TabIndex        =   200
+            Top             =   720
+            Width           =   1185
+         End
+         Begin VB.Label Label35 
+            Caption         =   "Usuario"
+            Height          =   195
+            Left            =   6315
+            TabIndex        =   199
+            Top             =   360
+            Width           =   1185
+         End
+         Begin VB.Label Label34 
+            Caption         =   "Porta SMTP"
+            Height          =   195
+            Left            =   4470
+            TabIndex        =   198
+            Top             =   360
+            Width           =   1185
+         End
+         Begin VB.Label Label33 
+            Caption         =   "Servidor SMTP"
+            Height          =   195
+            Left            =   150
+            TabIndex        =   197
+            Top             =   345
+            Width           =   1185
+         End
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "im"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   28
+         Left            =   1260
+         TabIndex        =   18
+         Top             =   3540
+         Width           =   2190
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "IE"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   9
+         Left            =   3960
+         TabIndex        =   16
+         Top             =   3090
+         Width           =   1740
+      End
+      Begin MSDataListLib.DataCombo dcRegimeTributario 
+         DataField       =   "regimetributario"
+         DataSource      =   "dtgrupo"
+         Height          =   315
+         Left            =   6795
+         TabIndex        =   20
+         Top             =   3600
+         Width           =   2400
+         _ExtentX        =   4233
+         _ExtentY        =   556
+         _Version        =   393216
+         ListField       =   "nome"
+         BoundColumn     =   "codigo"
+         Text            =   ""
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "cnae"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   27
+         Left            =   4005
+         TabIndex        =   19
+         Top             =   3585
+         Width           =   1740
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "IEst"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   26
+         Left            =   7170
+         TabIndex        =   17
+         Top             =   3075
+         Width           =   1965
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "nomefantasia"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   25
+         Left            =   6540
+         TabIndex        =   3
+         Top             =   765
+         Width           =   2610
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "cep"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   24
+         Left            =   7590
+         TabIndex        =   12
+         Top             =   2205
+         Width           =   1530
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "codigocidade"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   23
+         Left            =   1260
+         TabIndex        =   9
+         Top             =   2160
+         Width           =   720
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "complemento"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   22
+         Left            =   6240
+         TabIndex        =   8
+         Top             =   1695
+         Width           =   2880
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "numero"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   21
+         Left            =   4830
+         TabIndex        =   7
+         Top             =   1680
+         Width           =   795
+      End
+      Begin MSDataListLib.DataList lsLoas 
+         Height          =   2940
+         Left            =   -74520
+         TabIndex        =   165
+         Top             =   840
+         Width           =   3495
+         _ExtentX        =   6165
+         _ExtentY        =   5186
+         _Version        =   393216
+         BeginProperty Font {0BE35203-8F91-11CE-9DE3-00AA004BB851} 
+            Name            =   "MS Sans Serif"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+      End
+      Begin MSDataListLib.DataCombo dcFilial 
+         Height          =   315
+         Left            =   -74040
+         TabIndex        =   163
+         Top             =   3840
+         Width           =   3015
+         _ExtentX        =   5318
+         _ExtentY        =   556
+         _Version        =   393216
+         Style           =   2
+         Text            =   ""
+      End
+      Begin VB.ComboBox cbModeloComprovante 
+         Height          =   315
+         ItemData        =   "CadLojas.frx":1D86
+         Left            =   -69615
+         List            =   "CadLojas.frx":1D90
+         TabIndex        =   148
+         Top             =   3855
+         Width           =   2250
+      End
+      Begin MSDataListLib.DataCombo dcTipoIdUsuario 
+         DataField       =   "TipoIdentificacaoUsuario"
+         DataSource      =   "dtgrupo"
+         Height          =   315
+         Left            =   -72615
+         TabIndex        =   27
+         Top             =   1320
+         Width           =   2205
+         _ExtentX        =   3889
+         _ExtentY        =   556
+         _Version        =   393216
+         Style           =   2
+         BoundColumn     =   "Codigo"
+         Text            =   ""
+      End
+      Begin VB.ComboBox cbRelatorios 
+         Height          =   315
+         Left            =   -72240
+         TabIndex        =   88
+         Text            =   "cbRelatorios"
+         Top             =   3465
+         Width           =   2355
+      End
+      Begin VB.ComboBox cbComprovante 
+         Height          =   315
+         Left            =   -72240
+         TabIndex        =   87
+         Text            =   "cbComprovante"
+         Top             =   2865
+         Width           =   2355
+      End
+      Begin VB.ComboBox cbCarne 
+         Height          =   315
+         Left            =   -72240
+         TabIndex        =   86
+         Text            =   "cbCarne"
+         Top             =   2280
+         Width           =   2355
+      End
+      Begin VB.ComboBox cbOrcamento 
+         Height          =   315
+         Left            =   -72240
+         TabIndex        =   85
+         Text            =   "cbOrcamento"
+         Top             =   1680
+         Width           =   2355
+      End
+      Begin VB.ComboBox cbCotacao 
+         Height          =   315
+         Left            =   -72240
+         TabIndex        =   84
+         Text            =   "cbCotacao"
+         Top             =   1080
+         Width           =   2355
+      End
+      Begin VB.TextBox txLojaAtivaAtual 
+         Alignment       =   2  'Center
+         BeginProperty Font 
+            Name            =   "Arial"
+            Size            =   8.25
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   315
+         Left            =   -70320
+         Locked          =   -1  'True
+         TabIndex        =   81
+         Top             =   1320
+         Width           =   4095
+      End
+      Begin VB.CommandButton btAtivaLoja 
+         Caption         =   "&Ativar Loja"
+         BeginProperty Font 
+            Name            =   "Arial"
+            Size            =   8.25
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   375
+         Left            =   -69300
+         TabIndex        =   80
+         Top             =   3765
+         Width           =   2055
+      End
+      Begin VB.CommandButton btCaptura 
+         Caption         =   "Gravar"
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   8.25
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   300
+         Left            =   -67245
+         TabIndex        =   76
+         Top             =   3855
+         Width           =   945
+      End
+      Begin VB.TextBox txPortaCotacao 
+         Height          =   285
+         Left            =   -69600
+         Locked          =   -1  'True
+         TabIndex        =   73
+         Top             =   1095
+         Width           =   2250
+      End
+      Begin VB.TextBox txPortaOrc 
+         Height          =   285
+         Left            =   -69600
+         Locked          =   -1  'True
+         TabIndex        =   72
+         Top             =   1695
+         Width           =   2250
+      End
+      Begin VB.TextBox txPortacarne 
+         Height          =   285
+         Left            =   -69600
+         Locked          =   -1  'True
+         TabIndex        =   71
+         Top             =   2280
+         Width           =   2250
+      End
+      Begin VB.TextBox txPortaComprov 
+         Height          =   285
+         Left            =   -69600
+         Locked          =   -1  'True
+         TabIndex        =   70
+         Top             =   2880
+         Width           =   2250
+      End
+      Begin VB.TextBox txPortaRelatorios 
+         Height          =   285
+         Left            =   -69600
+         Locked          =   -1  'True
+         TabIndex        =   69
+         Top             =   3480
+         Width           =   2250
+      End
+      Begin VB.Frame Frame2 
+         Caption         =   "Impressões"
+         BeginProperty Font 
+            Name            =   "Arial"
+            Size            =   8.25
+            Charset         =   0
+            Weight          =   400
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   1485
+         Left            =   -74880
+         TabIndex        =   58
+         Top             =   1980
+         Width           =   8805
+         Begin VB.ComboBox cbTipoCalc 
+            DataField       =   "ArredondamentoOuTrucamento"
+            DataSource      =   "dtgrupo"
+            Height          =   315
+            ItemData        =   "CadLojas.frx":1DB8
+            Left            =   6240
+            List            =   "CadLojas.frx":1DC2
+            TabIndex        =   193
+            Top             =   180
+            Width           =   2430
+         End
+         Begin VB.ComboBox Combo5 
+            DataField       =   "PadraoImpressao"
+            DataSource      =   "dtgrupo"
+            Height          =   315
+            ItemData        =   "CadLojas.frx":1DE3
+            Left            =   4485
+            List            =   "CadLojas.frx":1DED
+            TabIndex        =   31
+            Text            =   "Bobina (Mini-Impressora)"
+            Top             =   1080
+            Width           =   2895
+         End
+         Begin VB.TextBox txtFields 
+            DataField       =   "mensagem"
+            DataSource      =   "dtgrupo"
+            Height          =   285
+            Index           =   12
+            Left            =   1845
+            MaxLength       =   100
+            TabIndex        =   29
+            Top             =   210
+            Width           =   2535
+         End
+         Begin VB.ComboBox Combo3 
+            DataField       =   "campoimpressonota"
+            DataSource      =   "dtgrupo"
+            Height          =   315
+            ItemData        =   "CadLojas.frx":1E15
+            Left            =   4485
+            List            =   "CadLojas.frx":1E25
+            TabIndex        =   30
+            Text            =   "Combo3"
+            Top             =   675
+            Width           =   2880
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "ECF Tipo Calculo Total"
+            Height          =   195
+            Index           =   49
+            Left            =   4500
+            TabIndex        =   194
+            Top             =   270
+            Width           =   1635
+         End
+         Begin VB.Label lblLabels 
+            Caption         =   "Padrão de Impressão nas telas de Venda e Conrole de Caixa:"
+            Height          =   195
+            Index           =   23
+            Left            =   90
+            TabIndex        =   61
+            Top             =   1080
+            Width           =   4335
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Mensagem ECF"
+            Height          =   195
+            Index           =   18
+            Left            =   120
+            TabIndex        =   60
+            Top             =   255
+            Width           =   1125
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Identificador do Produto Impresso no Comprovante"
+            Height          =   195
+            Index           =   20
+            Left            =   75
+            TabIndex        =   59
+            Top             =   720
+            Width           =   3585
+         End
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "TIPO"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   10
+         Left            =   -73065
+         TabIndex        =   24
+         Top             =   615
+         Width           =   645
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "INCIDENCIA"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   11
+         Left            =   -70755
+         TabIndex        =   25
+         Top             =   630
+         Width           =   645
+      End
+      Begin VB.TextBox txtFields 
+         BackColor       =   &H00E0E0E0&
+         DataField       =   "caminhologo"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   13
+         Left            =   -73545
+         Locked          =   -1  'True
+         MaxLength       =   100
+         TabIndex        =   26
+         Top             =   975
+         Width           =   5250
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "Codigo"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   0
+         Left            =   1275
+         Locked          =   -1  'True
+         TabIndex        =   1
+         Top             =   675
+         Width           =   660
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "Nome"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   1
+         Left            =   3000
+         TabIndex        =   2
+         Top             =   720
+         Width           =   2790
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "adm"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   2
+         Left            =   1275
+         TabIndex        =   4
+         Top             =   1170
+         Width           =   4620
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "ENDERECO"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   3
+         Left            =   1260
+         TabIndex        =   6
+         Top             =   1665
+         Width           =   3030
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "BAIRRO"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   4
+         Left            =   5415
+         TabIndex        =   11
+         Top             =   2190
+         Width           =   1635
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "CIDADE"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   5
+         Left            =   1995
+         TabIndex        =   10
+         Top             =   2175
+         Width           =   2820
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "ESTADO"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   6
+         Left            =   1260
+         TabIndex        =   13
+         Top             =   2625
+         Width           =   2955
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "FONE"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   7
+         Left            =   5415
+         TabIndex        =   14
+         Top             =   2670
+         Width           =   2220
+      End
+      Begin VB.TextBox txtFields 
+         DataField       =   "CNPJ"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Index           =   8
+         Left            =   1260
+         TabIndex        =   15
+         Top             =   3075
+         Width           =   2250
+      End
+      Begin MSMask.MaskEdBox MaskEdBox1 
+         DataField       =   "Data"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Left            =   7770
+         TabIndex        =   5
+         Top             =   1170
+         Width           =   1365
+         _ExtentX        =   2408
+         _ExtentY        =   503
+         _Version        =   393216
+         Format          =   "dd/mm/yyyy"
+         PromptChar      =   "_"
+      End
+      Begin MSMask.MaskEdBox MaskEdBox2 
+         DataField       =   "JUROS"
+         DataSource      =   "dtgrupo"
+         Height          =   285
+         Left            =   -74790
+         TabIndex        =   23
+         Top             =   615
+         Width           =   1125
+         _ExtentX        =   1984
+         _ExtentY        =   503
+         _Version        =   393216
+         Format          =   "#,##0.00;(#,##0.00)"
+         PromptChar      =   "_"
+      End
+      Begin TabDlg.SSTab SSTab1 
+         Height          =   4020
+         Left            =   -74850
+         TabIndex        =   90
+         Top             =   405
+         Width           =   9030
+         _ExtentX        =   15928
+         _ExtentY        =   7091
+         _Version        =   393216
+         Style           =   1
+         Tabs            =   8
+         TabsPerRow      =   8
+         TabHeight       =   520
+         TabCaption(0)   =   "Vendas"
+         TabPicture(0)   =   "CadLojas.frx":1E74
+         Tab(0).ControlEnabled=   -1  'True
+         Tab(0).Control(0)=   "lblLabels(24)"
+         Tab(0).Control(0).Enabled=   0   'False
+         Tab(0).Control(1)=   "DataCombo1"
+         Tab(0).Control(1).Enabled=   0   'False
+         Tab(0).Control(2)=   "Frame4"
+         Tab(0).Control(2).Enabled=   0   'False
+         Tab(0).Control(3)=   "TreeOpcoes1"
+         Tab(0).Control(3).Enabled=   0   'False
+         Tab(0).ControlCount=   4
+         TabCaption(1)   =   "Check-Out"
+         TabPicture(1)   =   "CadLojas.frx":1E90
+         Tab(1).ControlEnabled=   0   'False
+         Tab(1).Control(0)=   "lblLabels(14)"
+         Tab(1).Control(1)=   "dcTabelaPrecoPadrao"
+         Tab(1).Control(2)=   "Frame8"
+         Tab(1).ControlCount=   3
+         TabCaption(2)   =   "Cotação/Orçamento/Venda"
+         TabPicture(2)   =   "CadLojas.frx":1EAC
+         Tab(2).ControlEnabled=   0   'False
+         Tab(2).Control(0)=   "lblLabels(21)"
+         Tab(2).Control(1)=   "Label15"
+         Tab(2).Control(2)=   "Label16"
+         Tab(2).Control(3)=   "Label17"
+         Tab(2).Control(4)=   "lblLabels(17)"
+         Tab(2).Control(5)=   "lblLabels(22)"
+         Tab(2).Control(6)=   "lblLabels(25)"
+         Tab(2).Control(7)=   "lblLabels(30)"
+         Tab(2).Control(8)=   "lblLabels(33)"
+         Tab(2).Control(9)=   "lblLabels(37)"
+         Tab(2).Control(10)=   "lblLabels(50)"
+         Tab(2).Control(11)=   "lblLabels(51)"
+         Tab(2).Control(12)=   "dcTipoReset"
+         Tab(2).Control(13)=   "Frame7"
+         Tab(2).Control(14)=   "Frame6"
+         Tab(2).Control(15)=   "txtFields(15)"
+         Tab(2).Control(16)=   "txtComprovanteCotacao"
+         Tab(2).Control(17)=   "txtComprovanteOrc"
+         Tab(2).Control(18)=   "txtComprovanteVda"
+         Tab(2).Control(19)=   "cmdProcurarArquivoCotacao"
+         Tab(2).Control(20)=   "cmdProcurarArquivoOrc"
+         Tab(2).Control(21)=   "cmdProcuraComprovanteVda"
+         Tab(2).Control(22)=   "txtFields(14)"
+         Tab(2).Control(23)=   "txtFields(16)"
+         Tab(2).Control(24)=   "cbUltimoCamposGrid"
+         Tab(2).Control(25)=   "txtFields(17)"
+         Tab(2).Control(26)=   "txtFields(20)"
+         Tab(2).Control(27)=   "Combo4"
+         Tab(2).Control(28)=   "txtFields(33)"
+         Tab(2).Control(29)=   "cmdConfigurarGrid"
+         Tab(2).ControlCount=   30
+         TabCaption(3)   =   "Multi-Loja"
+         TabPicture(3)   =   "CadLojas.frx":1EC8
+         Tab(3).ControlEnabled=   0   'False
+         Tab(3).Control(0)=   "cmdGerarArquivoFilial"
+         Tab(3).Control(1)=   "Frame5"
+         Tab(3).Control(2)=   "dcFilialPadrao"
+         Tab(3).Control(3)=   "dcLojaFilial"
+         Tab(3).Control(4)=   "lblLabels(36)"
+         Tab(3).Control(5)=   "lblLabels(34)"
+         Tab(3).ControlCount=   6
+         TabCaption(4)   =   "Estoque"
+         TabPicture(4)   =   "CadLojas.frx":1EE4
+         Tab(4).ControlEnabled=   0   'False
+         Tab(4).Control(0)=   "Frame3"
+         Tab(4).ControlCount=   1
+         TabCaption(5)   =   "Cartão Fidelidade"
+         TabPicture(5)   =   "CadLojas.frx":1F00
+         Tab(5).ControlEnabled=   0   'False
+         Tab(5).Control(0)=   "Frame9"
+         Tab(5).ControlCount=   1
+         TabCaption(6)   =   "NFE"
+         TabPicture(6)   =   "CadLojas.frx":1F1C
+         Tab(6).ControlEnabled=   0   'False
+         Tab(6).Control(0)=   "Frame10"
+         Tab(6).ControlCount=   1
+         TabCaption(7)   =   "TEF"
+         TabPicture(7)   =   "CadLojas.frx":1F38
+         Tab(7).ControlEnabled=   0   'False
+         Tab(7).Control(0)=   "Command1"
+         Tab(7).Control(1)=   "txtPastaResp"
+         Tab(7).Control(2)=   "cmdPasta"
+         Tab(7).Control(3)=   "txtPastaReq"
+         Tab(7).Control(4)=   "Text2"
+         Tab(7).Control(5)=   "Label39"
+         Tab(7).Control(6)=   "Label38"
+         Tab(7).Control(7)=   "lblLabels(48)"
+         Tab(7).ControlCount=   8
+         Begin VB.CommandButton cmdConfigurarGrid 
+            Caption         =   "Configurar Grid (Cotação/Orçamento/Venda)"
+            Height          =   390
+            Left            =   -74895
+            TabIndex        =   125
+            Top             =   3570
+            Width           =   3825
+         End
+         Begin MSComctlLib.TreeView TreeOpcoes1 
+            Height          =   2505
+            Left            =   90
+            TabIndex        =   213
+            Top             =   480
+            Width           =   8865
+            _ExtentX        =   15637
+            _ExtentY        =   4419
+            _Version        =   393217
+            LabelEdit       =   1
+            LineStyle       =   1
+            Style           =   7
+            ImageList       =   "ImageList1"
+            Appearance      =   1
+            BeginProperty Font {0BE35203-8F91-11CE-9DE3-00AA004BB851} 
+               Name            =   "MS Sans Serif"
+               Size            =   9.75
+               Charset         =   0
+               Weight          =   700
+               Underline       =   0   'False
+               Italic          =   0   'False
+               Strikethrough   =   0   'False
+            EndProperty
+         End
+         Begin VB.CommandButton Command1 
+            Appearance      =   0  'Flat
+            Caption         =   "..."
+            Height          =   315
+            Left            =   -67500
+            TabIndex        =   212
+            Top             =   1365
+            Width           =   660
+         End
+         Begin VB.TextBox txtPastaResp 
+            BackColor       =   &H00FFFFFF&
+            DataField       =   "tef_pasta_resp"
+            DataSource      =   "dtgrupo"
+            Height          =   285
+            Left            =   -70725
+            TabIndex        =   210
+            Text            =   "C:\TEF_DIAL\RESP"
+            Top             =   1365
+            Width           =   3270
+         End
+         Begin VB.CommandButton cmdPasta 
+            Appearance      =   0  'Flat
+            Caption         =   "..."
+            Height          =   315
+            Left            =   -71460
+            TabIndex        =   209
+            Top             =   1320
+            Width           =   660
+         End
+         Begin VB.TextBox txtPastaReq 
+            BackColor       =   &H00FFFFFF&
+            DataField       =   "tef_pasta_req"
+            DataSource      =   "dtgrupo"
+            Height          =   285
+            Left            =   -74685
+            TabIndex        =   208
+            Text            =   "C:\TEF_DIAL\REQ"
+            Top             =   1320
+            Width           =   3270
+         End
+         Begin VB.TextBox Text2 
+            DataField       =   "tipotef"
+            DataSource      =   "dtgrupo"
+            Height          =   285
+            Left            =   -72300
+            TabIndex        =   204
+            Text            =   "1"
+            Top             =   615
+            Width           =   645
+         End
+         Begin VB.TextBox txtFields 
+            DataField       =   "QTMAXIMA"
+            DataSource      =   "dtgrupo"
+            Height          =   285
+            Index           =   33
+            Left            =   -72780
+            TabIndex        =   120
+            Top             =   2565
+            Width           =   645
+         End
+         Begin VB.ComboBox Combo4 
+            DataField       =   "ArredondamentoOuTrucamento"
+            DataSource      =   "dtgrupo"
+            Height          =   315
+            ItemData        =   "CadLojas.frx":1F54
+            Left            =   -69630
+            List            =   "CadLojas.frx":1F5E
+            Style           =   2  'Dropdown List
+            TabIndex        =   121
+            Top             =   2475
+            Width           =   3585
+         End
+         Begin VB.Frame Frame10 
+            Caption         =   "Configuração NFE"
+            BeginProperty Font 
+               Name            =   "MS Sans Serif"
+               Size            =   8.25
+               Charset         =   0
+               Weight          =   700
+               Underline       =   0   'False
+               Italic          =   0   'False
+               Strikethrough   =   0   'False
+            EndProperty
+            Height          =   3315
+            Left            =   -74760
+            TabIndex        =   175
+            Top             =   510
+            Width           =   8490
+            Begin VB.CommandButton cmdAlterarSeq 
+               Caption         =   "Alterar Sequencia"
+               BeginProperty Font 
+                  Name            =   "MS Sans Serif"
+                  Size            =   8.25
+                  Charset         =   0
+                  Weight          =   700
+                  Underline       =   0   'False
+                  Italic          =   0   'False
+                  Strikethrough   =   0   'False
+               EndProperty
+               Height          =   330
+               Left            =   3495
+               TabIndex        =   190
+               Top             =   2715
+               Width           =   1650
+            End
+            Begin VB.TextBox txtFields 
+               BackColor       =   &H00E0E0E0&
+               DataField       =   "nfe_numeronota"
+               DataSource      =   "dtgrupo"
+               Height          =   285
+               Index           =   32
+               Left            =   2070
+               Locked          =   -1  'True
+               TabIndex        =   188
+               Top             =   2745
+               Width           =   1395
+            End
+            Begin VB.TextBox txtFields 
+               DataField       =   "nfe_serie"
+               DataSource      =   "dtgrupo"
+               Height          =   285
+               Index           =   31
+               Left            =   2085
+               TabIndex        =   186
+               Text            =   "55"
+               Top             =   2400
+               Width           =   840
+            End
+            Begin VB.TextBox txtFields 
+               DataField       =   "nfe_modelo"
+               DataSource      =   "dtgrupo"
+               Height          =   285
+               Index           =   30
+               Left            =   2085
+               TabIndex        =   185
+               Text            =   "1"
+               Top             =   2055
+               Width           =   840
+            End
+            Begin VB.TextBox txtFields 
+               DataField       =   "nfe_natureza_op"
+               DataSource      =   "dtgrupo"
+               Height          =   285
+               Index           =   29
+               Left            =   2085
+               TabIndex        =   183
+               Text            =   "VENDA DENTRO DO ESTADO"
+               Top             =   1635
+               Width           =   2580
+            End
+            Begin MSDataListLib.DataCombo cbAmbiente 
+               DataField       =   "nfe_ambiente"
+               DataSource      =   "dtgrupo"
+               Height          =   315
+               Left            =   2100
+               TabIndex        =   177
+               Top             =   345
+               Width           =   2025
+               _ExtentX        =   3572
+               _ExtentY        =   556
+               _Version        =   393216
+               ListField       =   "Nome"
+               BoundColumn     =   "Codigo"
+               Text            =   ""
+            End
+            Begin MSDataListLib.DataCombo cbUFFG 
+               DataField       =   "nfe_uf"
+               DataSource      =   "dtgrupo"
+               Height          =   315
+               Left            =   2085
+               TabIndex        =   178
+               Top             =   765
+               Width           =   600
+               _ExtentX        =   1058
+               _ExtentY        =   556
+               _Version        =   393216
+               Style           =   2
+               ListField       =   "Nome"
+               BoundColumn     =   "Codigo"
+               Text            =   ""
+            End
+            Begin MSDataListLib.DataCombo cbMunicipioFatoGerador 
+               DataField       =   "nfe_municipio_fg"
+               DataSource      =   "dtgrupo"
+               Height          =   315
+               Left            =   2085
+               TabIndex        =   180
+               Top             =   1185
+               Width           =   2055
+               _ExtentX        =   3625
+               _ExtentY        =   556
+               _Version        =   393216
+               Style           =   2
+               ListField       =   "Nome"
+               BoundColumn     =   "Codigo"
+               Text            =   ""
+            End
+            Begin MSDataListLib.DataCombo cbVersaoLayOut 
+               DataField       =   "nfe_versaoLayout"
+               DataSource      =   "dtgrupo"
+               Height          =   315
+               Left            =   5820
+               TabIndex        =   191
+               Top             =   375
+               Width           =   2025
+               _ExtentX        =   3572
+               _ExtentY        =   556
+               _Version        =   393216
+               Style           =   2
+               ListField       =   "Nome"
+               BoundColumn     =   "IdLayOut"
+               Text            =   ""
+            End
+            Begin VB.Label Label32 
+               Caption         =   "Versão do LayOut"
+               Height          =   240
+               Left            =   4410
+               TabIndex        =   192
+               Top             =   420
+               Width           =   1515
+            End
+            Begin VB.Label Label31 
+               Caption         =   "Numero Nota Fiscal"
+               Height          =   240
+               Left            =   240
+               TabIndex        =   189
+               Top             =   2820
+               Width           =   1800
+            End
+            Begin VB.Label Label30 
+               Caption         =   "Serie"
+               Height          =   240
+               Left            =   255
+               TabIndex        =   187
+               Top             =   2475
+               Width           =   1800
+            End
+            Begin VB.Label Label29 
+               Caption         =   "Modelo"
+               Height          =   240
+               Left            =   255
+               TabIndex        =   184
+               Top             =   2130
+               Width           =   1800
+            End
+            Begin VB.Label Label28 
+               Caption         =   "Natureza de Operação"
+               Height          =   240
+               Left            =   255
+               TabIndex        =   182
+               Top             =   1710
+               Width           =   1800
+            End
+            Begin VB.Label Label27 
+               Caption         =   "Municipo Fato Gerador"
+               Height          =   240
+               Left            =   255
+               TabIndex        =   181
+               Top             =   1245
+               Width           =   1800
+            End
+            Begin VB.Label Label26 
+               Caption         =   "UF Fato Gerador"
+               Height          =   240
+               Left            =   255
+               TabIndex        =   179
+               Top             =   840
+               Width           =   1515
+            End
+            Begin VB.Label Label25 
+               Caption         =   "Tipo de Ambiente"
+               Height          =   240
+               Left            =   255
+               TabIndex        =   176
+               Top             =   420
+               Width           =   1515
+            End
+         End
+         Begin VB.CommandButton cmdGerarArquivoFilial 
+            Caption         =   "Gerar Arq. Filial"
+            BeginProperty Font 
+               Name            =   "MS Sans Serif"
+               Size            =   9.75
+               Charset         =   0
+               Weight          =   700
+               Underline       =   0   'False
+               Italic          =   0   'False
+               Strikethrough   =   0   'False
+            EndProperty
+            Height          =   870
+            Left            =   -71625
+            TabIndex        =   162
+            Top             =   2955
+            Width           =   1995
+         End
+         Begin VB.TextBox txtFields 
+            DataField       =   "tamanhocodigocliente"
+            DataSource      =   "dtgrupo"
+            Height          =   285
+            Index           =   20
+            Left            =   -73125
+            TabIndex        =   113
+            Top             =   1050
+            Width           =   645
+         End
+         Begin VB.Frame Frame9 
+            Caption         =   "Configuração do Pontuação"
+            Height          =   3375
+            Left            =   -74910
+            TabIndex        =   154
+            Top             =   450
+            Width           =   8805
+            Begin VB.TextBox txtFields 
+               DataField       =   "limitebonus"
+               DataSource      =   "dtgrupo"
+               Height          =   285
+               Index           =   19
+               Left            =   5160
+               TabIndex        =   157
+               Top             =   375
+               Width           =   645
+            End
+            Begin VB.TextBox txtFields 
+               DataField       =   "percentualbonus"
+               DataSource      =   "dtgrupo"
+               Height          =   285
+               Index           =   18
+               Left            =   2265
+               TabIndex        =   156
+               Top             =   375
+               Width           =   645
+            End
+            Begin VB.Label Label23 
+               Caption         =   "Limite para acúmulo do bonus"
+               Height          =   300
+               Left            =   2970
+               TabIndex        =   158
+               Top             =   420
+               Width           =   2205
+            End
+            Begin VB.Label Label22 
+               Caption         =   "Percentual Para Acumular"
+               Height          =   300
+               Left            =   285
+               TabIndex        =   155
+               Top             =   420
+               Width           =   2205
+            End
+         End
+         Begin VB.Frame Frame8 
+            Caption         =   "Configuração Balança"
+            BeginProperty Font 
+               Name            =   "MS Sans Serif"
+               Size            =   8.25
+               Charset         =   0
+               Weight          =   700
+               Underline       =   0   'False
+               Italic          =   0   'False
+               Strikethrough   =   0   'False
+            EndProperty
+            Height          =   2190
+            Left            =   -74805
+            TabIndex        =   150
+            Top             =   1500
+            Width           =   3555
+            Begin VB.ComboBox Combo1 
+               DataField       =   "Balanca_posicaozeros"
+               DataSource      =   "dtgrupo"
+               Height          =   315
+               ItemData        =   "CadLojas.frx":1F7F
+               Left            =   2265
+               List            =   "CadLojas.frx":1F89
+               TabIndex        =   95
+               Top             =   1665
+               Width           =   1155
+            End
+            Begin VB.ComboBox Combo2 
+               DataField       =   "Balanca_Qt_Peso"
+               DataSource      =   "dtgrupo"
+               Height          =   315
+               ItemData        =   "CadLojas.frx":1FA0
+               Left            =   2280
+               List            =   "CadLojas.frx":1FAA
+               TabIndex        =   94
+               Top             =   1140
+               Width           =   1155
+            End
+            Begin VB.TextBox Text1 
+               DataField       =   "Balanca_qtdigitoscodigo"
+               DataSource      =   "dtgrupo"
+               Height          =   300
+               Left            =   2715
+               TabIndex        =   93
+               Top             =   465
+               Width           =   690
+            End
+            Begin VB.Label Label20 
+               Caption         =   "Posição do Código"
+               Height          =   255
+               Left            =   90
+               TabIndex        =   153
+               Top             =   1695
+               Width           =   2145
+            End
+            Begin VB.Label Label21 
+               Caption         =   "Imprimir no Codigo de Barra"
+               Height          =   255
+               Left            =   105
+               TabIndex        =   152
+               Top             =   1170
+               Width           =   2010
+            End
+            Begin VB.Label Label19 
+               Caption         =   "Tam Código Produto - EAN13(1-6)"
+               Height          =   255
+               Left            =   90
+               TabIndex        =   151
+               Top             =   525
+               Width           =   2550
+            End
+         End
+         Begin VB.TextBox txtFields 
+            DataField       =   "TipoResetSequencialVenda"
+            DataSource      =   "dtgrupo"
+            Height          =   285
+            Index           =   17
+            Left            =   -72450
+            TabIndex        =   118
+            Top             =   2205
+            Width           =   330
+         End
+         Begin VB.ComboBox cbUltimoCamposGrid 
+            DataField       =   "UltimoCampoGridCotOrcVenda"
+            DataSource      =   "dtgrupo"
+            Height          =   315
+            ItemData        =   "CadLojas.frx":1FBB
+            Left            =   -72450
+            List            =   "CadLojas.frx":1FCE
+            Style           =   2  'Dropdown List
+            TabIndex        =   117
+            Top             =   1740
+            Width           =   2370
+         End
+         Begin VB.TextBox txtFields 
+            DataField       =   "arredondamento_desc"
+            DataSource      =   "dtgrupo"
+            Height          =   285
+            Index           =   16
+            Left            =   -70455
+            TabIndex        =   116
+            Top             =   1395
+            Width           =   375
+         End
+         Begin VB.TextBox txtFields 
+            DataField       =   "NumeroMaximoItensOrcamento"
+            DataSource      =   "dtgrupo"
+            Height          =   285
+            Index           =   14
+            Left            =   -73125
+            TabIndex        =   115
+            Top             =   1365
+            Width           =   645
+         End
+         Begin VB.CommandButton cmdProcuraComprovanteVda 
+            Caption         =   "..."
+            Height          =   285
+            Left            =   -66570
+            TabIndex        =   138
+            Top             =   3180
+            Width           =   420
+         End
+         Begin VB.CommandButton cmdProcurarArquivoOrc 
+            Caption         =   "..."
+            Height          =   285
+            Left            =   -69705
+            TabIndex        =   137
+            Top             =   3180
+            Width           =   420
+         End
+         Begin VB.CommandButton cmdProcurarArquivoCotacao 
+            Caption         =   "..."
+            Height          =   285
+            Left            =   -72690
+            TabIndex        =   136
+            Top             =   3180
+            Width           =   420
+         End
+         Begin VB.TextBox txtComprovanteVda 
+            DataField       =   "ArquivoComprovanteVenda"
+            DataSource      =   "dtgrupo"
+            Height          =   285
+            Left            =   -69255
+            TabIndex        =   124
+            Top             =   3180
+            Width           =   2700
+         End
+         Begin VB.TextBox txtComprovanteOrc 
+            DataField       =   "ArquivoComprovanteOrcamento"
+            DataSource      =   "dtgrupo"
+            Height          =   285
+            Left            =   -72240
+            TabIndex        =   123
+            Top             =   3180
+            Width           =   2505
+         End
+         Begin VB.TextBox txtComprovanteCotacao 
+            DataField       =   "ArquivoComprovanteCotacao"
+            DataSource      =   "dtgrupo"
+            Height          =   285
+            Left            =   -74910
+            TabIndex        =   122
+            Top             =   3180
+            Width           =   2220
+         End
+         Begin VB.TextBox txtFields 
+            DataField       =   "descontomaximo"
+            DataSource      =   "dtgrupo"
+            Height          =   285
+            Index           =   15
+            Left            =   -70830
+            TabIndex        =   114
+            Top             =   1035
+            Width           =   645
+         End
+         Begin VB.Frame Frame5 
+            Caption         =   "Cadastro de Locais de Estoque"
+            Height          =   1890
+            Left            =   -74325
+            TabIndex        =   106
+            Top             =   990
+            Width           =   7230
+            Begin VB.CommandButton Command2 
+               Caption         =   "&Remover Local"
+               Height          =   330
+               Left            =   5865
+               TabIndex        =   109
+               Top             =   1050
+               Width           =   1260
+            End
+            Begin VB.CommandButton cmdNovaFilial 
+               Caption         =   "N&ova Local"
+               Height          =   330
+               Left            =   5865
+               TabIndex        =   108
+               Top             =   555
+               Width           =   1260
+            End
+            Begin MSDataGridLib.DataGrid dbgFiliais 
+               Bindings        =   "CadLojas.frx":1FFE
+               Height          =   1410
+               Left            =   285
+               TabIndex        =   107
+               Top             =   285
+               Width           =   5535
+               _ExtentX        =   9763
+               _ExtentY        =   2487
+               _Version        =   393216
+               AllowUpdate     =   0   'False
+               HeadLines       =   1
+               RowHeight       =   15
+               FormatLocked    =   -1  'True
+               BeginProperty HeadFont {0BE35203-8F91-11CE-9DE3-00AA004BB851} 
+                  Name            =   "MS Sans Serif"
+                  Size            =   8.25
+                  Charset         =   0
+                  Weight          =   400
+                  Underline       =   0   'False
+                  Italic          =   0   'False
+                  Strikethrough   =   0   'False
+               EndProperty
+               BeginProperty Font {0BE35203-8F91-11CE-9DE3-00AA004BB851} 
+                  Name            =   "MS Sans Serif"
+                  Size            =   8.25
+                  Charset         =   0
+                  Weight          =   400
+                  Underline       =   0   'False
+                  Italic          =   0   'False
+                  Strikethrough   =   0   'False
+               EndProperty
+               ColumnCount     =   2
+               BeginProperty Column00 
+                  DataField       =   "CodigoFilial"
+                  Caption         =   "Cód. Local Est."
+                  BeginProperty DataFormat {6D835690-900B-11D0-9484-00A0C91110ED} 
+                     Type            =   0
+                     Format          =   ""
+                     HaveTrueFalseNull=   0
+                     FirstDayOfWeek  =   0
+                     FirstWeekOfYear =   0
+                     LCID            =   1046
+                     SubFormatType   =   0
+                  EndProperty
+               EndProperty
+               BeginProperty Column01 
+                  DataField       =   "NomeFilial"
+                  Caption         =   "Nome Loc. Estoque"
+                  BeginProperty DataFormat {6D835690-900B-11D0-9484-00A0C91110ED} 
+                     Type            =   0
+                     Format          =   ""
+                     HaveTrueFalseNull=   0
+                     FirstDayOfWeek  =   0
+                     FirstWeekOfYear =   0
+                     LCID            =   1046
+                     SubFormatType   =   0
+                  EndProperty
+               EndProperty
+               SplitCount      =   1
+               BeginProperty Split0 
+                  BeginProperty Column00 
+                  EndProperty
+                  BeginProperty Column01 
+                     ColumnWidth     =   3314,835
+                  EndProperty
+               EndProperty
+            End
+         End
+         Begin VB.Frame Frame3 
+            Caption         =   "Preço Utilizado no Registro de Compra"
+            Height          =   975
+            Left            =   -72780
+            TabIndex        =   100
+            Top             =   750
+            Width           =   3855
+            Begin VB.OptionButton Opt2 
+               Caption         =   "Venda"
+               Height          =   195
+               Index           =   2
+               Left            =   2670
+               TabIndex        =   105
+               Top             =   435
+               Width           =   1035
+            End
+            Begin VB.OptionButton Opt2 
+               Caption         =   "Custo"
+               Height          =   195
+               Index           =   1
+               Left            =   1395
+               TabIndex        =   104
+               Top             =   435
+               Width           =   1035
+            End
+            Begin VB.OptionButton Opt2 
+               Caption         =   "Compra"
+               Height          =   195
+               Index           =   0
+               Left            =   120
+               TabIndex        =   102
+               Top             =   435
+               Width           =   1035
+            End
+         End
+         Begin VB.Frame Frame4 
+            Caption         =   "Iniciar as telas de Vendas em:"
+            Height          =   975
+            Left            =   4860
+            TabIndex        =   97
+            Top             =   3030
+            Width           =   3855
+            Begin VB.OptionButton Opt 
+               Caption         =   "Código Vendedor"
+               Height          =   195
+               Index           =   1
+               Left            =   120
+               TabIndex        =   99
+               Top             =   300
+               Width           =   1695
+            End
+            Begin VB.OptionButton Opt 
+               Caption         =   "Grade de produtos"
+               Height          =   195
+               Index           =   2
+               Left            =   1920
+               TabIndex        =   101
+               Top             =   300
+               Width           =   1695
+            End
+            Begin VB.OptionButton Opt 
+               Caption         =   "Consuta de cotações"
+               Height          =   195
+               Index           =   3
+               Left            =   120
+               TabIndex        =   103
+               Top             =   600
+               Width           =   2055
+            End
+         End
+         Begin MSDataListLib.DataCombo DataCombo1 
+            Bindings        =   "CadLojas.frx":2017
+            Height          =   315
+            Left            =   120
+            TabIndex        =   91
+            Top             =   3540
+            Width           =   4395
+            _ExtentX        =   7752
+            _ExtentY        =   556
+            _Version        =   393216
+            ListField       =   "nome"
+            BoundColumn     =   "codigo"
+            Text            =   ""
+         End
+         Begin MSDataListLib.DataCombo dcTabelaPrecoPadrao 
+            Bindings        =   "CadLojas.frx":202E
+            Height          =   315
+            Left            =   -71940
+            TabIndex        =   92
+            Top             =   1125
+            Width           =   3885
+            _ExtentX        =   6853
+            _ExtentY        =   556
+            _Version        =   393216
+            ListField       =   "descricao"
+            BoundColumn     =   "codigo"
+            Text            =   ""
+         End
+         Begin VB.Frame Frame6 
+            Caption         =   "Reserva "
+            BeginProperty Font 
+               Name            =   "MS Sans Serif"
+               Size            =   8.25
+               Charset         =   0
+               Weight          =   700
+               Underline       =   0   'False
+               Italic          =   0   'False
+               Strikethrough   =   0   'False
+            EndProperty
+            Height          =   615
+            Left            =   -74850
+            TabIndex        =   110
+            Top             =   345
+            Width           =   4725
+            Begin VB.CheckBox chkReservarAutomaticamente 
+               DataField       =   "ReservaDeCotacaoAutomatica"
+               DataSource      =   "dtgrupo"
+               Height          =   360
+               Left            =   4395
+               TabIndex        =   112
+               Top             =   225
+               Width           =   285
+            End
+            Begin MSMask.MaskEdBox mskHorasEmReserva 
+               DataField       =   "HorasEmReserva"
+               DataSource      =   "dtgrupo"
+               Height          =   315
+               Left            =   2175
+               TabIndex        =   111
+               Top             =   240
+               Width           =   375
+               _ExtentX        =   661
+               _ExtentY        =   556
+               _Version        =   393216
+               Format          =   "0"
+               PromptChar      =   "_"
+            End
+            Begin ComCtl2.UpDown UpDown1 
+               Height          =   330
+               Left            =   2550
+               TabIndex        =   127
+               Top             =   225
+               Width           =   240
+               _ExtentX        =   450
+               _ExtentY        =   582
+               _Version        =   327681
+               Enabled         =   -1  'True
+            End
+            Begin VB.Label lblLabels 
+               AutoSize        =   -1  'True
+               Caption         =   "Reservar Cot. Auto."
+               Height          =   195
+               Index           =   16
+               Left            =   2910
+               TabIndex        =   128
+               Top             =   285
+               Width           =   1395
+            End
+            Begin VB.Label lblLabels 
+               AutoSize        =   -1  'True
+               Caption         =   "Horas em Reserva(Cotação)"
+               Height          =   195
+               Index           =   15
+               Left            =   120
+               TabIndex        =   126
+               Top             =   285
+               Width           =   2130
+            End
+         End
+         Begin VB.Frame Frame7 
+            Caption         =   "Sequência de Busca do Produto"
+            BeginProperty Font 
+               Name            =   "MS Sans Serif"
+               Size            =   8.25
+               Charset         =   0
+               Weight          =   700
+               Underline       =   0   'False
+               Italic          =   0   'False
+               Strikethrough   =   0   'False
+            EndProperty
+            Height          =   1560
+            Left            =   -70065
+            TabIndex        =   129
+            Top             =   465
+            Width           =   4020
+            Begin VB.ListBox lstSequenciaBusca 
+               BeginProperty Font 
+                  Name            =   "Arial"
+                  Size            =   9.75
+                  Charset         =   0
+                  Weight          =   400
+                  Underline       =   0   'False
+                  Italic          =   0   'False
+                  Strikethrough   =   0   'False
+               EndProperty
+               Height          =   1260
+               ItemData        =   "CadLojas.frx":2047
+               Left            =   60
+               List            =   "CadLojas.frx":205A
+               TabIndex        =   130
+               Top             =   180
+               Width           =   3615
+            End
+            Begin ComCtl2.UpDown UDSequencia 
+               Height          =   1065
+               Left            =   3705
+               TabIndex        =   132
+               Top             =   285
+               Width           =   240
+               _ExtentX        =   450
+               _ExtentY        =   1879
+               _Version        =   327681
+               Enabled         =   -1  'True
+            End
+         End
+         Begin MSDataListLib.DataCombo dcTipoReset 
+            DataField       =   "TipoResetSequencialVenda"
+            DataSource      =   "dtgrupo"
+            Height          =   315
+            Left            =   -69630
+            TabIndex        =   119
+            Top             =   2100
+            Width           =   3585
+            _ExtentX        =   6324
+            _ExtentY        =   556
+            _Version        =   393216
+            Style           =   2
+            BoundColumn     =   "Codigo"
+            Text            =   ""
+         End
+         Begin MSDataListLib.DataCombo dcFilialPadrao 
+            DataField       =   "FilialPadrao"
+            DataSource      =   "dtgrupo"
+            Height          =   315
+            Left            =   -69165
+            TabIndex        =   146
+            Top             =   420
+            Width           =   2790
+            _ExtentX        =   4921
+            _ExtentY        =   556
+            _Version        =   393216
+            Style           =   2
+            BoundColumn     =   "Codigo"
+            Text            =   ""
+         End
+         Begin MSDataListLib.DataCombo dcLojaFilial 
+            DataField       =   "codigolojamatriz"
+            DataSource      =   "dtgrupo"
+            Height          =   315
+            Left            =   -73725
+            TabIndex        =   159
+            Top             =   420
+            Width           =   2790
+            _ExtentX        =   4921
+            _ExtentY        =   556
+            _Version        =   393216
+            Style           =   2
+            BoundColumn     =   ""
+            Text            =   ""
+         End
+         Begin VB.Label Label39 
+            Caption         =   "TEF - PASTA RESP"
+            Height          =   375
+            Left            =   -70770
+            TabIndex        =   211
+            Top             =   1095
+            Width           =   1590
+         End
+         Begin VB.Label Label38 
+            Caption         =   "TEF - PASTA REQ"
+            Height          =   375
+            Left            =   -74670
+            TabIndex        =   207
+            Top             =   1050
+            Width           =   1590
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "TEF - (1) Discado (2) Dedicado"
+            Height          =   195
+            Index           =   48
+            Left            =   -74625
+            TabIndex        =   205
+            Top             =   645
+            Width           =   2205
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Qtd Maxima Venda:"
+            Height          =   195
+            Index           =   51
+            Left            =   -74940
+            TabIndex        =   203
+            Top             =   2655
+            Width           =   1395
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Vendas Arredto/Truncto."
+            Height          =   195
+            Index           =   50
+            Left            =   -72030
+            TabIndex        =   195
+            Top             =   2595
+            Width           =   1770
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Tam. Cod. Cliente(4-8)"
+            Height          =   195
+            Index           =   37
+            Left            =   -74895
+            TabIndex        =   161
+            Top             =   1080
+            Width           =   1575
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Loja é Filial de:"
+            Height          =   195
+            Index           =   36
+            Left            =   -74880
+            TabIndex        =   160
+            Top             =   465
+            Width           =   1050
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Local Estoquel Padrão"
+            Height          =   195
+            Index           =   34
+            Left            =   -70830
+            TabIndex        =   147
+            Top             =   465
+            Width           =   1605
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Reiniciar Sequencias de Venda"
+            Height          =   195
+            Index           =   33
+            Left            =   -72030
+            TabIndex        =   145
+            Top             =   2235
+            Width           =   2235
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Reinic.Seq(1-Data/2-Manual)"
+            Height          =   195
+            Index           =   30
+            Left            =   -74925
+            TabIndex        =   142
+            Top             =   2235
+            Width           =   2085
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Ult. campo no grid Orc/Cot/Vda"
+            Height          =   195
+            Index           =   25
+            Left            =   -74895
+            TabIndex        =   141
+            Top             =   1785
+            Width           =   2265
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Decimais Desc. (0-Trunca)"
+            Height          =   195
+            Index           =   22
+            Left            =   -72435
+            TabIndex        =   140
+            Top             =   1425
+            Width           =   1890
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Máximo de Itens Comp."
+            Height          =   195
+            Index           =   17
+            Left            =   -74895
+            TabIndex        =   139
+            Top             =   1425
+            Width           =   1650
+         End
+         Begin VB.Label Label17 
+            Caption         =   "Comprovante Venda(Bobina)"
+            Height          =   210
+            Left            =   -69270
+            TabIndex        =   135
+            Top             =   2955
+            Width           =   2625
+         End
+         Begin VB.Label Label16 
+            Caption         =   "Comprovante Orçamento(Bobina)"
+            Height          =   210
+            Left            =   -72210
+            TabIndex        =   134
+            Top             =   2955
+            Width           =   3810
+         End
+         Begin VB.Label Label15 
+            Caption         =   "Comprovante Cotação(Bobina)"
+            Height          =   195
+            Left            =   -74895
+            TabIndex        =   133
+            Top             =   2955
+            Width           =   2805
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "(%) Desconto Máximo"
+            Height          =   165
+            Index           =   21
+            Left            =   -72420
+            TabIndex        =   131
+            Top             =   1095
+            Width           =   1530
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Tabela de Preço P/ Cliente Check-Out"
+            Height          =   195
+            Index           =   14
+            Left            =   -74820
+            TabIndex        =   98
+            Top             =   1170
+            Width           =   3660
+         End
+         Begin VB.Label lblLabels 
+            AutoSize        =   -1  'True
+            Caption         =   "Cliente Padrão"
+            Height          =   195
+            Index           =   24
+            Left            =   135
+            TabIndex        =   96
+            Top             =   3315
+            Width           =   1035
+         End
+      End
+      Begin MSDataListLib.DataCombo dcTipoIdVendedor 
+         DataField       =   "TipoIdentificacaoVendedor"
+         DataSource      =   "dtgrupo"
+         Height          =   315
+         Left            =   -72615
+         TabIndex        =   28
+         Top             =   1710
+         Width           =   2205
+         _ExtentX        =   3889
+         _ExtentY        =   556
+         _Version        =   393216
+         Style           =   2
+         BoundColumn     =   "Codigo"
+         Text            =   ""
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Aliquota COFINS"
+         Height          =   195
+         Index           =   27
+         Left            =   2745
+         TabIndex        =   215
+         Top             =   4125
+         Width           =   2055
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Aliquota PIS"
+         Height          =   195
+         Index           =   26
+         Left            =   135
+         TabIndex        =   214
+         Top             =   4140
+         Width           =   870
+      End
+      Begin VB.Image imgLogo 
+         BorderStyle     =   1  'Fixed Single
+         DataField       =   "logo"
+         DataSource      =   "dtgrupo"
+         Height          =   1305
+         Left            =   -67845
+         Stretch         =   -1  'True
+         Top             =   420
+         Width           =   2115
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "I.Municipal"
+         Height          =   195
+         Index           =   47
+         Left            =   120
+         TabIndex        =   174
+         Top             =   3600
+         Width           =   765
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "I.E."
+         Height          =   195
+         Index           =   10
+         Left            =   3570
+         TabIndex        =   173
+         Top             =   3135
+         Width           =   240
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Regime Trib"
+         Height          =   195
+         Index           =   46
+         Left            =   5790
+         TabIndex        =   172
+         Top             =   3660
+         Width           =   855
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "CNAE"
+         Height          =   195
+         Index           =   45
+         Left            =   3525
+         TabIndex        =   171
+         Top             =   3630
+         Width           =   435
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "I.E.Subs Tributaria"
+         Height          =   195
+         Index           =   44
+         Left            =   5775
+         TabIndex        =   170
+         Top             =   3120
+         Width           =   1305
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Fantasia"
+         Height          =   195
+         Index           =   43
+         Left            =   5820
+         TabIndex        =   169
+         Top             =   795
+         Width           =   600
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Cep"
+         Height          =   195
+         Index           =   42
+         Left            =   7110
+         TabIndex        =   168
+         Top             =   2250
+         Width           =   285
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Compl"
+         Height          =   195
+         Index           =   41
+         Left            =   5700
+         TabIndex        =   167
+         Top             =   1755
+         Width           =   435
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Num"
+         Height          =   195
+         Index           =   40
+         Left            =   4395
+         TabIndex        =   166
+         Top             =   1740
+         Width           =   330
+      End
+      Begin VB.Label Label24 
+         Caption         =   "Filial"
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   8.25
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   255
+         Left            =   -74520
+         TabIndex        =   164
+         Top             =   3840
+         Width           =   855
+      End
+      Begin VB.Label Label18 
+         AutoSize        =   -1  'True
+         BackColor       =   &H00D7EBF0&
+         BackStyle       =   0  'Transparent
+         Caption         =   "Modelo Comprovante( Na Estação) "
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   240
+         Left            =   -74535
+         TabIndex        =   149
+         Top             =   3900
+         Width           =   3720
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Tipo de Identif. do Vendedor"
+         Height          =   195
+         Index           =   32
+         Left            =   -74760
+         TabIndex        =   144
+         Top             =   1755
+         Width           =   2025
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Tipo de Identif. do Usuário"
+         Height          =   195
+         Index           =   31
+         Left            =   -74745
+         TabIndex        =   143
+         Top             =   1365
+         Width           =   1875
+      End
+      Begin VB.Label Label13 
+         Alignment       =   2  'Center
+         BackColor       =   &H00DDEEF2&
+         BackStyle       =   0  'Transparent
+         Caption         =   "O parâmetro 'Loja Ativa' define em qual das lojas cadastrada o DinnamuS inicia o seu trabalho."
+         BeginProperty Font 
+            Name            =   "Arial"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   915
+         Left            =   -70290
+         TabIndex        =   82
+         Top             =   1680
+         Width           =   4035
+      End
+      Begin VB.Label Label11 
+         Alignment       =   2  'Center
+         BackColor       =   &H00D1E0E2&
+         BorderStyle     =   1  'Fixed Single
+         Caption         =   " Loja ativa atual:"
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   300
+         Left            =   -70320
+         TabIndex        =   78
+         Top             =   1035
+         Width           =   4095
+      End
+      Begin VB.Label Label10 
+         Alignment       =   2  'Center
+         BackColor       =   &H00E2EBED&
+         BorderStyle     =   1  'Fixed Single
+         Caption         =   "Selecione a loja a ser Ativada"
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   300
+         Left            =   -74520
+         TabIndex        =   77
+         Top             =   555
+         Width           =   3855
+      End
+      Begin VB.Label Label9 
+         BackColor       =   &H00E2EBED&
+         BorderStyle     =   1  'Fixed Single
+         Caption         =   " Impressora:"
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   300
+         Left            =   -72240
+         TabIndex        =   75
+         Top             =   480
+         Width           =   2370
+      End
+      Begin VB.Label Label8 
+         BackColor       =   &H00E2EBED&
+         BorderStyle     =   1  'Fixed Single
+         Caption         =   " Porta:"
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   300
+         Left            =   -69600
+         TabIndex        =   74
+         Top             =   480
+         Width           =   2250
+      End
+      Begin VB.Label Label2 
+         BackColor       =   &H00E2EBED&
+         BorderStyle     =   1  'Fixed Single
+         Caption         =   " Módulos:"
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   300
+         Left            =   -74640
+         TabIndex        =   68
+         Top             =   480
+         Width           =   2145
+      End
+      Begin VB.Label Label3 
+         AutoSize        =   -1  'True
+         BackColor       =   &H00D7EBF0&
+         BackStyle       =   0  'Transparent
+         Caption         =   "Cotação:"
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   240
+         Left            =   -74520
+         TabIndex        =   67
+         Top             =   1125
+         Width           =   945
+      End
+      Begin VB.Label Label4 
+         AutoSize        =   -1  'True
+         BackColor       =   &H00D7EBF0&
+         BackStyle       =   0  'Transparent
+         Caption         =   "Orçamento:"
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   240
+         Left            =   -74520
+         TabIndex        =   66
+         Top             =   1710
+         Width           =   1200
+      End
+      Begin VB.Label Label5 
+         AutoSize        =   -1  'True
+         BackColor       =   &H00D7EBF0&
+         BackStyle       =   0  'Transparent
+         Caption         =   "Carnê:"
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   240
+         Left            =   -74520
+         TabIndex        =   65
+         Top             =   2310
+         Width           =   690
+      End
+      Begin VB.Label Label6 
+         AutoSize        =   -1  'True
+         BackColor       =   &H00D7EBF0&
+         BackStyle       =   0  'Transparent
+         Caption         =   "Comprovantes:"
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   240
+         Left            =   -74520
+         TabIndex        =   64
+         Top             =   2895
+         Width           =   1575
+      End
+      Begin VB.Label Label7 
+         AutoSize        =   -1  'True
+         BackColor       =   &H00D7EBF0&
+         BackStyle       =   0  'Transparent
+         Caption         =   "Relatórios de Caixa:"
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   240
+         Left            =   -74520
+         TabIndex        =   63
+         Top             =   3480
+         Width           =   2130
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Juros de Atraso"
+         Height          =   195
+         Index           =   11
+         Left            =   -74775
+         TabIndex        =   57
+         Top             =   390
+         Width           =   1095
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Tipo (  1-Valor  2-Percentual )"
+         Height          =   195
+         Index           =   12
+         Left            =   -73560
+         TabIndex        =   56
+         Top             =   390
+         Width           =   2070
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Incidencia (  1-Dia  2-Mês )"
+         Height          =   195
+         Index           =   13
+         Left            =   -71310
+         TabIndex        =   55
+         Top             =   390
+         Width           =   1905
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Caminho Logo"
+         Height          =   195
+         Index           =   19
+         Left            =   -74760
+         TabIndex        =   54
+         Top             =   1020
+         Width           =   1020
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Código da Loja:"
+         Height          =   195
+         Index           =   0
+         Left            =   120
+         TabIndex        =   53
+         Top             =   690
+         Width           =   1110
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Razão Social"
+         Height          =   195
+         Index           =   1
+         Left            =   1980
+         TabIndex        =   52
+         Top             =   750
+         Width           =   945
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Data"
+         Height          =   195
+         Index           =   2
+         Left            =   7320
+         TabIndex        =   51
+         Top             =   1215
+         Width           =   345
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Administrador"
+         Height          =   195
+         Index           =   3
+         Left            =   120
+         TabIndex        =   50
+         Top             =   1215
+         Width           =   945
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Cidade"
+         Height          =   195
+         Index           =   4
+         Left            =   120
+         TabIndex        =   49
+         Top             =   2205
+         Width           =   495
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Bairro"
+         Height          =   195
+         Index           =   6
+         Left            =   4935
+         TabIndex        =   48
+         Top             =   2235
+         Width           =   405
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Endereço"
+         Height          =   195
+         Index           =   7
+         Left            =   120
+         TabIndex        =   47
+         Top             =   1680
+         Width           =   690
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Estado"
+         Height          =   195
+         Index           =   5
+         Left            =   120
+         TabIndex        =   46
+         Top             =   2670
+         Width           =   495
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "Fone"
+         Height          =   195
+         Index           =   8
+         Left            =   4875
+         TabIndex        =   45
+         Top             =   2715
+         Width           =   360
+      End
+      Begin VB.Label lblLabels 
+         AutoSize        =   -1  'True
+         Caption         =   "CNPJ"
+         Height          =   195
+         Index           =   9
+         Left            =   120
+         TabIndex        =   44
+         Top             =   3120
+         Width           =   405
+      End
+      Begin VB.Label Label12 
+         BackColor       =   &H00D1E0E2&
+         BorderStyle     =   1  'Fixed Single
+         Height          =   615
+         Left            =   -70380
+         TabIndex        =   79
+         Top             =   3645
+         Width           =   4215
+      End
+      Begin VB.Label Label14 
+         BorderStyle     =   1  'Fixed Single
+         Caption         =   " "
+         BeginProperty Font 
+            Name            =   "MS Sans Serif"
+            Size            =   9.75
+            Charset         =   0
+            Weight          =   700
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   3375
+         Left            =   -74640
+         TabIndex        =   83
+         Top             =   840
+         Width           =   8685
+      End
+   End
+   Begin MSDataGridLib.DataGrid DataGrid1 
+      Bindings        =   "CadLojas.frx":20A6
+      Height          =   1665
+      Left            =   90
+      TabIndex        =   0
+      Top             =   135
+      Width           =   9315
+      _ExtentX        =   16431
+      _ExtentY        =   2937
+      _Version        =   393216
+      AllowUpdate     =   0   'False
+      BackColor       =   15400445
+      HeadLines       =   1
+      RowHeight       =   15
+      FormatLocked    =   -1  'True
+      BeginProperty HeadFont {0BE35203-8F91-11CE-9DE3-00AA004BB851} 
+         Name            =   "MS Sans Serif"
+         Size            =   8.25
+         Charset         =   0
+         Weight          =   400
+         Underline       =   0   'False
+         Italic          =   0   'False
+         Strikethrough   =   0   'False
+      EndProperty
+      BeginProperty Font {0BE35203-8F91-11CE-9DE3-00AA004BB851} 
+         Name            =   "MS Sans Serif"
+         Size            =   8.25
+         Charset         =   0
+         Weight          =   400
+         Underline       =   0   'False
+         Italic          =   0   'False
+         Strikethrough   =   0   'False
+      EndProperty
+      ColumnCount     =   4
+      BeginProperty Column00 
+         DataField       =   "codigo"
+         Caption         =   "Código"
+         BeginProperty DataFormat {6D835690-900B-11D0-9484-00A0C91110ED} 
+            Type            =   0
+            Format          =   "dd/MM/yy"
+            HaveTrueFalseNull=   0
+            FirstDayOfWeek  =   0
+            FirstWeekOfYear =   0
+            LCID            =   1046
+            SubFormatType   =   0
+         EndProperty
+      EndProperty
+      BeginProperty Column01 
+         DataField       =   "Nome"
+         Caption         =   "Nome"
+         BeginProperty DataFormat {6D835690-900B-11D0-9484-00A0C91110ED} 
+            Type            =   0
+            Format          =   ""
+            HaveTrueFalseNull=   0
+            FirstDayOfWeek  =   0
+            FirstWeekOfYear =   0
+            LCID            =   1046
+            SubFormatType   =   0
+         EndProperty
+      EndProperty
+      BeginProperty Column02 
+         DataField       =   "adm"
+         Caption         =   "Administrador"
+         BeginProperty DataFormat {6D835690-900B-11D0-9484-00A0C91110ED} 
+            Type            =   0
+            Format          =   ""
+            HaveTrueFalseNull=   0
+            FirstDayOfWeek  =   0
+            FirstWeekOfYear =   0
+            LCID            =   1046
+            SubFormatType   =   0
+         EndProperty
+      EndProperty
+      BeginProperty Column03 
+         DataField       =   "atual"
+         Caption         =   "Loja de Operação"
+         BeginProperty DataFormat {6D835690-900B-11D0-9484-00A0C91110ED} 
+            Type            =   0
+            Format          =   ""
+            HaveTrueFalseNull=   0
+            FirstDayOfWeek  =   0
+            FirstWeekOfYear =   0
+            LCID            =   1046
+            SubFormatType   =   0
+         EndProperty
+      EndProperty
+      SplitCount      =   1
+      BeginProperty Split0 
+         BeginProperty Column00 
+            ColumnWidth     =   720
+         EndProperty
+         BeginProperty Column01 
+            ColumnWidth     =   4289,953
+         EndProperty
+         BeginProperty Column02 
+            ColumnWidth     =   2115,213
+         EndProperty
+         BeginProperty Column03 
+            Locked          =   -1  'True
+            ColumnWidth     =   1470,047
+         EndProperty
+      EndProperty
+   End
+   Begin MSAdodcLib.Adodc dtgrupo 
+      Height          =   360
+      Left            =   615
+      Top             =   270
+      Visible         =   0   'False
+      Width           =   1200
+      _ExtentX        =   2117
+      _ExtentY        =   635
+      ConnectMode     =   0
+      CursorLocation  =   3
+      IsolationLevel  =   -1
+      ConnectionTimeout=   15
+      CommandTimeout  =   30
+      CursorType      =   1
+      LockType        =   3
+      CommandType     =   8
+      CursorOptions   =   0
+      CacheSize       =   50
+      MaxRecords      =   0
+      BOFAction       =   0
+      EOFAction       =   0
+      ConnectStringType=   2
+      Appearance      =   1
+      BackColor       =   -2147483643
+      ForeColor       =   -2147483640
+      Orientation     =   0
+      Enabled         =   -1
+      Connect         =   "FILE NAME=cnxdinnamus.cnx"
+      OLEDBString     =   ""
+      OLEDBFile       =   "cnxdinnamus.cnx"
+      DataSourceName  =   ""
+      OtherAttributes =   ""
+      UserName        =   ""
+      Password        =   ""
+      RecordSource    =   "select * from lojas"
+      Caption         =   "Adodc1"
+      BeginProperty Font {0BE35203-8F91-11CE-9DE3-00AA004BB851} 
+         Name            =   "MS Sans Serif"
+         Size            =   8.25
+         Charset         =   0
+         Weight          =   400
+         Underline       =   0   'False
+         Italic          =   0   'False
+         Strikethrough   =   0   'False
+      EndProperty
+      _Version        =   393216
+   End
+   Begin MSAdodcLib.Adodc lojaAtual 
+      Height          =   330
+      Left            =   1350
+      Top             =   825
+      Visible         =   0   'False
+      Width           =   1200
+      _ExtentX        =   2117
+      _ExtentY        =   582
+      ConnectMode     =   0
+      CursorLocation  =   3
+      IsolationLevel  =   -1
+      ConnectionTimeout=   15
+      CommandTimeout  =   30
+      CursorType      =   3
+      LockType        =   3
+      CommandType     =   8
+      CursorOptions   =   0
+      CacheSize       =   50
+      MaxRecords      =   0
+      BOFAction       =   0
+      EOFAction       =   0
+      ConnectStringType=   2
+      Appearance      =   1
+      BackColor       =   -2147483643
+      ForeColor       =   -2147483640
+      Orientation     =   0
+      Enabled         =   -1
+      Connect         =   "FILE NAME=cnxdinnamus.cnx"
+      OLEDBString     =   ""
+      OLEDBFile       =   "cnxdinnamus.cnx"
+      DataSourceName  =   ""
+      OtherAttributes =   ""
+      UserName        =   ""
+      Password        =   ""
+      RecordSource    =   "select * from lojas"
+      Caption         =   "Adodc1"
+      BeginProperty Font {0BE35203-8F91-11CE-9DE3-00AA004BB851} 
+         Name            =   "MS Sans Serif"
+         Size            =   8.25
+         Charset         =   0
+         Weight          =   700
+         Underline       =   0   'False
+         Italic          =   0   'False
+         Strikethrough   =   0   'False
+      EndProperty
+      _Version        =   393216
+   End
+   Begin VB.Frame Frame1 
+      Height          =   975
+      Left            =   120
+      TabIndex        =   42
+      Top             =   6480
+      Width           =   9375
+      Begin VB.CommandButton btImpressora 
+         Caption         =   "&Impressoras"
+         Height          =   765
+         Left            =   5925
+         Picture         =   "CadLojas.frx":20BC
+         Style           =   1  'Graphical
+         TabIndex        =   62
+         Top             =   150
+         Width           =   1095
+      End
+      Begin VB.CommandButton cmdUpdate 
+         Caption         =   "&Gravar - F3"
+         Height          =   765
+         Left            =   2310
+         Picture         =   "CadLojas.frx":30DB
+         Style           =   1  'Graphical
+         TabIndex        =   38
+         Top             =   150
+         Width           =   1095
+      End
+      Begin VB.CommandButton cmdClose 
+         Caption         =   "&Fechar - Esc"
+         BeginProperty Font 
+            Name            =   "Arial"
+            Size            =   8.25
+            Charset         =   0
+            Weight          =   400
+            Underline       =   0   'False
+            Italic          =   0   'False
+            Strikethrough   =   0   'False
+         EndProperty
+         Height          =   765
+         Left            =   7740
+         Picture         =   "CadLojas.frx":3B4F
+         Style           =   1  'Graphical
+         TabIndex        =   41
+         Top             =   150
+         Width           =   1095
+      End
+      Begin VB.CommandButton btLojaAtual 
+         Caption         =   "&Ativar Loja"
+         Height          =   765
+         Left            =   4110
+         Picture         =   "CadLojas.frx":4751
+         Style           =   1  'Graphical
+         TabIndex        =   40
+         Top             =   150
+         Width           =   1095
+      End
+      Begin VB.CommandButton cmdAdd 
+         Appearance      =   0  'Flat
+         Caption         =   "&Novo - F2"
+         Height          =   765
+         Left            =   480
+         MaskColor       =   &H00000000&
+         Picture         =   "CadLojas.frx":5377
+         Style           =   1  'Graphical
+         TabIndex        =   39
+         Top             =   150
+         Width           =   1095
+      End
+      Begin VB.Label Label1 
+         BackColor       =   &H00C0FFFF&
+         Height          =   825
+         Left            =   30
+         TabIndex        =   43
+         Top             =   105
+         Width           =   9300
+      End
+   End
+   Begin MSAdodcLib.Adodc clientes 
+      Height          =   330
+      Left            =   150
+      Top             =   405
+      Visible         =   0   'False
+      Width           =   1200
+      _ExtentX        =   2117
+      _ExtentY        =   582
+      ConnectMode     =   0
+      CursorLocation  =   3
+      IsolationLevel  =   -1
+      ConnectionTimeout=   15
+      CommandTimeout  =   30
+      CursorType      =   3
+      LockType        =   3
+      CommandType     =   8
+      CursorOptions   =   0
+      CacheSize       =   50
+      MaxRecords      =   0
+      BOFAction       =   0
+      EOFAction       =   0
+      ConnectStringType=   2
+      Appearance      =   1
+      BackColor       =   -2147483643
+      ForeColor       =   -2147483640
+      Orientation     =   0
+      Enabled         =   -1
+      Connect         =   "FILE NAME=cnxdinnamus.cnx"
+      OLEDBString     =   ""
+      OLEDBFile       =   "cnxdinnamus.cnx"
+      DataSourceName  =   ""
+      OtherAttributes =   ""
+      UserName        =   ""
+      Password        =   ""
+      RecordSource    =   "select codigo,nome  from clientes where codigo is null"
+      Caption         =   "Adodc1"
+      BeginProperty Font {0BE35203-8F91-11CE-9DE3-00AA004BB851} 
+         Name            =   "MS Sans Serif"
+         Size            =   8.25
+         Charset         =   0
+         Weight          =   700
+         Underline       =   0   'False
+         Italic          =   0   'False
+         Strikethrough   =   0   'False
+      EndProperty
+      _Version        =   393216
+   End
+   Begin MSAdodcLib.Adodc adoConsulta 
+      Height          =   330
+      Left            =   825
+      Top             =   510
+      Visible         =   0   'False
+      Width           =   1200
+      _ExtentX        =   2117
+      _ExtentY        =   582
+      ConnectMode     =   0
+      CursorLocation  =   3
+      IsolationLevel  =   -1
+      ConnectionTimeout=   15
+      CommandTimeout  =   30
+      CursorType      =   3
+      LockType        =   1
+      CommandType     =   8
+      CursorOptions   =   0
+      CacheSize       =   50
+      MaxRecords      =   0
+      BOFAction       =   0
+      EOFAction       =   0
+      ConnectStringType=   2
+      Appearance      =   1
+      BackColor       =   -2147483643
+      ForeColor       =   -2147483640
+      Orientation     =   0
+      Enabled         =   -1
+      Connect         =   "FILE NAME=cnxdinnamus.cnx"
+      OLEDBString     =   ""
+      OLEDBFile       =   "cnxdinnamus.cnx"
+      DataSourceName  =   ""
+      OtherAttributes =   ""
+      UserName        =   ""
+      Password        =   ""
+      RecordSource    =   "select *, cast(Codigo as varchar(2)) + ' - ' + Nome  as Loja from lojas"
+      Caption         =   "Adodc1"
+      BeginProperty Font {0BE35203-8F91-11CE-9DE3-00AA004BB851} 
+         Name            =   "MS Sans Serif"
+         Size            =   8.25
+         Charset         =   0
+         Weight          =   700
+         Underline       =   0   'False
+         Italic          =   0   'False
+         Strikethrough   =   0   'False
+      EndProperty
+      _Version        =   393216
+   End
+   Begin MSAdodcLib.Adodc AdoFiliais 
+      Height          =   330
+      Left            =   1245
+      Top             =   945
+      Visible         =   0   'False
+      Width           =   1200
+      _ExtentX        =   2117
+      _ExtentY        =   582
+      ConnectMode     =   0
+      CursorLocation  =   3
+      IsolationLevel  =   -1
+      ConnectionTimeout=   15
+      CommandTimeout  =   30
+      CursorType      =   3
+      LockType        =   3
+      CommandType     =   8
+      CursorOptions   =   0
+      CacheSize       =   50
+      MaxRecords      =   0
+      BOFAction       =   0
+      EOFAction       =   0
+      ConnectStringType=   2
+      Appearance      =   1
+      BackColor       =   -2147483643
+      ForeColor       =   -2147483640
+      Orientation     =   0
+      Enabled         =   -1
+      Connect         =   "FILE NAME=cnxdinnamus.cnx"
+      OLEDBString     =   ""
+      OLEDBFile       =   "cnxdinnamus.cnx"
+      DataSourceName  =   ""
+      OtherAttributes =   ""
+      UserName        =   ""
+      Password        =   ""
+      RecordSource    =   "select *  from filial where codigofilial is null"
+      Caption         =   "Adodc1"
+      BeginProperty Font {0BE35203-8F91-11CE-9DE3-00AA004BB851} 
+         Name            =   "MS Sans Serif"
+         Size            =   8.25
+         Charset         =   0
+         Weight          =   700
+         Underline       =   0   'False
+         Italic          =   0   'False
+         Strikethrough   =   0   'False
+      EndProperty
+      _Version        =   393216
+   End
+   Begin MSComctlLib.ImageList ImageList1 
+      Left            =   0
+      Top             =   0
+      _ExtentX        =   1005
+      _ExtentY        =   1005
+      BackColor       =   -2147483643
+      ImageWidth      =   24
+      ImageHeight     =   24
+      MaskColor       =   12632256
+      _Version        =   393216
+      BeginProperty Images {2C247F25-8591-11D1-B16A-00C0F0283628} 
+         NumListImages   =   4
+         BeginProperty ListImage1 {2C247F27-8591-11D1-B16A-00C0F0283628} 
+            Picture         =   "CadLojas.frx":5F36
+            Key             =   "SIM"
+         EndProperty
+         BeginProperty ListImage2 {2C247F27-8591-11D1-B16A-00C0F0283628} 
+            Picture         =   "CadLojas.frx":6648
+            Key             =   "NAO"
+         EndProperty
+         BeginProperty ListImage3 {2C247F27-8591-11D1-B16A-00C0F0283628} 
+            Picture         =   "CadLojas.frx":6D5A
+            Key             =   ""
+         EndProperty
+         BeginProperty ListImage4 {2C247F27-8591-11D1-B16A-00C0F0283628} 
+            Picture         =   "CadLojas.frx":746C
+            Key             =   ""
+         EndProperty
+      EndProperty
+   End
+   Begin VB.Label Label37 
+      Caption         =   "Label37"
+      Height          =   495
+      Left            =   4170
+      TabIndex        =   206
+      Top             =   3540
+      Width           =   1215
+   End
+End

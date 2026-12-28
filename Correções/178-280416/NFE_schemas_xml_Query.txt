@@ -1,0 +1,8 @@
+61$$10$$select ID, CodigoNFEProduto, (case when CST='3' then '2' else cst end ) cst, vBC, pPIS, vPIS  from NFE_PROD_PIS  where CodigoNFEProduto=:CodigoNFEProduto AND CST IN ('1','2','3')$$PISAliq$$det$$CodigoNFEProduto$$2016-04-28 13:09:43
+62$$10$$select *   from NFE_PROD_PIS  where CodigoNFEProduto=:CodigoNFEProduto AND CST IN ('4', '6', '7', '8','9')$$PISNT$$det$$CodigoNFEProduto$$2016-04-28 13:09:30
+63$$10$$select *   from NFE_PROD_PIS  where CodigoNFEProduto=:CodigoNFEProduto AND cast(CST as int)>=49$$PISOutr$$det$$CodigoNFEProduto$$2016-04-28 13:09:21
+64$$10$$select *    from NFE_PROD_PIS  where CodigoNFEProduto=:CodigoNFEProduto AND CST='0'$$PISST$$det$$CodigoNFEProduto$$2016-04-28 13:09:12
+65$$10$$select ID, CodigoNFEProduto, (case when CST='3' then '2' else cst end ) cst, vBC, pCOFINS, vCOFINS  from NFE_PROD_COFINS  where CodigoNFEProduto=:CodigoNFEProduto AND CST IN ('1','2','3')$$COFINSAliq$$det$$CodigoNFEProduto$$2016-04-28 13:09:06
+66$$10$$select *   from NFE_PROD_COFINS  where CodigoNFEProduto=:CodigoNFEProduto AND CST IN ('4', '6', '7', '8','9')$$COFINSNT$$det$$CodigoNFEProduto$$2016-04-28 13:08:54
+67$$10$$select *   from NFE_PROD_COFINS  where CodigoNFEProduto=:CodigoNFEProduto AND cast(CST as int)>=49$$COFINSOutr$$det$$CodigoNFEProduto$$2016-04-28 13:08:45
+68$$10$$select *    from NFE_PROD_COFINS  where CodigoNFEProduto=:CodigoNFEProduto AND CST='0'$$COFINSST$$det$$CodigoNFEProduto$$2016-04-28 13:08:39

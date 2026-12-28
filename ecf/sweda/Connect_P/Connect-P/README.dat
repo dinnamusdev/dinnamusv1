@@ -1,0 +1,50 @@
+//Codificado com UNICODE  UTF-8
+======= KIT  DE  DESENVOLVIMENTO CONNECTC LINUX  VERSÃO ALPHA ==========
+
+* Instalação:
+
+1. Execute o login como root
+2. Descompacte o arquivo connectc.tar.gz executando:
+
+    tar xzvf connectc.tar.gz
+
+3. Certifique-se de que as bibliotecas:  stdc++6, dl-2.5  e  pthread-2.5
+    ou superiores estão instaladas no sistema.
+
+4. Verifique se o gcc e make estão instalados, a biblioteca foi construida
+    com gcc versão 4.1 e make versão 3.81.
+
+5. Entre no diretório do Kit de desenvolvimento e instale as 
+    bibliotecas com o comando:
+
+   make install
+
+6. O  diretório da aplicação deve conter um link simbólico para
+a biblioteca /usr/lib/libswfmd.so.0 , que pode ser criado com o 
+comando:
+
+ln -s /usr/lib/libswmfd.so.0
+
+dentro do diretório da aplicação.
+
+7. Os arquivo de configuração "swc.ini" e "SWMFD.INI", devem estar codificados
+no padrão: "ISO-8859-1", compatível com a codificação usada
+nos ECFs. Para abrir e salvar estes arquivos verifique as opções
+do diálogo de arquivo do seu editor de textos.
+
+8. O arquivo "conversor.ini" deve estar codificado  no padrão informado no 
+arquivo de configuração: "swc.ini", na chave CHARCODE da seção "[SWEDA]" ,
+onde deve ser informada a codificação de caracteres utilizada no ambiente em
+que o sistema irá funcionar.
+
+
+------------------------------------------------------------------------------------------------
+
+* Programa exemplo:
+
+No diretório exemplo, há um código de  programa em modo texto,
+o mesmo poderá ser compilado digitando-se:    make  a partir do
+diretório exemplo. Para rodar o programa exemplo digite:
+
+./exemplo
+

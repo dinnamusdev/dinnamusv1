@@ -1,0 +1,15 @@
+DTI Informatica
+DinnamuS 1.0
+
+BLV 27/03/06
+
+Atualização
+	1 Cadastro
+		Inclusão do campo "Tabela de Preço P/ Cliente Check-Out" no cadastro de lojas
+
+
+PROCEDIMENTO DE ATUALIZAÇÃO
+
+
+1º)  Executar SCRIPT.SQL
+2º)  Copiar os executaveis dinCadastro.exe, dinCheckOut.exe

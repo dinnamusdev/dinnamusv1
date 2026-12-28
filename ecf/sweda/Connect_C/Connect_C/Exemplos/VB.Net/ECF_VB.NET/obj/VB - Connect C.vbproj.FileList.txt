@@ -1,0 +1,19 @@
+.\bin\Project1.exe
+.\bin\Project1.xml
+.\bin\Interop.MediaPlayer.dll
+obj\Release\ResolveAssemblyReference.cache
+obj\Release\Interop.MediaPlayer.dll
+obj\Release\VB - Connect C.vbproj.ResolveComReference.cache
+obj\Release\Project1.Form1.resources
+obj\Release\VB - Connect C.vbproj.GenerateResource.Cache
+obj\Release\Project1.exe
+obj\Release\Project1.xml
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\Interop.MediaPlayer.dll
+obj\Debug\VB - Connect C.vbproj.ResolveComReference.cache
+obj\Debug\Project1.Form1.resources
+obj\Debug\VB - Connect C.vbproj.GenerateResource.Cache
+obj\Debug\Project1.exe
+obj\Debug\Project1.xml
+obj\Debug\Project1.pdb
+.\bin\Project1.pdb

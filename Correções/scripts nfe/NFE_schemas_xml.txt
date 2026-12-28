@@ -1,0 +1,14 @@
+1;leiauteNFE_v2.00;1.0;UTF-8;1;2011-03-21 15:38:09.000;select * from NFE_IDe where CodigoNFE=:CodigoNFE;codigo;2.00
+2;emitentes_nfe_gratuito;1.0;UTF-8;;;select * from lojas where ultimamodificacao > isnull( (select max(ultimoenvio) from NFE_schemas_xml_EnvioRealizados ),'2000-01-01 00:00:00');codigo;
+3;produtos_nfe_gratuito;1.0;UTF-8;;;select distinct  cp.chaveunica from cadproduto cp
+    inner join itensgradeproduto ig
+        on ig.codigo=cp.chaveunica
+    inner join itenstabelapreco itp
+        on itp.codigoproduto=ig.chaveunica
+        and itp.codigo in (select top 1 chaveunica from tabeladepreco)
+where isnull(cp.ativado,0)=1 and cp.ultimamodificacao >isnull( (select max(ultimoenvio) from NFE_schemas_xml_EnvioRealizados ),'2000-01-01 00:00:00')
+;chaveunica;
+4;clientes_nfe_gratuito;1.0;UTF-8;;;select * from clientes where not cpf is null and  ultimamodificacao >isnull( (select max(ultimoenvio) from NFE_schemas_xml_EnvioRealizados ),'2000-01-01 00:00:00');idunico;
+5;assinaturaNFE_v2.00;1.0;UTF-8;1;2011-03-22 17:12:59.000;;;2.00
+6;protocolorec;1.0;UTF-8;1;2011-03-26 12:25:13.000;;;
+7;cancNFe_v2.00.xsd;1.0;UTF-8;1;2011-06-13 18:36:44.000;;;

@@ -1,0 +1,40 @@
+/*
+
+declare @dados_mov_estoque as bigint
+
+exec GerarDadosMoviEstoque 1,109909000376, @dados_mov_estoque output
+
+select * from dadosmoviestoque where codigo=@dados_mov_estoque 
+
+
+*/
+
+
+alter proc GerarDadosMoviEstoque
+@codmov as varchar(5),
+@codigovenda bigint,
+@filial as int,
+@dadosmoviestoque_codigo bigint output
+
+as
+
+declare @tipomov varchar(10)
+declare @nomemov varchar(100)
+declare @loja int
+declare @data varchar(10)
+
+select @loja=codigoloja from filial where codigofilial=@filial
+
+exec GerarDataPadraoYYYY_MM_DD @data output
+
+select @nomemov=descricao,@tipomov=tipo from tipomovestoque where codigo=@codmov
+
+exec GerarCodigoTabela 'dadosmoviestoque',@loja,@dadosmoviestoque_codigo  output
+
+print 'dadosmoviestoque.codigo : ' + cast(@dadosmoviestoque_codigo as varchar)
+
+insert into dadosmoviestoque(codigo,codmov,tipomov,nomemov,data,feito,loja,codigofilial,codigovenda) values
+(@dadosmoviestoque_codigo,@codmov,@tipomov,@nomemov,@data,'S',@loja,@filial,@codigovenda)
+
+
+

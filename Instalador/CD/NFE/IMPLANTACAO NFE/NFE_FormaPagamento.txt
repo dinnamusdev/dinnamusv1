@@ -1,0 +1,3 @@
+0;0 - Pagamento … Vista;1;
+1;1 - Pagamento a Prazo;;
+2;2 - Outros;;

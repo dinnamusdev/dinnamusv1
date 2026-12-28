@@ -1,0 +1,17 @@
+31$$9$$select 
+ncc.id idNfeCorr ,
+ide.tipoambiente tpAmb,
+emit.cnpj,
+replace(ide.chavedeacesso,'Nfe','') chNFe,
+getdate() dhEvento ,
+'ID110110' + REPLACE(IDE.CHAVEDEACESSO,'NFE','') + '0'+
+(select CAST(count(ncc2.id)+1 AS VARCHAR) from nfe_cartacorrecao ncc2 inner join nfe_ide ide2 on ide2.codigonfe=ncc2.codigonfe where not ncc2.protocolo is null and  replace(ide2.chavedeacesso,'NFe','')=replace(ide.chavedeacesso,'NFe',''))--'01'
+ ID,ncc.xcorrecao
+,(select count(ncc2.id)+1 from nfe_cartacorrecao ncc2 inner join nfe_ide ide2 on ide2.codigonfe=ncc2.codigonfe where  not ncc2.protocolo is null and  replace(ide2.chavedeacesso,'NFe','')=replace(ide.chavedeacesso,'NFe','')) nSeqEvento
+from 
+ nfe_cartacorrecao ncc
+ inner join nfe_ide ide
+ on ide.codigonfe=ncc.codigonfe
+ inner join nfe_emit emit 
+  on emit.codigonfe=ide.codigonfe
+where ncc.id=:CodigoNFe$$envEvento$$$$$$2013-05-28 12:10:11

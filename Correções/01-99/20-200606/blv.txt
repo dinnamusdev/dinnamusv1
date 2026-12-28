@@ -1,0 +1,10 @@
+Cadastro de Loja
+
+	Definir preço da nota de compra
+	(Opções : Compra/Custo/Venda)
+
+
+	DinCastro.exe , Dinestoque.exe
+
+	
+	

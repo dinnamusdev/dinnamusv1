@@ -1,0 +1,26 @@
+<xml xmlns:s="uuid:BDC6E3F0-6DA3-11d1-A2A3-00AA00C14882" xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882" xmlns:rs="urn:schemas-microsoft-com:rowset" xmlns:z="#RowsetSchema">
+	<s:Schema id="RowsetSchema">
+		<s:ElementType name="row" content="eltOnly" rs:updatable="true">
+			<s:AttributeType name="IdentificadorDeProcesso" rs:number="1" rs:writeunknown="true" rs:basecatalog="Sincronismo_Editor" rs:basetable="Sincronismo_TransacoesRealizadas" rs:basecolumn="IdentificadorDeProcesso" rs:keycolumn="true">
+				<s:datatype dt:type="i8" dt:maxLength="8" rs:precision="19" rs:fixedlength="true" rs:maybenull="false"/>
+			</s:AttributeType>
+			<s:AttributeType name="nometabela" rs:number="2" rs:writeunknown="true" rs:basecatalog="Sincronismo_Editor" rs:basetable="Sincronismo_Tabelas" rs:basecolumn="nometabela">
+				<s:datatype dt:type="string" rs:dbtype="str" dt:maxLength="100" rs:maybenull="false"/>
+			</s:AttributeType>
+			<s:AttributeType name="ComandoSQL" rs:number="3" rs:writeunknown="true" rs:basecatalog="Sincronismo_Editor" rs:basetable="Sincronismo_TransacoesRealizadas" rs:basecolumn="ComandoSQL">
+				<s:datatype dt:type="string" rs:dbtype="str" dt:maxLength="2147483647" rs:long="true" rs:maybenull="false"/>
+			</s:AttributeType>
+			<s:AttributeType name="Codigo" rs:number="4" rs:basecatalog="Sincronismo_Editor" rs:basetable="Sincronismo_Tabelas" rs:basecolumn="Codigo" rs:keycolumn="true" rs:hidden="true" rs:autoincrement="true">
+				<s:datatype dt:type="int" dt:maxLength="4" rs:precision="10" rs:fixedlength="true" rs:maybenull="false"/>
+			</s:AttributeType>
+			<s:extends type="rs:rowbase"/>
+		</s:ElementType>
+	</s:Schema>
+	<rs:data>
+		<z:row IdentificadorDeProcesso="106651" nometabela="Itenstabelapreco" ComandoSQL="UPDATE Itenstabelapreco SET Codigo=2,Codigoproduto=2,PRECOVENDA=5.00,codigoitem=NULL where chaveunica=2" Codigo="1734"/>
+		<z:row IdentificadorDeProcesso="106652" nometabela="Itenstabelapreco" ComandoSQL="UPDATE Itenstabelapreco SET Codigo=4,Codigoproduto=2,PRECOVENDA=5.25,codigoitem=2 where chaveunica=8" Codigo="1734"/>
+		<z:row IdentificadorDeProcesso="106653" nometabela="Itenstabelapreco" ComandoSQL="UPDATE Itenstabelapreco SET Codigo=3,Codigoproduto=2,PRECOVENDA=77.00,codigoitem=2 where chaveunica=3" Codigo="1734"/>
+		<z:row IdentificadorDeProcesso="106654" nometabela="Itenstabelapreco" ComandoSQL="UPDATE Itenstabelapreco SET Codigo=4,Codigoproduto=2,PRECOVENDA=33.00,codigoitem=2 where chaveunica=8" Codigo="1734"/>
+		<z:row IdentificadorDeProcesso="106655" nometabela="cadproduto" ComandoSQL="UPDATE cadproduto SET loja=1,Codigo=1,datacad='Feb 14 2008 12:00AM',grupo=NULL,nomegrupo=NULL,idsubgrupo=NULL,subgrupo=NULL,nomesub=NULL,unidade=NULL,codgrade='',nomegrade=NULL,minimo=0,cor=0,francionado=0,grade=0,bloqueado=0,REF=NULL,FORNECEDOR=NULL,CODFORN=NULL,ICMS=NULL,Tributaçãoicms='1',Codaliquota='17',Percentualdeicms=17,Classificaçãofiscal=NULL,Origemdoproduto=NULL,Percentualipi=NULL,Tributaçãoipi=NULL,Codigobarra=NULL,Precodecompra=NULL,comissaoadicional=0.00,margemdelucro=0.00,CODIGOALIQOUTA=NULL,codnatureza=NULL,codclass=NULL,codigonbn=NULL,naturezaoperação=NULL,ultimopreco=0.00,nomenov=NULL,nome='TESTE DE TABELA DE PRECO',dataultpreco=NULL,feito=1,chaveligacao=NULL,NOMEIMPRESSO='TESTE DE TABELA DE PRECO',maximo=0,FABRICANTE=2,PermitirDesconto=1,DescPermitido=50.00,DescPermitidoDe='Jan  1 2008 12:00AM',DescPermitidoA='Mar 31 2008 12:00AM',Validade=NULL,EstoqueIdeal=NULL,NomeBalanca=NULL,LOCALIZACAO=NULL,Lote=0,cambio=0 where chaveunica=2" Codigo="1661"/>
+	</rs:data>
+</xml>

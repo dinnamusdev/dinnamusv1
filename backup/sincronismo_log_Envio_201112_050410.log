@@ -1,0 +1,112 @@
+20/11/12 05:04:10 - Iniciando processo de envio
+20/11/12 05:04:10 - Processando Tabela LOJAS
+20/11/12 05:04:10 - 3 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela FILIAL
+20/11/12 05:04:10 - 3 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela GRUPO
+20/11/12 05:04:10 - 1 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela SUBGRUPO
+20/11/12 05:04:10 - 3 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela GRADE
+20/11/12 05:04:10 - 1 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela itenstabgrade
+20/11/12 05:04:10 - 3 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela FORNECEDORES
+20/11/12 05:04:10 - 7 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela FABRICANTE
+20/11/12 05:04:10 - 2 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela TABELADEPRECO
+20/11/12 05:04:10 - 1 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela CADPRODUTO
+20/11/12 05:04:10 - 16 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela ITENSGRADEPRODUTO
+20/11/12 05:04:10 - 22 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela ESTOQUEFILIAL
+20/11/12 05:04:10 - 66 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela ITENSTABELAPRECO
+20/11/12 05:04:10 - 44 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela forneceproduto
+20/11/12 05:04:10 - 2 - Registro[s]
+20/11/12 05:04:10 - OK
+
+20/11/12 05:04:10 - Processando Tabela CLIENTES
+20/11/12 05:04:11 - 1053 - Registro[s]
+20/11/12 05:04:11 - OK
+
+20/11/12 05:04:11 - Processando Tabela STATUS
+20/11/12 05:04:11 - 0 - Registro[s]
+20/11/12 05:04:11 - OK
+
+20/11/12 05:04:11 - Processando Tabela CLIENTES_FOTO
+20/11/12 05:04:11 - 0 - Registro[s]
+20/11/12 05:04:11 - OK
+
+20/11/12 05:04:11 - Processando Tabela OcorrenciasDosClientes
+20/11/12 05:04:11 - 0 - Registro[s]
+20/11/12 05:04:11 - OK
+
+20/11/12 05:04:11 - Processando Tabela CLIENTES_CARTAO_RESGATE
+20/11/12 05:04:11 - 0 - Registro[s]
+20/11/12 05:04:11 - OK
+
+20/11/12 05:04:11 - Processando Tabela PROFISSAOCLIENTE
+20/11/12 05:04:11 - 0 - Registro[s]
+20/11/12 05:04:11 - OK
+
+20/11/12 05:04:11 - Processando Tabela ALIQUOTAS
+20/11/12 05:04:11 - 18 - Registro[s]
+20/11/12 05:04:11 - OK
+
+20/11/12 05:04:11 - Processando Tabela CondicoesdeVenda
+20/11/12 05:04:11 - 48 - Registro[s]
+20/11/12 05:04:11 - OK
+
+20/11/12 05:04:11 - Processando Tabela usuario
+20/11/12 05:04:11 - 5 - Registro[s]
+20/11/12 05:04:11 - OK
+
+20/11/12 05:04:11 - Processando Tabela AcessoUsuario
+20/11/12 05:04:12 - 868 - Registro[s]
+20/11/12 05:04:12 - OK
+
+20/11/12 05:04:12 - Processando Tabela CAIXAS
+20/11/12 05:04:12 - 6 - Registro[s]
+20/11/12 05:04:12 - OK
+
+20/11/12 05:04:12 - Processando Tabela TiposdePagamentos
+20/11/12 05:04:12 - 7 - Registro[s]
+20/11/12 05:04:12 - OK
+
+20/11/12 05:04:12 - Processando Tabela TabparcPagto
+20/11/12 05:04:12 - 1 - Registro[s]
+20/11/12 05:04:12 - OK
+
+20/11/12 05:04:12 - Compactando arquivo...
+20/11/12 05:04:12 - Gerando arquivo lista
+20/11/12 05:04:12 - Arquivo lista gerado com sucesso

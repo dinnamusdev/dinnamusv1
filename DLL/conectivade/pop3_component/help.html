@@ -1,0 +1,238 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html>
+<head>
+<style>
+BODY
+{
+  FONT-FAMILY: Arial, Helvetica, sans-serif;
+  FONT-SIZE: 10pt;
+  COLOR: #000040
+}
+TD
+{
+  FONT-FAMILY: Arial, Helvetica, sans-serif;
+  FONT-SIZE: 10pt;
+  COLOR: #000040
+}
+
+a:link, a:visited, a:active {text-decoration: none; color: #0000ff}
+a:hover {text-decoration: none; color: #ff0033}
+
+p.dsp {
+border: 1px solid silver;
+margin: 0px;
+margin-bottom: 5px;
+padding: 3px;
+}
+
+TD.om_obj
+{
+  FONT-FAMILY: Arial, Helvetica, sans-serif;
+  FONT-SIZE: 8pt;
+  BACKGROUND-COLOR: #ffffff;
+  BORDER: 1px solid silver;
+  TEXT-ALIGN: center;
+  CURSOR: default;
+}
+
+TD.om_col
+{
+  FONT-FAMILY: Arial, Helvetica, sans-serif;
+  FONT-SIZE: 8pt;
+  BACKGROUND-COLOR: #c0c0c0;
+  BORDER: 1px solid gray;
+  TEXT-ALIGN: center;
+  CURSOR: default;
+}
+</style>
+	<title>OstroSoft POP3 Component (OSPOP3.dll)</title>
+</head>
+
+<body>
+<table width="100%" cellpadding="0" cellspacing="0"><tr><td align="right" nowrap><a href="http://www.ostrosoft.com/" target="_blank" title="Visit our website">OstroSoft - Home of Internet Tools</a></td></tr></table>
+<font size="5"><b>OstroSoft POP3 Component (OSPOP3.dll)</b></font><hr color="#9999cc" size="2"><p>
+
+<p style="margin-top: 0px; margin-bottom: 5px;">
+<a href="#desc" class="menuitem">&#149; Description</a>&nbsp;&nbsp;
+<a href="#inst" class="menuitem">&#149; Installation</a>&nbsp;&nbsp;
+<a href="#lic" class="menuitem">&#149; Licensing</a>&nbsp;&nbsp;
+<a href="#ref" class="menuitem">&#149; Object Reference</a>&nbsp;&nbsp;
+</p>
+
+<table align="right" bgcolor="#ffffff" cellpadding="2" cellspacing="3" style="border: 1px solid silver;">
+<tr><td width="40"></td><td width="40"></td><td width="40"></td><td width="40"></td><td width="40"></td><td width="40"></td></tr>
+<tr><td colspan="2" class="om_obj" onclick="document.location.href='#Session';">Session</td></tr>
+<tr><td></td><td colspan="2" class="om_col" onclick="document.location.href='#MessageList';">MessageList</td></tr>
+<tr><td></td><td></td><td colspan="2" class="om_obj" onclick="document.location.href='#MessageListEntry';">MessageListEntry</td></tr>
+<tr><td></td><td colspan="2" class="om_obj" onclick="document.location.href='#Message';">Message</td></tr>
+<tr><td></td><td></td><td colspan="2" class="om_col" onclick="document.location.href='#Attachments';">Attachments</td></tr>
+<tr><td></td><td></td><td></td><td colspan="2" class="om_obj" onclick="document.location.href='#Attachment';">Attachment</td></tr>
+<tr><td></td><td></td><td colspan="2" class="om_col" onclick="document.location.href='#Headers';">Headers</td></tr>
+<tr><td></td><td></td><td></td><td colspan="2" class="om_obj" onclick="document.location.href='#Header';">Header</td></tr>
+<tr><td></td><td></td><td></td><td></td><td colspan="2" class="om_col" onclick="document.location.href='#Values';">Values</td></tr>
+<tr><td></td><td></td><td colspan="2" class="om_col" onclick="document.location.href='#Recipients';">Recipients</td></tr>
+<tr><td></td><td></td><td></td><td colspan="2" class="om_obj" onclick="document.location.href='#Email';">Email</td></tr>
+<tr><td colspan="6" align="center">Component object model<br><small>(for more information click on object)</small></td></tr>
+</table>
+
+<a name="#desc"></a><p class="dsp"><b>Description</b><br>
+<img src="/images/spacer.gif" width="1" height="7"><br>
+OSPOP3.dll is a COM library for Visual Basic 6, providing functionality to retrieve emails from mailserver (POP3).<br>
+<img src="/images/spacer.gif" width="1" height="7"><br>
+<small>By using OSPOP3.dll you agree to terms of <a href=http://www.ostrosoft.com/pop3_component/pop3_license.txt target="_blank">License Agreement</a></small></p>
+
+<a name="#inst"></a><p class="dsp"><b>Installation</b><br>
+<img src="/images/spacer.gif" width="1" height="7"><br>
+for use with Visual Basic 6 (any edition):<br>
+1)download <a href="http://www.ostrosoft.net/download/pop3_component.zip">pop3_component.zip</a><br>
+2)unzip OSPOP3.dll from it to Windows System directory<br>
+3)run "regsvr32 OSPOP3.dll" from command-line<br>
+<img src="/images/spacer.gif" width="1" height="7"><br>
+for use with .NET, Visual Basic 4 or 5, Visual C++, ASP, VBA, VBScript, JavaScript or any other language, supporting COM:<br>
+1)download <a href="http://www.ostrosoft.net/download/full/pop3_component.exe">pop3_component.exe</a><br>
+2)run downloaded file from Windows Explorer or command-line</p>
+
+<a name="#lic"></a><p class="dsp"><b>Licensing</b><br>
+<img src="/images/spacer.gif" width="1" height="7"><br>
+<table cellspacing="0" cellpadding="0" border="0">
+<tr><td nowrap><u>Non-commercial license</u></td><td nowrap align="right">free</td><td></td></tr>
+<tr><td colspan="3">Unlimited usage for developing non-commercial applications.</td></tr>
+<tr><td colspan="3"><img src="/images/spacer.gif" width="1" height="7"></td></tr>
+<tr><td nowrap><u>Developer license</u></td><td nowrap align="right">$19.00</td><td>(<a href="https://www.regsoft.net/regsoft/vieworderpage.php3?productid=68808&pc=608P2">purchase</a>)</td></tr>
+<tr><td colspan="3">For a single programmer to develop and distribute a single commercial application.</td></tr>
+<tr><td colspan="3"><img src="/images/spacer.gif" width="1" height="7"></td></tr>
+<tr><td nowrap><u>Server license</u></td><td nowrap align="right">$59.00</td><td>(<a href="https://www.regsoft.net/regsoft/vieworderpage.php3?productid=68808&pc=4NO20">purchase</a>)</td></tr>
+<tr><td colspan="3">For use in a commercial application, installed on a single server.</td></tr>
+<tr><td colspan="3"><img src="/images/spacer.gif" width="1" height="7"></td></tr>
+<tr><td nowrap><u>Enterprise license</u></td><td nowrap align="right">$139.00</td><td>(<a href="https://www.regsoft.net/regsoft/vieworderpage.php3?productid=68808&pc=3e87C">purchase</a>)</td></tr>
+<tr><td colspan="3">For programmers within a company to develop and distribute an unlimited number of commercial applications.</td></tr>
+</table>
+</p>
+
+<a name="#ref"></a><table width="100%" cellspacing="5">
+
+<tr><td align="left"><table width="100%"><tr><td width="49%"><hr></td><td nowrap><b>Object reference</b></td><td width="49%"><hr></td></tr></table></td></tr>
+<tr><td align="left"><a name="#Session"></a><font size="3"><b>Session object</b></font><br>Top object in component hierarchy: maintains connection to the mailserver, retrieves mailbox statistics and list of messages, retrieves and deletes messages<p></td></tr>
+<tr><td align="left"><u><b>Methods:</b></u></td></tr>
+<tr><td align="left"><i>object</i>.<b>Base64Decode</b>(ByVal s As String) As String<br>Decode Base64-encoded string</td></tr>
+<tr><td align="left"><i>object</i>.<b>ClosePOP3</b>()<br>Close POP3 session, disconnect from the server</td></tr>
+<tr><td align="left"><i>object</i>.<b>DeleteMessage</b>(MessageId As Long) As Boolean<br>Delete specified message from the server</td></tr>
+<tr><td align="left"><i>object</i>.<b>GetMailboxSize</b>() As Long<br>Get total size of the messages in mailbox, in octets (bytes)</td></tr>
+<tr><td align="left"><i>object</i>.<b>GetMessage</b>(MessageId As Long, [RemoveFromServer As Boolean = False]) As Message<br>Retrieve specified (by message ID) message from the server, optionally delete it after retrieval</td></tr>
+<tr><td align="left"><i>object</i>.<b>GetMessageCount</b>() As Long<br>Get number of messages in mailbox</td></tr>
+<tr><td align="left"><i>object</i>.<b>GetMessageHeaders</b>(MessageId As Long, [NumberOfLines As Long]) As Message<br>Get email headers for specified message, optionally retrieve specified number of lines from the top of the message body</td></tr>
+<tr><td align="left"><i>object</i>.<b>GetMessageList</b>() As Collection<br>Retrieve list of available messages (collection of MessageListEntry objects)</td></tr>
+<tr><td align="left"><i>object</i>.<b>OpenPOP3</b>([ServerName As String], [PortNumber As Long], [Login As String], [Password As String]) As Boolean<br>Connect to server, authenticate and establish POP3 session</td></tr>
+<tr><td align="left"><i>object</i>.<b>QuotedPrintableDecode</b>(ByVal s As String) As String<br>Decode quoted-printable string</td></tr>
+<tr><td align="left"><i>object</i>.<b>ResetSession</b>() As Boolean<br>Reset POP3 session (restore messages, deleted during current session)</td></tr>
+
+<tr><td align="left"><br><u><b>Events:</b></u></td></tr>
+<tr><td align="left"><i>object_</i><b>Closed</b>()<br>POP3 session closed</td></tr>
+<tr><td align="left"><i>object_</i><b>Connected</b>()<br>Connected (and authenticated) to POP3 server</td></tr>
+<tr><td align="left"><i>object_</i><b>ErrorPOP3</b>(<i>Number As Long, Description As String</i>)<br>Error occured</td></tr>
+<tr><td align="left"><i>object_</i><b>StateChanged</b>(<i>SESSION_STATE As StateConstants</i>)<br>Connection state changed </td></tr>
+<tr><td align="left"><i>object_</i><b>StatusChanged</b>(<i>Status As String, StatusType As StatusTypeConstants</i>)<br>Status property changed</td></tr>
+
+<tr><td align="left"><br><u><b>Properties:</b></u></td></tr>
+<tr><td align="left"><i>object.</i><b>Login</b> As String<br>User login (username) for authenticating to mailserver</td></tr>
+<tr><td align="left"><i>object.</i><b>MailboxSize</b> As Long<br>Total size of the messages in mailbox, in octets (bytes) (read-only)</td></tr>
+<tr><td align="left"><i>object.</i><b>MessageCount</b> As Long<br>Number of messages in mailbox (read-only)</td></tr>
+<tr><td align="left"><a name="#MessageList"></a><i>object.</i><b>MessageList</b> As Collection<br>List of messages (collection of MessageListEntry objects) in mailbox</td></tr>
+<tr><td align="left"><i>object.</i><b>Password</b> As String<br>User password for authenticating to mailserver</td></tr>
+<tr><td align="left"><i>object.</i><b>PortNumber</b> As Long<br>POP3 server port number (by default - 110)</td></tr>
+<tr><td align="left"><i>object.</i><b>RaiseError</b> As Boolean<br> Defines the component behavior when error occurs. When set to True, raises an error, otherwise - fires ErrorPOP3 event</td></tr>
+<tr><td align="left"><i>object.</i><b>SelectedMessage</b> As Message<br> Last message, retrieved by GetMessage or GetMessageHeaders methods</td></tr>
+<tr><td align="left"><i>object.</i><b>ServerName</b> As String<br>POP3 server name or IP address</td></tr>
+<tr><td align="left"><i>object.</i><b>State</b> As StateConstants (Long)<br>State of POP3 session. The following session state constants are defined:
+<table border="1" cellpadding="3" cellspacing="0">
+<tr><td><b>value</b></td><td><b>name</b></td><td><b>description</b></td></tr>
+<tr><td>0</td><td>popClosed</td><td>connection closed</td></tr>
+<tr><td>1</td><td>popResolvingHost</td><td>resolving mailserver name</td></tr>
+<tr><td>2</td><td>popHostResolved</td><td>mailserver name successfully resolved</td></tr>
+<tr><td>3</td><td>popConnecting</td><td>connecting to mailserver</td></tr>
+<tr><td>4</td><td>popConnected</td><td>connected to mailserver</td></tr>
+<tr><td>5</td><td>popAuthenticating</td><td>authenticating to mailserver</td></tr>
+<tr><td>6</td><td>popAuthenticated</td><td>successfully authenticated to mailserver</td></tr>
+<tr><td>7</td><td>popClosing</td><td>connection is closing</td></tr>
+<tr><td>8</td><td>popError</td><td>error occured</td></tr>
+</table>
+</td></tr>
+<tr><td align="left"><i>object.</i><b>Status</b> As String<br>Last status of POP3 component, returned by StatusChanged event</td></tr>
+<tr><td align="left"><i>object.</i><b>StatusOption</b> As StatusOptionConstants (Long)<br>Instructs POP3 Component what status changes to report. The following status option constants are defined:
+<table border="1" cellpadding="3" cellspacing="0" ID="Table1">
+<tr><td><b>value</b></td><td><b>name</b></td><td><b>description</b></td></tr>
+<tr><td>0</td><td>soNone</td><td>do not report any status changes</td></tr>
+<tr><td>1</td><td>soPOP3Requests</td><td>report POP3 Requests</td></tr>
+<tr><td>2</td><td>soPOP3Responses</td><td>report POP3 Responses</td></tr>
+<tr><td>4</td><td>soStates</td><td>report POP3 session states</td></tr>
+<tr><td>8</td><td>soError</td><td>report errors</td></tr>
+<tr><td>15</td><td>soAll</td><td>report everything</td></tr>
+</table>
+You can also use OR expressions. For example: (soPOP3Requests OR soPOP3Responses) will report both POP3 Requests and Responses</td></tr>
+<tr><td align="left"><i>object.</i><b>StatusType</b> As StatusTypeConstants<br>Type of the last status, returned by StatusChanged event. The following status option constants are defined:
+<table border="1" cellpadding="3" cellspacing="0" ID="Table2">
+<tr><td><b>value</b></td><td><b>name</b></td><td><b>description</b></td></tr>
+<tr><td>1</td><td>stPOP3Requests</td><td>POP3 Request</td></tr>
+<tr><td>2</td><td>stPOP3Responses</td><td>POP3 Response</td></tr>
+<tr><td>4</td><td>stStates</td><td>POP3 session state</td></tr>
+<tr><td>8</td><td>stError</td><td>Error</td></tr>
+</table>
+</td></tr>
+<tr><td align="left"><i>object.</i><b>Timeout</b> As Long<br>Connection timeout in milliseconds (default - 10000)</td></tr>
+
+<tr><td align="left"><hr></td></tr>
+<tr><td align="left"><a name="#MessageListEntry"></a><font size="3"><b>MessageListEntry object</b></font><br>Item in MessageList collection of Session<p></td></tr>
+<tr><td align="left"><u><b>Properties:</b></u></td></tr>
+<tr><td align="left"><i>object.</i><b>ID</b> As Long<br>Message ID</td></tr>
+<tr><td align="left"><i>object.</i><b>Size</b> As Long<br>Message size in octets (bytes)</td></tr>
+<tr><td align="left"><i>object.</i><b>UIDL</b> As String<br>Message UIDL (if supported by server) - unique identifier assigned to message by mailserver </td></tr>
+
+<tr><td align="left"><hr></td></tr>
+<tr><td align="left"><a name="#Message"></a><font size="3"><b>Message object</b></font><br>Returned by GetMessage or GetMessageHeaders functions, contains parsed email message<p></td></tr>
+<tr><td align="left"><u><b>Methods:</b></u></td></tr>
+<tr><td align="left"><i>object</i>.<b>Save</b>(FILE_NAME As String)<br>Save message to a specified location</td></tr>
+
+<tr><td align="left"><u><b>Properties:</b></u></td></tr>
+<tr><td align="left"><i>object.</i><b>All</b> As String<br> Entire message (including headers, all body parts and attachments) in original (.eml) format</td></tr>
+<tr><td align="left"><a name="#Attachments"></a><i>object.</i><b>Attachments</b> As Collection<br>Collection of message attachments (Attachment objects)</td></tr>
+<tr><td align="left"><i>object.</i><b>Body</b> As String<br>Message body</td></tr>
+<tr><td align="left"><i>object.</i><b>Charset</b> As String<br>Message charset</td></tr>
+<tr><td align="left"><i>object.</i><b>ContentTransferEncoding</b> As String<br>Message content-transfer-encoding</td></tr>
+<tr><td align="left"><i>object.</i><b>ContentType</b> As String<br>Message content type</td></tr>
+<tr><td align="left"><i>object.</i><b>DateSent</b> As String<br>Message timestamp</td></tr>
+<tr><td align="left"><a name="#Headers"></a><i>object.</i><b>Headers</b> As Collection<br>Collection of message headers (Header objects)</td></tr>
+<tr><td align="left"><i>object.</i><b>HTMLBody</b> As String<br>HTML part of message body</td></tr>
+<tr><td align="left"><a name="#Recipients"></a><i>object.</i><b>Recipients</b> As Collection<br>Collection of message recipients (Email objects)</td></tr>
+<tr><td align="left"><i>object.</i><b>RecipientsCC</b> As Collection<br>Collection of message CC recipients (Email objects)</td></tr>
+<tr><td align="left"><i>object.</i><b>Sender</b> As Email<br>Message sender</td></tr>
+<tr><td align="left"><i>object.</i><b>Subject</b> As String<br>Message subject</td></tr>
+<tr><td align="left"><i>object.</i><b>UIDL</b As String<br>Message UIDL (if supported by server)</td></tr>
+
+<tr><td align="left"><hr></td></tr>
+<tr><td align="left"><a name="#Header"></a><font size="3"><b>Header object</b></font><br>Item in Headers collection of Message<p></td></tr>
+<tr><td align="left"><u><b>Properties:</b></u></td></tr>
+<tr><td align="left"><i>object.</i><b>Name</b> As String<br>Header name</td></tr>
+<tr><td align="left"><a name="#Values"></a><i>object.</i><b>Values</b> As Collection<br>Collection of string values, associated with header</td></tr>
+
+<tr><td align="left"><hr></td></tr>
+<tr><td align="left"><a name="#Email"></a><font size="3"><b>Email object</b></font><br>Pair of name and email address assigned to message sender and recipients<p></td></tr>
+<tr><td align="left"><u><b>Properties:</b></u></td></tr>
+<tr><td align="left"><i>object.</i><b>Address</b> As String<br>Email address</td></tr>
+<tr><td align="left"><i>object.</i><b>Name</b> As String<br>Name, assigned to email address (optional)</td></tr>
+
+<tr><td align="left"><hr></td></tr>
+<tr><td align="left"><a name="#Attachment"></a><font size="3"><b>Attachment object</b></font><br>Item in Attachments collection of Message<p></td></tr>
+<tr><td align="left"><u><b>Methods:</b></u></td></tr>
+<tr><td align="left"><i>object</i>.<b>Save</b>(FILE_NAME As String)<br>Saves attachment to a specified location. If attachment is Base64 encoded, it will be decoded before saving</td></tr>
+
+<tr><td align="left"><u><b>Properties:</b></u></td></tr>
+<tr><td align="left"><i>object.</i><b>AttachmentName</b> As String<br>Attachment name</td></tr>
+<tr><td align="left"><i>object.</i><b>Body</b> As String<br>Attachment body</td></tr>
+<tr><td align="left"><i>object.</i><b>ContentDisposition</b> As String<br>Content disposition header of attachment</td></tr>
+<tr><td align="left"><i>object.</i><b>ContentTransferEncoding</b> As String<br>Type of attachment encoding</td></tr>
+<tr><td align="left"><i>object.</i><b>ContentType</b> As String<br>MIME type of attachment</td></tr>
+<tr><td align="left"><i>object.</i><b>Filename</b> As String<br>Attachment filename</td></tr>
+</table>
+</body>
+</html>
